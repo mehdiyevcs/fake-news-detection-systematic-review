@@ -72,7 +72,7 @@ The script needs only Python 3 and its standard library:
 python scripts/reproduce_counts.py
 ```
 
-It prints the number of included studies by search route, paradigm, evaluation split and validity appraisal, which correspond to Tables 2, 3 and 4 of the paper.
+It prints the number of included studies by search route, paradigm, evaluation split and validity appraisal, which correspond to Tables 2, 3 and 4 of the paper. The count for the focused search includes the four studies found by targeted searching, which Table 2 shows separately.
 
 ## Notes
 
