@@ -1,0 +1,247 @@
+record_id,paradigm_coder2,task_coder2,basis_coder2
+M006,traditional ML,rumor,Heterogeneous user representation and information propagation model distinguish rumors through propagation patterns.
+M051,other/NI,fake news,Two-layer topic and event detection in FEND is described without an identifiable detector model.
+M053,deep learning,fake news,Bi-LSTM-GRU-dense and dense deep learning models classify news.
+M054,other/NI,fake news,AI and ML detection model is reported without specifying its algorithm.
+M057,deep learning,fake news,Capsule neural networks detect fake news using word embeddings.
+M058,deep learning,rumor,Joint word embeddings and recurrent neural network identify emerging rumors.
+M059,deep learning,multimodal misinformation,Multimodal Consistency Neural Network combines semantic and visual tampering subnetworks.
+M064,other/NI,fake news,Audits stylometry against machine-generated misinformation but does not identify the detector architecture.
+M065,traditional ML,multimodal misinformation,Engineered text and visual features are combined in predictive machine-learning models.
+M068,traditional ML,fake news,Ensemble learning classifies credibility using tweet-level and user-level features.
+M075,deep learning,fake news,Neural sequential learning model classifies linguistic features.
+M076,traditional ML,fake news,Machine-learning approach uses engineered topic linguistic sentiment and behavioral features.
+M078,traditional ML,rumor,Rumor classification algorithm uses user structural linguistic and temporal features.
+M079,traditional ML,fake news,Document similarity with term and word vectors is the main promising detection finding.
+M084,not a detection study,other,Experiments predict sentiment classes of COVID-19 fake news rather than veracity.
+M085,deep learning,multimodal misinformation,CNN combining text and images achieves the best results; BERT is a unimodal comparator.
+M088,deep learning,rumor,The proposed system combines Bidirectional Long Short-Term Memory with a Convolutional Neural Network.
+M089,other/NI,rumor,CED seeks an early prediction point but the abstract does not identify its model architecture.
+M090,deep learning,fake news,Proposed OPCNN-FAKE is an optimized convolutional neural network.
+M099,traditional ML,fake news,Custom source-independent textual features are compared with bag-of-words and Word2Vec.
+M101,traditional ML,fake news,Theory-driven feature engineering feeds a supervised machine-learning framework.
+M104,deep learning,rumor,Graph embedding-based generative adversarial network is the core detector.
+M106,traditional ML,fake news,Enhanced linguistic features and word embeddings use ensemble algorithms and SVMs.
+M110,other/NI,fake news,FakeNewsTracker collects news and social context for detection but the abstract identifies no detector architecture.
+M111,other/NI,fake news,Proposed stacking model is not specified; ML and deep learning models are comparison baselines.
+M114,deep learning,multimodal misinformation,Dataset experiments include deep-learning classifiers on text and images and a proposed multimodal approach.
+M115,other/NI,fake news,Representation and multi-task learning are described without identifying the detector architecture.
+M117,deep learning,rumor,Gated graph neural network and attention represent rumor propagation.
+M118,transformer,multimodal misinformation,Transformer visual feature extractor supports progressive multimodal fusion.
+M121,traditional ML,fake news,Engineered network patterns at node through global levels are used to detect fake news.
+M122,transformer,fake news,BERT outputs connect to an LSTM layer for news-title classification.
+M123,transformer,fake news,BERT and similar pretrained models are the benchmark's best-performing finding.
+M124,traditional ML,fake news,WELFake merges linguistic features and word embeddings with voting classification.
+M125,deep learning,rumor,Unsupervised recurrent neural networks and autoencoders detect anomalous rumors.
+M126,other/NI,multimodal misinformation,Multimodal cross-domain framework is proposed without naming its detector architecture.
+M127,deep learning,fake news,The proposed AC-BiLSTM uses attention with convolutional bidirectional long short-term memory.
+M128,deep learning,fake news,The title identifies a temporally evolving graph neural network as the proposed fake news detector.
+M129,traditional ML,fake news,Arabic lexical wordlists and extracted textual features feed supervised machine learning.
+M132,deep learning,fake news,Convolutional neural networks with margin loss and word embeddings detect fake news.
+M133,transformer,fake news,BERT RoBERTa and Funnel Transformer provide contextual representations to neural classifiers.
+M134,deep learning,fake news,CNN plus bidirectional LSTM ensemble with attention achieves the highest accuracy.
+M136,transformer,multimodal misinformation,BERT textual features combine with capsule neural network visual features.
+M137,transformer,fake news,BERT gives the best vaccine-misinformation classification performance.
+M142,other/NI,rumor,Rumor2vec uses union-graph network embeddings and representation learning but no identifiable neural architecture or classical classifier is specified.
+M143,deep learning,fake news,Proposed deep neural network uses crowd-response extraction attention and pooling.
+M145,transformer,fake news,Explainability approach is attached to BERT-based fake news detectors.
+M147,other/NI,fake news,Memory bank and domain adapter are described without an identifiable underlying detector architecture.
+M148,traditional ML,fake news,Stylometric features and text-based word vectors are combined through ensemble methods for prediction.
+M149,traditional ML,fake news,The proposed voting ensemble combines ML classifiers using TF-IDF and vectorizers; Logistic Regression and LinearSVC are named.
+M151,other/NI,fake news,Knowledge-graph and contextual document representations are described without identifying the prediction model.
+M153,transformer,fake news,Proposed Transformer uses an encoder for representations and decoder for future behavior.
+M154,deep learning,multimodal misinformation,The ensemble includes a Hierarchical Attention Network deep model alongside image captioning and forensic analysis.
+M155,transformer,fake news,Transformer-based classifiers use eight Arabic contextualized embedding models.
+M156,traditional ML,fake news,Evolutionary feature selection uses PSO genetic algorithm and salp swarm algorithm for classification.
+M158,deep learning,fake news,Bidirectional LSTM outperforms CNN and ResNet with pretrained word embeddings.
+M159,deep learning,fake news,Recurrent convolutional neural network is the best-performing architecture.
+M160,traditional ML,fake news,Research identifies fake news using probabilistic latent semantic analysis.
+M161,transformer,fake news,Comparative benchmark explicitly includes BERTbase and RoBERTabase.
+M165,deep learning,fake news,Multi-View Attention Networks jointly model tweet semantics and propagation structure.
+M167,deep learning,fake news,Propagation2Vec learns node and cascade importance using attention weights and reconstructs complete propagation knowledge from partial networks.
+M168,deep learning,multimodal misinformation,Alignment and fusion network uses improved dynamic routing and entity-centric cross-modal interaction.
+M170,deep learning,fake news,Proposed DAGA-NN uses domain-adversarial and graph-attention neural networks in a text environment.
+M171,other/NI,multimodal misinformation,Image-text verification uses Google results and a thresholded reality parameter.
+M172,deep learning,fake news,The proposed detector blends convolutional and recurrent neural networks with GloVe embeddings.
+M173,deep learning,multimodal misinformation,AMFB combines attention-based BiLSTM and CNN-RNN feature extraction with bilinear pooling and an MLP classifier.
+M176,traditional ML,fake news,Hybrid detector uses eight engineered linguistic and fact-verification features.
+M178,deep learning,fake news,The proposed DeepFakE applies a deep neural network to features from coupled matrix-tensor factorization.
+M179,deep learning,fake news,Deep neural network classifies factorized news-content and social-context representations.
+M180,transformer,fake news,BERT analyzes the relationship between headline and body text.
+M181,deep learning,fake news,Mc-DNN uses multi-channel deep neural networks for headlines and articles.
+M182,deep learning,fake news,LSTM neural network uses GloVe embeddings and n-grams.
+M183,deep learning,multimodal misinformation,Knowledge-aware multimodal adaptive graph convolutional networks combine textual knowledge and visual information.
+M184,transformer,fake news,Transformer-based QARiB outperforms neural-network solutions in the comparison.
+M186,deep learning,multimodal misinformation,Crossmodal attention residual and multichannel convolutional neural networks form CARMN.
+M190,deep learning,fake news,Mixed graph neural networks integrate convolutional and recurrent neural networks.
+M191,deep learning,fake news,The evaluated classifier range includes an Artificial Neural Network; the three classifiers selected for the proposed ensemble are unspecified.
+M192,deep learning,fake news,Ensemble combines embedding LSTM depth LSTM LIWC CNN and N-gram CNN.
+M195,deep learning,fake news,DSS combines recurrent neural and fully connected networks with node2vec structural embeddings.
+M196,deep learning,fake news,Cross-SEAN is an end-to-end semi-supervised neural attention model.
+M197,traditional ML,fake news,The genetic algorithm uses SVM and other classical classifiers as fitness functions for detection.
+M203,deep learning,fake news,CNN and BiLSTM features feed a fast learning network classifier.
+M208,transformer,multimodal misinformation,FNR uses transformer models to extract contextual and semantic text-image features.
+M211,traditional ML,fake news,Random forest is the highest-performing classifier using selected user content and network features.
+M213,transformer,fake news,The comparative study identifies transformer-based contextual models and transformer feature extraction as its main performance findings.
+M214,deep learning,rumor,Graph neural networks jointly learn user-correlation and propagation-tree representations.
+M215,other/NI,multimodal misinformation,CSFND specifies contextual representation learning and testing but does not identify its encoder or classifier model class.
+M219,deep learning,fake news,Domain Adversarial Neural Network detects misinformation with LIME explanations.
+M220,other/NI,fake news,Document embeddings are central but the classification model and embedding architecture are not specified.
+M223,deep learning,fake news,SLFEND uses Leap GRU to generate soft domain labels and detection features.
+M224,LLM,rumor,Knowledge-Powered Prompting combines large-scale language models with domain knowledge and categorical judgment objectives.
+M225,transformer,fake news,Hybrid model combines BERT with LightGBM.
+M227,transformer,multimodal misinformation,Benchmark comparative study uses a transformer-based architecture.
+M229,other/NI,multimodal misinformation,KAMP specifies multimodal pre-training tasks and knowledge graphs but does not identify the model architecture.
+M230,other/NI,multimodal misinformation,SAMPLE tunes prompts with a frozen language model but does not identify its type or architecture.
+M231,transformer,fake news,FGM-FRAT is an adversarial fine-tuning strategy for BERT fake news detectors.
+M232,transformer,multimodal misinformation,TTEC explicitly uses a BERT-based model to produce multimodal features with contrastive learning.
+M233,deep learning,fake news,OptNet-Fake trains CNNs after grasshopper-based feature selection.
+M234,transformer,fake news,BiGRU on CT-BERT achieves the strongest detection performance.
+M235,deep learning,fake news,Title specifies fuzzy deep learning and abstract proposes a fuzzy logic-based network.
+M239,transformer,fake news,MARBERT with CNN yields the best Arabic tweet detection performance.
+M242,deep learning,multimodal misinformation,Dual-consistency network uses cross-modal and content-knowledge consistency subnetworks.
+M245,deep learning,fake news,Bayesian graph local extrema convolution aggregates graph node features.
+M246,deep learning,multimodal misinformation,GAME-ON is an end-to-end graph neural network for cross-modal interactions.
+M248,transformer,fake news,Two parallel BERT networks encode headlines and selected body text.
+M249,deep learning,fake news,Attention-based Bi-LSTM is the proposed best-performing architecture.
+M251,traditional ML,fake news,Stacked ensemble uses N-grams hashing TF-IDF and count-vectorizer features; abstract presents the task as fake news classification.
+M252,deep learning,fake news,The proposed detector includes BiGRU and deep normalized attention for feature extraction before Random Forest classification.
+M253,deep learning,multimodal misinformation,MRAN uses VGG19 visual features and a relationship-aware attention network for multimodal fusion.
+M254,other/NI,fake news,Sparse graph-regularized CANDECOMP/PARAFAC tensor decomposition provides the proposed detection method.
+M255,deep learning,fake news,Bi-GRU-Bi-LSTM hybrid is the study's primary best-performing finding over transformer comparators.
+M257,other/NI,multimodal misinformation,Unified knowledge-enhanced vision-language model is proposed without specifying its architecture.
+M258,deep learning,fake news,The proposed method uses CNN and DNN and LSTM architectures; RNN with GloVe achieves the highest accuracy.
+M260,deep learning,fake news,Proposed classification experiments include a deep neural network alongside Naive Bayes and passive-aggressive classifiers.
+M261,deep learning,multimodal misinformation,Consistency inference networks use cross-modal alignment comment discovery and collaborative inference layers.
+M262,deep learning,fake news,NSEP applies graph convolutional networks plus multihead and sparse attention.
+M263,transformer,fake news,Summarized articles are fed into mBERT for classification.
+M268,other/NI,multimodal misinformation,Reinforcement-learning propagation generation is described without identifying a neural or classical detector architecture.
+M269,deep learning,fake news,Knowledge-graph-enhanced heterogeneous graph neural network uses graph attention.
+M270,deep learning,fake news,The proposed model uses Word2Vec embeddings and stacked LSTM layers followed by fully connected classification layers.
+M271,transformer,fake news,Proposed multiscale Transformer captures semantic features in mixed-language texts.
+M272,LLM,fake news,Framework fine-tunes GPT and BERT for fake news classification; GPT size is unspecified.
+M273,deep learning,fake news,Title and abstract identify capsule neural network for multilingual fake news detection.
+M274,deep learning,fake news,A new deep learning model detects and removes misinformed tweets.
+M275,transformer,multimodal misinformation,BERT represents texts before multimodal masked transformer fusion.
+M276,transformer,multimodal misinformation,ETMA is a transformer-based multilevel attention framework with textual and visual encoders.
+M277,deep learning,fake news,DANES is a deep neural network ensemble with text and social branches.
+M278,deep learning,fake news,GANM uses three graph convolutional networks and global attention with memory.
+M279,deep learning,claim verification,GETRAL uses graph neural semantic mining and claim-evidence interaction to verify claims.
+M281,deep learning,multimodal misinformation,CAF-ODNN combines complementary attention fusion with an optimized deep neural network containing three fully connected layers.
+M282,deep learning,fake news,Comparative experiments include CNN and LSTM alongside classical classifiers without selecting a main winner.
+M285,deep learning,fake news,Sentiment and comment-emotion features feed a bidirectional LSTM detector.
+M286,transformer,multimodal misinformation,Proposed multimodal approach combines BERT for text and modified CNN for visuals.
+M287,deep learning,multimodal misinformation,Proposed multilayer deep neural network uses inter-modal attention.
+M288,deep learning,fake news,Self-attention enhances a bidirectional LSTM detector.
+M289,transformer,fake news,BERT achieves the highest performance in the comparative study.
+M290,transformer,rumor,Fine-tuned BERT RoBERTa and DistilBERT embeddings support rumor detection.
+M291,transformer,fake news,BERT-based models consistently outperform classical classifiers CNNs and LSTMs.
+M292,not a detection study,claim verification,Ev2R is an evidence-evaluation metric rather than a proposed veracity detector.
+M293,multi-agent,claim verification,Climinator integrates LLMs in a debating framework incorporating multiple scientific viewpoints.
+M295,LLM,fake news,Proposed approach leverages pretrained large language models and deep neural networks to detect framing-induced misinformation.
+M297,other/NI,fake news,LLM generates synthetic CTI; misinformation-detection baseline architectures are not named.
+M299,deep learning,fake news,Hy-DeFake uses hypergraph neural networks for hyperedge-based fake news classification.
+M300,transformer,multimodal misinformation,HEMT-Fake combines transformer embeddings CNN-BiLSTM ResNet and GraphSAGE.
+M302,transformer,fake news,Multi-stage transfer learning specifically fine-tunes RoBERTa despite calling it a large language model.
+M304,transformer,rumor,Fine-tuned BERT DistilBERT and TinyBERT combine with classical classifiers.
+M305,other/NI,fake news,Caption-only NLP feature extraction is described without identifying the classification models.
+M306,deep learning,fake news,NEWSGUARD hybrid combines classical models with CNN and LSTM.
+M308,LLM,fake news,The proposed pretrained-model approach includes GPT-2 alongside BERT and XLNet; no generative model size is stated.
+M311,LLM,multimodal misinformation,Proposed self-learning model integrates LLMs to jointly analyze text and image features for classification.
+M312,transformer,fake news,Fine-tuned RoBERTa on summarized content is best; GPT-2 only generates synthetic news.
+M313,multi-agent,claim verification,DelphiAgent employs multiple LLM agents with distinct personalities and reaches consensus through rounds of feedback and synthesis.
+M314,traditional ML,claim verification,Claim-verification agent uses BM25 TF-IDF latent semantic analysis and a logistic-regression verifier.
+M315,deep learning,claim verification,Tight-fitting graph inference network learns coherent evidence from connected subgraphs.
+M316,deep learning,multimodal misinformation,Mixture-of-experts image processing and attention-based feature fusion network combine explicit and potential features.
+M317,deep learning,multimodal misinformation,BMLHF uses a multi-view attention sub-network and cross-attention fusion with dynamically weighted optimization.
+M319,deep learning,multimodal misinformation,Dynamic fusion incorporates multi-head attention and a graph attention network.
+M320,traditional ML,multimodal misinformation,CMA classifies augmented multimodal features through linear probing; no transformer or other neural feature extractor is identified.
+M324,transformer,rumor,BERT semantic features initialize nodes for dual dynamic graph convolutional networks.
+M325,deep learning,multimodal misinformation,LSTM text analysis and adaptive neuro-fuzzy image classification precede fuzzy fusion.
+M326,traditional ML,fake news,Engineered stylistic and social-monetisation features yield more generalizable predictions than BERT and LLaMa baselines.
+M327,deep learning,fake news,Weighted voting ensemble integrates LR SVM GRU and LSTM.
+M328,transformer,rumor,The proposed hybrid detector uses DeBERTa contextual embeddings with BiLSTM attention and DPCNN architectures.
+M329,deep learning,multimodal misinformation,Fully hyperbolic graph neural networks learn multimodal graph representations.
+M331,deep learning,multimodal misinformation,MVML uses cross-view attention and a feed-forward attention module with mutual learning between two classifiers.
+M332,other/NI,multimodal misinformation,UDRL describes Gaussian probabilistic representations and uncertainty-aware fusion but does not identify a neural architecture or classifier class.
+M334,deep learning,multimodal misinformation,AAFHA uses hierarchical attention and a learned Auto-Fusion module with end-to-end training and contrastive loss.
+M335,deep learning,fake news,HFGD uses heterogeneous-network graph representation learning and node classification; LLMs only annotate the dataset.
+M337,transformer,fake news,Enhanced Transformer uses multi-head attention positional encoding and a lightweight classification head.
+M338,LLM,multimodal misinformation,IMFND guides large visual-language models through in-context examples and predictions from a smaller model.
+M339,transformer,fake news,The proposed framework explicitly uses XLNet with pretrained contextual embeddings and attention mechanisms.
+M340,deep learning,multimodal misinformation,MultiTec is a modality-aware dual-attentive short-video detection model.
+M341,transformer,fake news,Proposed framework enhances BERT with progressive training.
+M343,transformer,multimodal misinformation,Modified Transformer is fine-tuned and optimized with particle-swarm and dandelion optimization.
+M344,other/NI,fake news,Comment-aware teacher transfers knowledge to a content-only student whose architecture is unspecified.
+M345,transformer,fake news,BERT-based text representations are explicitly evaluated; LLMs otherwise provide extracted features.
+M346,transformer,fake news,ALBERT achieves the strongest contextual performance in the empirical comparison.
+M350,deep learning,fake news,Harris Hawks feature selection precedes CNN-BiLSTM classification.
+M351,transformer,fake news,ABERT adds lightweight adapters to frozen pretrained BERT.
+M353,transformer,multimodal misinformation,BMMFN uses BERT textual vectors and VGG-19 image features in a multimodal fusion network.
+M361,deep learning,multimodal misinformation,CDLR combines dual-convolution CNN and RNN features before polynomial-kernel classification.
+M363,transformer,multimodal misinformation,BERT_base_uncased analyzes text and OCR-extracted image text.
+M364,deep learning,multimodal misinformation,Proposed residual convolutional network uses multimodal attention; BERT and GPT-3.5 are baselines.
+M367,deep learning,fake news,LSTM extracts contextual features and convolutional Gaussian perceptron neural network classifies them.
+M368,transformer,multimodal misinformation,SBERT and DeBERT text representations combine with ResNet and deep neural classification.
+M371,deep learning,multimodal misinformation,Consistency and inconsistency balancing network learns hierarchical interactions and contrastively aligned multimodal features.
+M372,transformer,multimodal misinformation,Title specifies transformers; LLM image descriptions augment a Siamese similarity model rather than making predictions.
+M374,transformer,fake news,Dual-stream model integrates BERT with GNNs and graph Transformers.
+M377,multi-agent,fake news,LLM prosecution defense and judge roles debate authenticity and switch arguments.
+M380,deep learning,multimodal misinformation,DCCMA-Net learns disentangled representations and uses an adaptive attention aggregation module to combine cross-modal clues.
+M381,transformer,fake news,PMTL-DisCo uses masked language modeling and prompt-based tuning with label-word verbalizers for prediction.
+M382,deep learning,fake news,Spectral graph deep learning model incorporates GRU.
+M383,transformer,fake news,BERT embeddings combine with GloVe attention PCA and random forest classification.
+M403,other/NI,fake news,Flat and hierarchical classification approaches are proposed without specifying classifier types.
+M406,other/NI,rumor,Graph-based pattern matching detects structural and behavioral rumor patterns.
+M421,other/NI,rumor,Supervised rumor classification uses Tweet Latent Vector features but no classifier architecture is specified.
+M427,other/NI,rumor,Thresholded contextual and sentiment mismatch ratio flags discrepancies against verified news accounts.
+M428,other/NI,rumor,Implicit conversation links enhance unnamed rumor classifiers; no detector architecture is specified.
+M435,other/NI,claim verification,Retrieves known misconceptions and classifies stance for veracity checking; benchmark NLP systems are unnamed.
+M436,other/NI,claim verification,PUBHEALTH experiments predict claim veracity and explanations without naming the detector model.
+M438,deep learning,rumor,Deep neural multi-task learning jointly trains rumor detection and stance classification.
+M442,deep learning,rumor,GAN-style generator and discriminator use adversarial learning for rumor detection.
+M447,traditional ML,rumor,The proposed classifier uses Conditional Random Fields to learn sequential dynamics of social media posts.
+M449,other/NI,claim verification,The proposed regularization method debiases FEVER-trained classifiers but the abstract identifies no underlying model architecture.
+M451,deep learning,rumor,Hierarchical bidirectional LSTM incorporates social contexts through attention.
+M455,transformer,rumor,PLAN uses multi-head attention in a transformer network to model tweet interactions.
+M456,other/NI,fake news,Dual Emotion Features enhance existing detectors whose architectures are not identified.
+M459,traditional ML,fake news,Feature-based predictive models learn crowdsourced and journalistic accuracy assessments.
+M460,deep learning,fake news,UPFD jointly models content and graphs and is explicitly presented as a GNN-based detection benchmark.
+M462,deep learning,fake news,Domain gate aggregates multiple representations extracted by a mixture of experts.
+M467,traditional ML,fake news,Engineered explicit and implicit user-profile features are tested in classification and feature-importance analysis.
+M469,deep learning,claim verification,Kernel graph attention network propagates evidence for FEVER fact verification.
+M470,traditional ML,fake news,Traditional supervised machine learning uses scikit-learn count and TF-IDF vectorization.
+M471,transformer,claim verification,GEAR explicitly employs BERT alongside graph-based evidence reasoning.
+M473,deep learning,fake news,Hybrid convolutional and long-short-term recurrent neural networks classify Twitter messages.
+M475,deep learning,rumor,Global-local attention network learns semantic and heterogeneous-graph structural representations.
+M478,deep learning,multimodal misinformation,Multimodal co-attention networks learn dependencies between textual and visual features.
+M480,other/NI,fake news,Weakly supervised source-label training is described but the classifier is unnamed.
+M481,deep learning,multimodal misinformation,MVNN uses CNN and CNN-RNN branches to analyze frequency and pixel-domain image features.
+M482,traditional ML,fake news,Bayesian network and collapsed Gibbs sampling infer news truth and user credibility.
+M485,traditional ML,fake news,DETECTIVE uses Bayesian inference and posterior sampling to learn users' flagging accuracy.
+M488,traditional ML,fake news,Engineered structural temporal and linguistic propagation features support classification and feature-importance analysis.
+M489,other/NI,rumor,Sentiment-aware detection is evaluated but the underlying detector model is not named.
+M491,traditional ML,fake news,Support vector machine determines whether aggregated news is real or fake.
+M492,deep learning,fake news,FAKEDETECTOR is a gated graph neural network with deep diffusive representations.
+M493,other/NI,fake news,The proposed B-TransE and knowledge-graph approaches are named without an identifiable neural detector or classical classifier.
+M494,transformer,multimodal misinformation,HMCAN uses BERT and ResNet before multimodal contextual attention.
+M495,deep learning,multimodal misinformation,Knowledge-aware multimodal and event memory networks learn post representations and transferable event features.
+M497,deep learning,fake news,CompareNet is an end-to-end graph neural model using a heterogeneous graph attention network and entity comparison network.
+M498,traditional ML,fake news,Machine-learning detector combines engineered news-content and social-context features.
+M499,other/NI,fake news,FANG describes graphical representation learning without explicitly identifying a neural or classical detector architecture.
+M500,deep learning,fake news,Proposed detector uses bidirectional LSTM-recurrent neural network.
+M502,deep learning,fake news,Two-level convolutional neural network combines with a neural user-response generator.
+M503,other/NI,multimodal misinformation,SpotFake+ uses transfer learning but the abstract does not name its pretrained architecture.
+M507,other/NI,fake news,LLMs supply reframings and attribution cues; the SheepDog prediction backbone is unspecified.
+M509,deep learning,multimodal misinformation,COOLANT uses cross-modal fusion and guided attention with contrastive learning.
+M510,LLM,multimodal misinformation,Sniffer instruction-tunes multimodal InstructBLIP; tools and retrieval are mentioned without an autonomous planning loop.
+M511,LLM,claim verification,HiSS prompts LLMs to decompose claims and verify subclaims through progressive question-answering steps.
+M513,other/NI,multimodal misinformation,SV-FEND exploits cross-modal correlations and social context without naming its detector architecture.
+M514,LLM,fake news,Knowledge-guided LLM framework retrieves information and judges relevance through fixed modules without an explicit autonomous agent loop.
+M518,deep learning,multimodal misinformation,Hierarchical mixture-of-experts uses interaction gating and modality-specific learning pathways.
+M520,other/NI,multimodal misinformation,Domain disentanglement discriminator and decision layer are described without identifying their model architecture.
+M523,deep learning,multimodal misinformation,Parallel expert networks refine multimodal features and adapt their contributions to classification.
+M525,transformer,fake news,Proposed Transformer integrates BiGRU and Bayesian optimization.
+M526,LLM,fake news,Prompting enables an LLM to function as generator and detector; multiple debating agents are not described.
+M217,transformer,multimodal misinformation,CLIP cross-modal features support detection; the LLM branch provides auxiliary explanations only.
+M358,other/NI,fake news,LLM supplies training knowledge only; graph-based alignment and distillation are described without identifying the deployed detector architecture.

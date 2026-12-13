@@ -1,0 +1,11 @@
+search_version,source_and_rule,run_date,records
+main v1,"OpenAlex /works, title query, type article, English, 2010-2026, thresholds 30/100/50/15",2026-11-15,383
+main v2,"OpenAlex /works, title query, types article and conference-paper, thresholds 50/200/100/30",2026-11-15,268
+main v3 (final),subset of v2 meeting thresholds 100/400/150/50 (selection applied 2026-11-16; citation counts as of 2026-11-15),2026-11-15 / 2026-11-16,106
+"main, all versions",union of v1-v3,2026-11-15 / 2026-11-16,509
+focused,"OpenAlex /works, title_and_abstract query, 2023-01-01 to 2026-11-10",2026-11-10,359
+"focused, targeted searching","Google Scholar and web, LLM-based fact-checking (not logged)",November 2026,4
+"coverage check, ACL Anthology","full bibliography, main and focused rules",2026-12-12,
+"coverage check, OpenAlex citations",backward and forward citation searching of the included studies,2026-12-12,
+"coverage check, DBLP","full dblp.xml dump, main and focused title rules",2026-12-12,4831
+"coverage check, all routes","candidates after deduplication (6,636 ACL/OpenAlex + 1,731 DBLP-only)",2026-12-12,8367

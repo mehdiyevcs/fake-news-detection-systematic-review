@@ -1,0 +1,17 @@
+period,version,threshold,types,count_date,records_in_period_today,records_with_0_citations_today,records_kept_today,share_kept_today_pct,percentile_today,records_kept_run_date_S3b,share_kept_run_date_numerator_over_today_denominator_pct
+2010-2016,v1,30,article|conference-paper,2026-12-13,317,60,98,30.91,69.09,,
+2010-2016,v1,30,article,2026-12-13,184,50,51,27.72,72.28,48,26.09
+2010-2016,v2,50,article|conference-paper,2026-12-13,317,60,72,22.71,77.29,65,20.5
+2010-2016,v3,100,article|conference-paper,2026-12-13,317,60,39,12.3,87.7,35,11.04
+2017-2022,v1,100,article|conference-paper,2026-12-13,3569,446,371,10.4,89.6,,
+2017-2022,v1,100,article,2026-12-13,1728,319,178,10.3,89.7,151,8.74
+2017-2022,v2,200,article|conference-paper,2026-12-13,3569,446,173,4.85,95.15,129,3.61
+2017-2022,v3,400,article|conference-paper,2026-12-13,3569,446,69,1.93,98.07,45,1.26
+2023-2024,v1,50,article|conference-paper,2026-12-13,3367,584,203,6.03,93.97,,
+2023-2024,v1,50,article,2026-12-13,1662,302,122,7.34,92.66,89,5.35
+2023-2024,v2,100,article|conference-paper,2026-12-13,3367,584,71,2.11,97.89,32,0.95
+2023-2024,v3,150,article|conference-paper,2026-12-13,3367,584,30,0.89,99.11,12,0.36
+2025-2026,v1,15,article|conference-paper,2026-12-13,5264,3217,247,4.69,95.31,,
+2025-2026,v1,15,article,2026-12-13,2884,1749,141,4.89,95.11,95,3.29
+2025-2026,v2,30,article|conference-paper,2026-12-13,5264,3217,97,1.84,98.16,42,0.8
+2025-2026,v3,50,article|conference-paper,2026-12-13,5264,3217,36,0.68,99.32,14,0.27

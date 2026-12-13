@@ -1,0 +1,104 @@
+{
+ "main": {
+  "identified": 106,
+  "duplicates": 1,
+  "screened": 105,
+  "excluded_screening": 49,
+  "excluded_screening_reasons": {
+   "off-topic": 29,
+   "other task": 3,
+   "survey or no evaluation": 15,
+   "no detector evaluated": 2
+  },
+  "sought": 56,
+  "not_retrieved": 4,
+  "assessed": 52,
+  "assessed_fulltext": 48,
+  "excluded_eligibility": 4,
+  "excluded_eligibility_reasons": {
+   "not a news or claim veracity task": 4
+  },
+  "included": 48,
+  "fulltext_source": {
+   "fulltext": 46,
+   "abstract": 2
+  }
+ },
+ "focused": {
+  "identified": 359,
+  "other_methods": 4,
+  "duplicates": 26,
+  "screened": 333,
+  "excluded_screening": 230,
+  "excluded_screening_reasons": {
+   "off-topic (not news or claim veracity)": 40,
+   "no empirical evaluation (survey, position, demo)": 22,
+   "human susceptibility or spread only, no detector": 4,
+   "not peer-reviewed (no peer-reviewed version found)": 143,
+   "no abstract and not judgeable from title": 7,
+   "other task (incl. table/KG-only verification)": 12,
+   "no LLM agent, multi-agent or SLM component": 2
+  },
+  "sought": 103,
+  "not_retrieved": 4,
+  "assessed": 99,
+  "assessed_fulltext": 39,
+  "excluded_eligibility": 55,
+  "excluded_eligibility_reasons": {
+   "venue below rank rule": 46,
+   "no quantitative evaluation": 2,
+   "not a news or claim veracity task": 5,
+   "no LLM agent or SLM component": 2
+  },
+  "included_database": 44,
+  "included_other": 4,
+  "included": 48,
+  "fulltext_source": {
+   "fulltext": 43,
+   "abstract": 5
+  }
+ },
+ "coverage": {
+  "identified": 8367,
+  "removed_by_filters": 8223,
+  "screened": 144,
+  "excluded_screening": 85,
+  "sought": 59,
+  "not_retrieved": 3,
+  "assessed": 56,
+  "excluded_eligibility": 33,
+  "excluded_eligibility_reasons": {
+   "venue below rank rule": 22,
+   "not a news or claim veracity task": 4,
+   "no LLM agent or SLM component": 7
+  },
+  "included": 23
+ },
+ "total": {
+  "identified_databases": 465,
+  "other_methods": 8371,
+  "duplicates": 27,
+  "screened": 438,
+  "excluded_screening": 279,
+  "sought": 159,
+  "not_retrieved": 8,
+  "assessed": 151,
+  "excluded_eligibility": 59,
+  "included": 119,
+  "by_paradigm": {
+   "traditional ML": 18,
+   "deep learning": 25,
+   "other": 6,
+   "transformer": 11,
+   "LLM": 7,
+   "multi-agent": 38,
+   "LLM agent": 9,
+   "SLM": 5
+  },
+  "by_source": {
+   "fulltext": 110,
+   "abstract": 8,
+   "record": 1
+  }
+ }
+}

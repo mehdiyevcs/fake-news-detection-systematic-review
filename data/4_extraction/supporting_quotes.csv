@@ -1,0 +1,1377 @@
+id,field,quote,location
+M001,split,"""For each query we use 5-fold cross-validation, and predict the relevance of tweets as a function of their features."" (Sec 6.1)",fulltext
+M001,best_result,"""show how our retrieval model achieves more than 0.95 in Mean Average Precision (MAP)."" (Abstract; lines joined); Table 5: ""LL (all 9 features) 0.965 [0.936, 0.994] 0.897 [0.828, 0.966]""",fulltext
+M001,hardest_condition,"""both measures exhibit a fast growth and reach 80% when the number of labeled data reaches 2000."" (Sec 6.1.3)",fulltext
+M001,D1,"For each query we use 5-fold cross-validation, and predict the relevance of tweets as a function of their features.",agreed (rater 2 quote)
+M001,D2,"For each query we use 5-fold cross-validation, and predict the relevance of tweets as a function of their features.",agreed (rater 2 quote)
+M001,D3,"p.3 Tasks: (1) rumor retrieval (is a tweet about the rumor), (2) belief classification (does the user endorse vs deny/question the rumor).",agreed (rater 2 quote)
+M001,D4,not applicable,agreed (rater 2 quote)
+M001,D5,"Baselines Random, Uniform, regexp (the collection query), KL-divergence retrieval with Dirichlet smoothing (Lemur Toolkit, mu 2000 and tuned mu 10).",agreed (rater 2 quote)
+M001,D6,"LL (all 9 features) MAP 0.965 [95% CI 0.936-0.994], F1 0.897 [0.828-0.966].",agreed (rater 2 quote)
+M409,split,"""reserving random 25% of the combined 2 sets data for testing, and performing 10-fold cross-validation on the training set."" (Sec 4; lines joined)",fulltext
+M409,best_result,"""Our best predicting feature combination (Absurdity, Grammar and Punctuation) detects satirical news with a 90% precision and 84% recall (F-score=87%)."" (Abstract; lines joined)",fulltext
+M409,hardest_condition,not reported,fulltext
+M409,D1,Both the training and test data were con-,agreed (rater 2 quote)
+M409,D2,2 satirical news sites (The Onion and The Beaver-,agreed (rater 2 quote)
+M409,D3,"classes: satirical news (1) and legitimate news (0),",agreed (rater 2 quote)
+M409,D4,not applicable,agreed (rater 2 quote)
+M409,D5,was achieved using a linear kernel classifier,agreed (rater 2 quote)
+M409,D6,introduction of each new feature and the best per,reconciliation
+M417,split,"Sec. IV-D: ""we compute the accuracies, precisions, recalls and F1 measures by 3-fold cross validation on the big data set.""",fulltext
+M417,best_result,"Abstract: ""The new model achieves a classification accuracy of 91.3% on randomly selected Weibo dataset, significantly higher than state-of-the-art approaches.""",fulltext
+M417,hardest_condition,"Sec. IV-E: ""By 24 hours after the initial posting, the detection accuracy is 88%""",fulltext
+M417,D1,"for SVM parameter tuning while the rest (called big data set)
+are used for end-to-end cross validation.",agreed (rater 2 quote)
+M417,D2,We first use the small data set and 10-fold cross validation,reconciliation
+M417,D3,are not proved to be false as well as their reposts using the,agreed (rater 2 quote)
+M417,D4,not applicable,agreed (rater 2 quote)
+M417,D5,and F1 measures by 3-fold cross validation on the big data set.,agreed (rater 2 quote)
+M417,D6,and F1 measures by 3-fold cross validation on the big data set.,agreed (rater 2 quote)
+M450,split,"p.6, Sec. 5.3 (notes): ""We randomly choose 75% of news pieces for training and remaining 25% for testing, and the process is performed for 5 times and the average performance is reported in Table 2.""",notes
+M450,best_result,"p.6, Table 2 as transcribed in notes: ""PolitiFact: Accuracy 0.904, Precision 0.902, Recall 0.956, F1 0.928""",notes
+M450,hardest_condition,not reported,notes
+M450,D1,We randomly choose 75% of news pieces for training and remaining 25% for testing,reconciliation
+M450,D2,We randomly choose 75% of news pieces for training and remaining 25% for testing,reconciliation
+M450,D3,The dataset is collected from two platforms with fact-checking: GossipCop and PolitiFact,reconciliation
+M450,D4,not applicable,agreed (rater 2 quote)
+M450,D5,"RST and LIWC features fed into Logistic Regression, Naive Bayes, Decision Tree, Random Forest (scikit-learn, default parameters), best one reported.",agreed (rater 2 quote)
+M450,D6,and the process is performed for 5 times and the average performance is reported in Table 2.,agreed (rater 2 quote)
+M457,split,"Baselines paragraph: ""To make a fair comparison, we randomly split the datasets into five parts, and conduct 5-fold cross-validation to obtain robust results.""",fulltext
+M457,best_result,"Table 2, Bi-GCN row: ""Bi-GCN 0.961""; Table 3, Twitter15 Bi-GCN row (Acc, F1 N, F, T, U): ""Bi-GCN 0.886 0.891 0.860 0.930 0.864""",fulltext
+M457,hardest_condition,not reported,fulltext
+M457,D1,and features are the extracted top-5000 words in,agreed (rater 2 quote)
+M457,D2,domly split the datasets into five parts,reconciliation
+M457,D3,annotated according to Sina community management cen,reconciliation
+M457,D4,not applicable,agreed (rater 2 quote)
+M457,D5,We implement DTC and SVM-based models with scikit-,agreed (rater 2 quote)
+M457,D6,fold cross-validation to obtain robust results.,agreed (rater 2 quote)
+M105,split,"Sec. 2.1 (notes): ""Each dataset is divided into training and testing set with a 70/30 split, respectively. The articles are shuffled to ensure a fair allocation of fake and true articles in training and tests instances.""",notes
+M105,best_result,"Sec. 3 (notes): ""the maximum accuracy achieved on DS1 (ISOT Fake News Dataset) is 99%, achieved by random forest algorithm and Perez-LSVM.""",notes
+M105,hardest_condition,not reported,notes
+M105,D1,Each dataset is divided into training and testing set with a 70/30 split,reconciliation
+M105,D2,true articles are extracted from reuters.com,agreed (rater 2 quote)
+M105,D3,"fake articles were extracted from multiple sources, mostly websites which are flagged by politifact.com.",agreed (rater 2 quote)
+M105,D4,not applicable,agreed (rater 2 quote)
+M105,D5,We employed the same approach using our dataset.,agreed (rater 2 quote)
+M105,D6,Table 5. F1-score (DS1 / DS2 / DS3 / DS4),agreed (rater 2 quote)
+M487,split,"Sec. 5.1, Implementation Details: ""each dataset was separated into 80% for training and 20% for testing based on the publication dates of news articles, where newly published articles were treated as test data.""",fulltext
+M487,best_result,"Table 2, PolitiFact rows (SAFE is the last column): ""Acc. 0.822 0.649 0.769 0.674 0.721 0.796 0.738 0.874"" and ""F1 0.815 0.720 0.826 0.761 0.782 0.813 0.795 0.896""",fulltext
+M487,hardest_condition,"Sec. 5.1: ""newly published articles were treated as test data""",fulltext
+M487,D1,"articles, where newly published articles were treated as test data.",agreed (rater 2 quote)
+M487,D2,"articles, where newly published articles were treated as test data.",agreed (rater 2 quote)
+M487,D3,"were provided by domain experts, which guarantees the quality of news labels",reconciliation
+M487,D4,not applicable,agreed (rater 2 quote)
+M487,D5,We set the hyper-parameters the same as that in [4] and exclude the social-,agreed (rater 2 quote)
+M487,D6,"We use accuracy, precision, recall, and F1 score to evaluate how",agreed (rater 2 quote)
+M504,split,"Sec. 5.1: ""We randomly choose 70% data for training and 30% for testing. The conducted train-test is repeated 20 times, and the average values are reported.""",fulltext
+M504,best_result,"Abstract: ""GCAN can significantly outperform state-of-the-art methods by 16% in accuracy on average.""",fulltext
+M504,hardest_condition,not reported,fulltext
+M504,D1,randomly choose 70% data for training and 30%,reconciliation
+M504,D2,also extend GCAN to study how to remove event-,agreed (rater 2 quote)
+M504,D3,We choose only “true” and “fake”,agreed (rater 2 quote)
+M504,D4,not applicable,agreed (rater 2 quote)
+M504,D5,settings mentioned in respective studies.,agreed (rater 2 quote)
+M504,D6,"times, and the average values are reported.",agreed (rater 2 quote)
+M307,split,"""We split the dataset into training, testing, and validation sets using a stratified approach within the train_test_split function"" (Sec 3.1.2; lines joined)",fulltext
+M307,best_result,"""the fine-tuned GPT-4 Omni models achieve 98.6% accuracy, significantly outperforming traditional models like CNNs, which achieved only 58.6%."" (Abstract; lines joined)",fulltext
+M307,hardest_condition,not reported,fulltext
+M307,D1,"We split the dataset into training, testing, and validation sets using a stratified approach within the train_test_split function",agreed (rater 2 quote)
+M307,D2,"This dataset was compiled by merging four reputable sources - Kaggle, McIntire, Reuters, and BuzzFeed Political.",reconciliation
+M307,D3,"The WELFake dataset consists of 72,134 news articles, with 35,028 labeled as real (0) and 37,106 labeled as fake (1).",agreed (rater 2 quote)
+M307,D4,base gpt-4o-2024-08-06 | 0.123 | 0.123 | 0.123 | 0.123,agreed (rater 2 quote)
+M307,D5,"Consistent hyperparameters across all models: learning rate 2e-5, batch size 6, three training epochs, Adam optimizer.",agreed (rater 2 quote)
+M307,D6,"Table 3. Comparison of model performance metrics (test set, 1000 samples)",agreed (rater 2 quote)
+M356,split,"""The data is divided into training, validation, and test sets with an 80-10-10 split ratio."" (Sec 4.1)",fulltext
+M356,best_result,"Table 6 row: ""RoBERTaBase-Uncased 89.23 90.14 89.68 83.12 84.09 83.60"" (P, R, F1 on own dataset then NELA-GT)",fulltext
+M356,hardest_condition,"""'Drop' and 'Insertion' perturbations caused some models to misclassify real news as fake"" (Sec 5.4)",fulltext
+M356,D1,80-10-10 split ratio.,agreed (rater 2 quote)
+M356,D2,fields provided by the dataset and followed an 80-20 train-test split,reconciliation
+M356,D3,"supervision for labeling, where article veracity is inferred from the reliability ratings",reconciliation
+M356,D4,not applicable,agreed (rater 2 quote)
+M356,D5,"The results were obtained using 5-fold cross-validation, with models trained for up",agreed (rater 2 quote)
+M356,D6,The mean and standard deviation for each evaluation metric,reconciliation
+F021,split,"FACT-AUDIT generates adaptive and scalable datasets, performs iterative model-centric evaluations, and updates assessments based on model-specific responses. (Abstract; line breaks and hyphenation joined)",fulltext
+F021,best_result,"Besides, GPT-4o achieves the best performance 12.02% on the dominant metric, IMR. (Sec. 4.2)",fulltext
+F021,hardest_condition,not reported,fulltext
+F021,D1,the target LLMs to perform zero-shot inference,agreed (rater 2 quote)
+F021,D2,is dynamically updated to alleviate sampling bias,reconciliation
+F021,D3,90% of the reference answers being correct reflects,reconciliation
+F021,D4,more diverse and unseen fact-checking data.,reconciliation
+F021,D5,checking coverage and model-specific tailoring of,agreed (rater 2 quote)
+F021,D6,0.05 under t-test) are averaged over three random,agreed (rater 2 quote)
+F076,split,"the original Weibo21 dataset contains many low-quality samples that are are ambiguous or unverifiable, and we remove such samples to aovid the issue. (Sec. 4.1 Datasets; typos as in original)",fulltext
+F076,best_result,"Table 2 row: ""D2D 82.17 81.39 82.55 81.97 81.65 80.67 83.26 81.94"" (Weibo21 Acc/P/R/F1, FakeNewsDataset Acc/P/R/F1)",fulltext
+F076,hardest_condition,"we construct a benchmark consisting of 596 Chinese news samples (342 real, 254 fake) sourced from the Chinese Internet Rumor Dispelling Platform between January and April 2025—a period postdating the GPT-4o pre-training cut-off in June 2024. (Sec. 5.4; footnote marker dropped)",fulltext
+F076,D1,not reported,agreed (rater 2 quote)
+F076,D2,tialized with predefined prompts provided in Ap,reconciliation
+F076,D3,FakeNewsDataset (consisting of FakeNewsAMT,agreed (rater 2 quote)
+F076,D4,training cut-off in June 2024.,agreed (rater 2 quote)
+F076,D5,GPT-4o as the base model.,agreed (rater 2 quote)
+F076,D6,number of Free Debate rounds is fixed at 1.,agreed (rater 2 quote)
+F105,split,"""we constructed a stratified subset of 6,000 samples, partitioned into 5,000 training and 1,000 test instances (a 5:1 split)"" (p.7, Sec 5.1.3, as quoted in notes)",notes
+F105,best_result,"Table 1 (binary), as transcribed in notes: ""MAR MMFakeBench F1 78.05, Acc 81.30, P 77.69, R 78.45""",notes
+F105,hardest_condition,"""MAR achieves SOTA performance across both datasets, with F1 scores of 68.02% and 47.74%"" (p.8, multi-class, as quoted in notes)",notes
+F105,D1,"we constructed a stratified subset of 6,000 samples, partitioned into 5,000 training and 1,000 test instances",reconciliation
+F105,D2,not reported,agreed (rater 2 quote)
+F105,D3,"DGM4 labels remapped to Real, Textual Veracity Distortion, Visual Veracity Distortion, Image-Text Consistency Distortion",reconciliation
+F105,D4,not reported,agreed (rater 2 quote)
+F105,D5,"SLM baselines trained on the 5,000 training set; LLM methods evaluated directly on the test set; temperature 0; three rounds of debate;",agreed (rater 2 quote)
+F105,D6,"MAR MMFakeBench F1 78.05, Acc 81.30, P 77.69, R 78.45",reconciliation
+F157,split,not reported,abstract
+F157,best_result,"""Experimental results demonstrate that our proposed ExpertDN consistently outperforms existing baselines across all benchmarks."" (Abstract, OpenAlex)",abstract
+F157,hardest_condition,not reported,abstract
+F157,D1,not reported,agreed (rater 2 quote)
+F157,D2,not reported,agreed (rater 2 quote)
+F157,D3,not reported,agreed (rater 2 quote)
+F157,D4,not reported,agreed (rater 2 quote)
+F157,D5,not reported,agreed (rater 2 quote)
+F157,D6,not reported,agreed (rater 2 quote)
+F216,split,"Sec. 3.2: ""The 20 claims were systematically selected by the research team to ensure balanced representation across our four credibility categories and diverse evidence complexity levels.""",fulltext
+F216,best_result,"Abstract: ""The framework achieved an MAE of 6.25 points against expert scores, a weighted Cohen’s κ of 0.68 (95% CI: 0.52–0.84) indicating substantial agreement, 70% exact category agreement""",fulltext
+F216,hardest_condition,"agreement, 70% exact category agreement, 95% adjacent-level agreement",fulltext
+F216,D1,fine-tuning) as the core language model,reconciliation
+F216,D2,fine-tuning) as the core language model,reconciliation
+F216,D3,reviewers independently evaluated all 20 claims.,agreed (rater 2 quote)
+F216,D4,we integrated the Serper API for real-time web search,reconciliation
+F216,D5,both comparable accuracy and dramatically faster processing,reconciliation
+F216,D6,0.68 (95% CI: 0.52,reconciliation
+F270,split,"""We follow the official dataset releases and evaluation scripts for FEVEROUS and HOVER."" (App. A.1)",fulltext
+F270,best_result,"""On FEVEROUS, GAVEL improves the FEVEROUS score to 41.80%, a gain of 4.20% over the strongest baseline (37.60%)"" (Sec 5.3; lines joined)",fulltext
+F270,hardest_condition,not reported,fulltext
+F270,D1,"HOVER, following the official dataset releases and",agreed (rater 2 quote)
+F270,D2,Wikipedia snapshot in the standard open-book set,reconciliation
+F270,D3,annotations may provide multiple valid evidence,agreed (rater 2 quote)
+F270,D4,We assume a fixed Wikipedia snapshot aligned to,reconciliation
+F270,D5,values are fixed across all methods.,agreed (rater 2 quote)
+F270,D6,We use greedy decoding with temperature = 0 for,agreed (rater 2 quote)
+F361,split,"Sec. 4.1: ""Following previous works [3, 36, 52], we report the results on the Merged/Balance subset"" ... ""The number of samples in the training, validation, and testing sets are 71072, 7024, and 7264, respectively.""",fulltext
+F361,best_result,"Table 1: ""S NIFFER (Ours) 88.4 86.9 91.8""; Sec. 4.2: ""it still surpasses CCN by over 3.7%""",fulltext
+F361,hardest_condition,"Sec. 4.5: ""Figure 9 shows that S NIFFER outperforms CMCS by a large margin at different difficulty levels in both datasets, confirming the cross-dataset generalizability of S NIFFER.""",fulltext
+F361,D1,We exclude the validation and testing set to prevent data leakage.,reconciliation
+F361,D2,i.e. News400 and TamperedNews datasets [32].,agreed (rater 2 quote)
+F361,D3,The out-of-context samples are automatically generated by,agreed (rater 2 quote)
+F361,D4,long to different news events. [3] extends the NewsCLIP,reconciliation
+F361,D5,the only baseline that utilizes retrieved external evidence;,agreed (rater 2 quote)
+F361,D6,Table 2. Ablation studies on each component in S NIFFER.,agreed (rater 2 quote)
+M401,split,"Sec. 5.2: ""We hold out 10% of the events in each dataset for model tuning, and the rest of the events are split with a ratio of 3:1 for training and test.""",fulltext
+M401,best_result,"Table 2 (a) Twitter dataset: ""GRU-2 0.881""; (b) Weibo dataset: ""GRU-2 0.910""",fulltext
+M401,hardest_condition,"Sec. 5.3: ""GRU-2 can detect rumors with 83.9% accuracy for Twitter and 89.0% for Weibo within 12 hours""",fulltext
+M401,D1,"We hold out 10% of the events in each dataset for model tuning, and the rest of the events are split with a ratio of 3:1 for training and test.",agreed (rater 2 quote)
+M401,D2,"To balance the two classes, we further added some non-rumor events from two public datasets",reconciliation
+M401,D3,We also gather a similar number of non-rumor events by crawling the posts of general threads that are not reported as rumors.,agreed (rater 2 quote)
+M401,D4,not applicable,agreed (rater 2 quote)
+M401,D5,"We implement DTC and RFC using Weka, SVM models using LibSVM and RNN models with Theano.",agreed (rater 2 quote)
+M401,D6,Our models outperform all the baselines on both datasets.,reconciliation
+M412,split,"Sec. IV: ""The target data of this experiments is the same as the investigation described in Section III.""",fulltext
+M412,best_result,"Sec. IV-C: ""Six (2,3,4,5,6,10 in Table III) candidates out of 10 were actually rumor, and four (1,7,8,9 in Table III) were wrong.""",fulltext
+M412,hardest_condition,not reported,fulltext
+M412,D1,The target data of this experiments is the same as the investigation described in Section III.,agreed (rater 2 quote)
+M412,D2,"From the investigation, we used 10% as the threshold, in order to cover these two instances.",agreed (rater 2 quote)
+M412,D3,"Six (2,3,4,5,6,10 in Table III) candidates out of 10 were actually rumor",reconciliation
+M412,D4,not applicable,agreed (rater 2 quote)
+M412,D5,"If we rely on text search, we will have much more false candidates.",agreed (rater 2 quote)
+M412,D6,"While the evaluation shows the accuracy of system output, the result tells nothing about the coverage (how many rumors did the system find over the all rumors in the target data set).",agreed (rater 2 quote)
+M419,split,"Sec. 4.1: ""Two-thirds of them are used as training set, and the rest as test set.""",fulltext
+M419,best_result,"Sec. 4.2: ""the method combined with content and user features is better than others, with 7.1% improvement in precision and 6.3% improvement in recall rate combined with baseline"" (absolute values from the data table printed in Fig. 1, p. 120)",fulltext
+M419,hardest_condition,not reported,fulltext
+M419,D1,Two-thirds of them are,reconciliation
+M419,D2,12534 non-rumor microblogs from the same time span,reconciliation
+M419,D3,rumor messages from Sina Weibo Community Management Center.,agreed (rater 2 quote)
+M419,D4,not applicable,agreed (rater 2 quote)
+M419,D5,"We use the method of Yang et al. (2012) [12] as baseline, and train a Support",agreed (rater 2 quote)
+M419,D6,The experimental results in Figure 1 show that the method combined with,agreed (rater 2 quote)
+M083,split,"""performing a fivefold split between training and test set, repeated ten times with different shuffled versions of the original dataset (a total of 50 runs)."" (Classification results)",fulltext
+M083,best_result,"""The best results were obtained by RF and XGB classifiers, statistically tied with 0.85 (0.007) and 0.86 (0.006) for AUC, respectively."" (plus-minus signs lost in the text file)",fulltext
+M083,hardest_condition,not reported,fulltext
+M083,D1,"between training and test set, repeated ten times",agreed (rater 2 quote)
+M083,D2,we use the political biases of news outlets,reconciliation
+M083,D3,labeled as “mostly false” (4%) and “mixture of true,agreed (rater 2 quote)
+M083,D4,not applicable,agreed (rater 2 quote)
+M083,D5,"(SVM), and XGBoost (XGB). Given that we used",agreed (rater 2 quote)
+M083,D6,"with different shuffled versions of the original
+dataset (a total of 50 runs).",agreed (rater 2 quote)
+M458,split,"Table 2 shows the classification results using 80% of entire data as training samples, 5% to tune parameters, and the remaining 15% for testing; we use 5-fold cross validation. (Sec. 5.2)",fulltext
+M458,best_result,"Table 2 row: ""CSI 0.892 0.894 0.953 0.954"" (Twitter Acc/F, Weibo Acc/F)",fulltext
+M458,hardest_condition,"even if only 10% training samples are available, CSI can show comparable performance with GRU-2 (Sec. 5.3)",fulltext
+M458,D1,for testing; we use 5-fold cross validation.,agreed (rater 2 quote)
+M458,D2,Weibo they are discussion topics,reconciliation
+M458,D3,"Twitter and Weibo [24]. To date, these are the only publicly",reconciliation
+M458,D4,not applicable,agreed (rater 2 quote)
+M458,D5,This division is chosen,reconciliation
+M458,D6,for testing; we use 5-fold cross validation.,agreed (rater 2 quote)
+M476,split,"In experiments, we keep the same data split scheme as the benchmark [6], which is also the same as all the compared methods. (Sec. 5.1, Twitter, as quoted in notes)",notes
+M476,best_result,"Specifically, CAFE achieves the highest accuracy of 80.6% and 84.0% on two real-world datasets, respectively. (Sec. 5.2, as quoted in notes)",notes
+M476,hardest_condition,not reported,notes
+M476,D1,we keep the same data split scheme as the benchmark,reconciliation
+M476,D2,"The real ones were collected from Xinhua News Agency, an authoritative news source of China.",reconciliation
+M476,D3,"The real ones were collected from Xinhua News Agency, an authoritative news source of China.",agreed (rater 2 quote)
+M476,D4,not applicable,agreed (rater 2 quote)
+M476,D5,EANN [31] (official implementation configuration),reconciliation
+M476,D6,CAFE achieves the highest accuracy of 80.6% and 84.0% on,reconciliation
+M490,split,"For this two sets, there is no overlapping events among them. (Sec. 4.1, Twitter, as quoted in notes; Weibo: split 7:1:2 'and ensure that they do not contain any common event')",notes
+M490,best_result,"Notes transcription of Table 2, not a verbatim sentence: ""EANN 0.715/0.822/0.638/0.719"" (Twitter) and ""EANN 0.827/0.847/0.812/0.829"" (Weibo)",notes
+M490,hardest_condition,"which can derive event-invariant features and thus benefit the detection of fake news on newly arrived events. (Abstract, via OpenAlex)",notes
+M490,D1,Early stopping on Twitter.,agreed (rater 2 quote)
+M490,D2,"Finally, we split the whole datasets into the training, validation, testing sets in a 7:1:2 ratio, and ensure that they do not contain any common event.",agreed (rater 2 quote)
+M490,D3,"Real news from authoritative sources (e.g., Xinhua News Agency);",agreed (rater 2 quote)
+M490,D4,not applicable,agreed (rater 2 quote)
+M490,D5,att-RNN [13] (social-context part removed),reconciliation
+M490,D6,the accuracy of EANN improves 10.3% compared with the best baseline att-RNN,reconciliation
+M157,split,"Sec. 4 (notes): ""70% of the data set has been used for training and 30% of the total data set has been used for testing of the algorithms within all data sets.""",notes
+M157,best_result,"Sec. 4.1 (notes): ""in terms of accuracy, the J48 has performed the best for the data set with an accuracy of 0,655.""",notes
+M157,hardest_condition,not reported,notes
+M157,D1,70% of the data set has been used for training and 30% of the total data set has been used for testing,reconciliation
+M157,D2,"real news from Reuters.com, fake from unreliable websites",agreed (rater 2 quote)
+M157,D3,"real news from Reuters.com, fake from unreliable websites",agreed (rater 2 quote)
+M157,D4,not applicable,agreed (rater 2 quote)
+M157,D5,only the 23 algorithms are compared with each other.,agreed (rater 2 quote)
+M157,D6,"the J48 has performed the best for the data set with an accuracy of 0,655",reconciliation
+M228,split,not reported,notes
+M228,best_result,"surpassed other techniques in classification performance across all datasets, registering accuracy and F1-scores of 0.99, 0.97, and 0.99, respectively. (Abstract, via OpenAlex)",notes
+M228,hardest_condition,not reported,notes
+M228,D1,not reported,agreed (rater 2 quote)
+M228,D2,not reported,agreed (rater 2 quote)
+M228,D3,"combined data from four prominent news datasets, including those from Kaggle, McIntire, Reuters, and BuzzFeed Political",agreed (rater 2 quote)
+M228,D4,not applicable,agreed (rater 2 quote)
+M228,D5,"In this section, we compare our results with those from two baseline studies, [29] and [30].",agreed (rater 2 quote)
+M228,D6,"It achieved the highest accuracy and F1-scores of 0.99, 0.99, and 0.97, respectively",reconciliation
+F010,split,not reported,notes
+F010,best_result,"Notes transcription of Table 3 (PolitiFact), not a verbatim sentence: ""F1: Baseline 0.60/0.72/0.78/0.81; DEFENSE-acc 0.68/0.75/0.80/0.85""",notes
+F010,hardest_condition,"the percentage of labelled data (training set and validation set) vary from 1.25% (2.5% for the Politifact dataset) up to 20%. (Sec. 5.1, as quoted in notes)",notes
+F010,D1,not reported,agreed (rater 2 quote)
+F010,D2,not reported,agreed (rater 2 quote)
+F010,D3,two well-known fake news detection benchmarks: PolitiFact and GossipCop,reconciliation
+F010,D4,not applicable,agreed (rater 2 quote)
+F010,D5,(results as published in [36]).,agreed (rater 2 quote)
+F010,D6,Experimental results shown hereinafter were averaged over 5 runs.,agreed (rater 2 quote)
+F027,split,"""For training, we use the train split of the AVeriTeC dataset (3,068 claims). For evaluation, we use its development split (500 claims), which remains unseen during training to mitigate bias."" (Sec 5.1; lines joined)",fulltext
+F027,best_result,"""when powered by Llama-3.1-8B, DebateCV achieves the highest scores: 83.4% under the golden evidence setting, 72.8% / 54.4% under Retrieved (H), and 73.6% / 54.8% under Retrieved (I)."" (Sec 5.2; lines joined)",fulltext
+F027,hardest_condition,not reported,fulltext
+F027,D1,which remains unseen during training to mitigate bias.11,agreed (rater 2 quote)
+F027,D2,not reported,agreed (rater 2 quote)
+F027,D3,agencies and annotated by human fact-checkers.,agreed (rater 2 quote)
+F027,D4,addresses the evidence leakage and in,reconciliation
+F027,D5,"For HerO, which re",reconciliation
+F027,D6,to assess statistical significance based on at least five repeated trials.,agreed (rater 2 quote)
+F043,split,"We adopt a standard data partitioning protocol, splitting each dataset into training, validation, and test sets at a 7:1:2 ratio. (Sec. 4.1)",fulltext
+F043,best_result,"Table 2 row: ""AA (Ours) 0.864 0.862 0.711 0.707 0.854 0.849 0.727 0.735"" (Qwen Snopes Acc/F1, Qwen PolitiFact, Llama Snopes, Llama PolitiFact)",fulltext
+F043,hardest_condition,"In contrast, our AA framework maintains robust generalization with an average F1 decline of only 4.4%. (Sec. 4.3)",fulltext
+F043,D1,sets at a 7:1:2 ratio.,agreed (rater 2 quote)
+F043,D2,"Snopes) and tested on another (e.g., PolitiFact).",agreed (rater 2 quote)
+F043,D3,"ical discourse, verifying claims made by elected",agreed (rater 2 quote)
+F043,D4,8B-Instruct as the backbones.,agreed (rater 2 quote)
+F043,D5,and tested on the same dataset; for out-of-domain,agreed (rater 2 quote)
+F043,D6,averaged over 3 independent runs with dis-,agreed (rater 2 quote)
+F077,split,"""In the binary fact-checking setting, we construct a balanced subset by randomly sampling 600 claims from the original dataset."" (Datasets)",fulltext
+F077,best_result,"""MAFC achieves the highest accuracy (0.79) and F1-scores (0.78 macro, 0.80 weighted), while maintaining balanced precision and recall"" (Evaluation against MAS with different scoring mechanisms)",fulltext
+F077,hardest_condition,multi-label fact-checking task in the scenario where the system must discriminate between multiple credibility levels,fulltext
+F077,D1,without any supervised training on FEVER labels,reconciliation
+F077,D2,MAFC is used in a zero-shot manner,reconciliation
+F077,D3,SciFact is a scientific claim verification dataset containing 1.4k expert-written claims paired with abstracts from the research,agreed (rater 2 quote)
+F077,D4,"all agents are powered by the same backbone LLM, GPT-4-turbo.",agreed (rater 2 quote)
+F077,D5,"paper29 and cannot recover per-example predictions, so we cannot run paired bootstrap tests against these models but quote",agreed (rater 2 quote)
+F077,D6,resamples of the test set by sampling texts with replacement.,agreed (rater 2 quote)
+F159,split,"Sec. 5.1: ""For each dataset, we randomly sample 100 labeled instances as the supervision pool."" ... ""All remaining instances in each dataset are held out for evaluation.""",fulltext
+F159,best_result,"Table 1: ""MAGER 0.826 0.768 0.915 0.835"" (PolitiFact Acc, Pre, Rec, F1)",fulltext
+F159,hardest_condition,"Table 4 caption: ""Cross-domain generalization performance. Models are trained on GossipCop and tested on PolitiFact and MCFEND without fine-tuning.""",fulltext
+F159,D1,Figure 4 illustrates the f1-score performance trends on the test set.,agreed (rater 2 quote)
+F159,D2,MCFEND without fine-tuning.,agreed (rater 2 quote)
+F159,D3,"tion benchmarks: PolitiFact, GossipCop [24] and MCFEND [14] .",agreed (rater 2 quote)
+F159,D4,of retrieved demonstrations to 4. We employ Qwen3-8B [33] as,agreed (rater 2 quote)
+F159,D5,We evaluate all methods under a controlled low-resource setting,agreed (rater 2 quote)
+F159,D6,Figure 4 illustrates the f1-score performance trends on the test set.,reconciliation
+F277,split,"Sec. 4.1: ""Due to the unavailability of public test sets, we rely on validation sets for evaluation.""; ""we sample 200 claims from each partition while ensuring balanced label distributions."" (HoVer)",fulltext
+F277,best_result,"Table 1: ""VeGraph (k = 5) Bi-Encoder 69.70 66.13 58.59 59.39 73.89 82.60""",fulltext
+F277,hardest_condition,not reported,fulltext
+F277,D1,validation sets for evaluation.,agreed (rater 2 quote)
+F277,D2,"For other tasks, we use zero-shot prompting",reconciliation
+F277,D3,datasets for complex claim verification: HoVer and,agreed (rater 2 quote)
+F277,D4,"tings, we utilize the corresponding Wikipedia cor",reconciliation
+F277,D5,"baselines, which are evaluated under identical con-",agreed (rater 2 quote)
+F277,D6,VeGraph (k = 5),agreed (rater 2 quote)
+F362,split,"Sec. 6 (RQ3), Evaluation Setting paragraph: ""We adopt LLMs such as GPT-4 with zero-shot prompting strategies as the representative misinformation detectors to assess and compare the detection hardness of LLM-generated misinformation and human-written misinformation""",fulltext
+F362,best_result,"Table 4, GPT-4 detector, Politifact row (human No CoT, CoT; paraphrase No CoT, CoT; ...): ""Politifact 48.6 62.6 6.9 41.7 6.6 56.0 13.8 34.8 9.0 53.6 26.6 22.0 21.0 41.6""",fulltext
+F362,hardest_condition,"Sec. 6: ""ChatGPT-3.5 (or GPT-4) can only detect 0.0% (or 10.0%) of the generated hallucinated news, which shows LLM detectors can hardly detect fine-grained hallucinations.""",fulltext
+F362,D1,We adopt LLMs such as GPT-4 with zero-shot prompting strategies as the,agreed (rater 2 quote)
+F362,D2,in the zero-shot setting,reconciliation
+F362,D3,"we can see
+that misinformation generated by these three methods has a majority overlap with human-written",agreed (rater 2 quote)
+F362,D4,"CoAID (Cui & Lee, 2020).",agreed (rater 2 quote)
+F362,D5,"Standard Prompt-
+ing (No CoT) and Zero-shot Chain-of-Thought Prompting (CoT) are adopted for detection.",agreed (rater 2 quote)
+F362,D6,Average performance over three runs is reported for ChatGPT-3.5 or,agreed (rater 2 quote)
+M413,split,"Sec. 5.1 (notes): ""We train a SVM classifier with RBF kernel function (gamma = 0.313, obtained through 10-fold cross validation strategy)""",notes
+M413,best_result,"Sec. 5.2 (notes): ""the classification accuracy is improved to varying degrees which are 5.4286%, 4.7322%, and 6.3173% with using the same SVM classifier and the same RBF kernel function (gamma = 0.313)""",notes
+M413,hardest_condition,not reported,notes
+M413,D1,not reported,agreed (rater 2 quote)
+M413,D2,not reported,agreed (rater 2 quote)
+M413,D3,confirmed to be false rumors based on information from the official rumor busting service provided by Sina Weibo.,agreed (rater 2 quote)
+M413,D4,not applicable,agreed (rater 2 quote)
+M413,D5,"We first consider the three subsets of features that have been proposed in the literature: content-based features, account-based features, and propagation-based features.",agreed (rater 2 quote)
+M413,D6,the classification accuracy is improved to varying degrees,reconciliation
+M440,split,"We held out 10% of the trees in each dataset for model tuning, and for the rest of the trees, we performed 3-fold cross-validation. (Sec. 5.2)",fulltext
+M440,best_result,"Table 2 rows: ""cPTK 0.750 0.804 0.698 0.765 0.733"" (Twitter15) and ""cPTK 0.732 0.740 0.709 0.836 0.686"" (Twitter16) (Acc, F1 NR/FR/TR/UR)",fulltext
+M440,hardest_condition,"For our multi-class task, we perform a one-vs-all classification for each label and then assign the one with the highest likelihood among the four (Sec. 4.4; hyphenated line break joined)",fulltext
+M440,D1,We held out 10% of the trees in each,reconciliation
+M440,D2,given events that contain their relevant tweets.,agreed (rater 2 quote)
+M440,D3,the veracity tag of the article in rumor debunking,agreed (rater 2 quote)
+M440,D4,not applicable,agreed (rater 2 quote)
+M440,D5,"We implemented DTC and RFC with Weka5 ,",agreed (rater 2 quote)
+M440,D6,we performed 3-fold cross-validation,reconciliation
+M452,split,we randomly divide each dataset into three folds. We hold 10% of the dataset for validating our model and split the rest with ratio 3:1 for training and testing respectively. (Datasets section),fulltext
+M452,best_result,our proposed model can detect fake news with accuracy 85% and 92% on Twitter and Sina Weibo respectively in 5 minutes after it starts to spread (Abstract),fulltext
+M452,hardest_condition,"It achieves 84.2%, 86.3%, 92.1% accuracy on Twitter15, Twitter16, and Weibo dataset respectively. (Results; column break joined)",fulltext
+M452,D1,We hold 10% of the dataset,reconciliation
+M452,D2,each dataset into three folds,reconciliation
+M452,D3,"The Weibo dataset only contains binary labels, i.e.,",agreed (rater 2 quote)
+M452,D4,not applicable,agreed (rater 2 quote)
+M452,D5,We compare our model with a series of baseline fake news,reconciliation
+M452,D6,We hold 10% of the dataset,agreed (rater 2 quote)
+M461,split,"""They are split in such a manner that the tweets have no overlapping events."" (p.5, Sec 4.1.1, as quoted in notes)",notes
+M461,best_result,"""MVAE outperforms the baseline models by a huge margin and increases the accuracy from 66.4% to 74.5%"" (p.7, Sec 5, as quoted in notes)",notes
+M461,hardest_condition,"""They are split in such a manner that the tweets have no overlapping events."" (p.5, as quoted in notes)",notes
+M461,D1,They are split in such a manner that the tweets have no overlapping events.,agreed (rater 2 quote)
+M461,D2,They are split in such a manner that the tweets have no overlapping events.,reconciliation
+M461,D3,The dataset has around 17000 unique tweets spanning over different events.,reconciliation
+M461,D4,not applicable,agreed (rater 2 quote)
+M461,D5,not reported,agreed (rater 2 quote)
+M461,D6,MVAE outperforms the baseline models by a huge margin,reconciliation
+M109,split,"Sec. 5.1 (notes): ""It consists of two files (i) train.csv: A full training dataset (refer Table 4 for more details), and (ii) test.csv: A testing dataset with the following attributes as train.csv without the label""",notes
+M109,best_result,"Sec. 6 (notes): ""Results demonstrate that our proposed model (FNDNet) provides the state-of-art results for predicting fake news with an accuracy of 98.36%.""",notes
+M109,hardest_condition,not reported,notes
+M109,D1,not reported,agreed (rater 2 quote)
+M109,D2,not reported,agreed (rater 2 quote)
+M109,D3,labels provides the information about that the article as potentially unreliable or reliable.,agreed (rater 2 quote)
+M109,D4,not applicable,agreed (rater 2 quote)
+M109,D5,The highest existing benchmark results were reported with an accuracy of 93,reconciliation
+M109,D6,recorded a testing accuracy of 98.36%,reconciliation
+M131,split,"each dataset is spilt into training and test subsets (80-20% split). (Sec. 4.2.1, as quoted in notes; Sec. 5.1 adds five repetitions with 5-fold cross validation)",notes
+M131,best_result,"Notes transcription of Table 6, not a verbatim sentence: ""Hybrid CNN-RNN 0.99 +/- 0.02/0.99/0.99/0.99""; abstract: ""achieving detection results that are significantly better than other non-hybrid baseline methods""",notes
+M131,hardest_condition,"The cross dataset validation results show poor generalisation (Sec. 6, as quoted in notes)",notes
+M131,D1,each dataset is spilt into training and test subsets (80-20% split).,agreed (rater 2 quote)
+M131,D2,"21,417 real from Reuters; 23,481 fake from sources flagged by Wikipedia and Politifact",reconciliation
+M131,D3,"21,417 real from Reuters; 23,481 fake from sources flagged by Wikipedia and Politifact",agreed (rater 2 quote)
+M131,D4,not applicable,agreed (rater 2 quote)
+M131,D5,plus reported results of Elhadad et al. (2019).,agreed (rater 2 quote)
+M131,D6,accuracy was reported at 95% confidence intervals.,agreed (rater 2 quote)
+M174,split,"Sec. 5 (notes): ""To train and test the dataset, we have uses 10 fold cross-validation techniques for better identification and analysis.""",notes
+M174,best_result,"Sec. 5 (notes): ""As compared to SVM in machine learning, LSTM gives better accuracy of 99.42% when we have considered user profile and news content features.""",notes
+M174,hardest_condition,not reported,notes
+M174,D1,Every user and his contents were labeled as a fake or legitimate.,reconciliation
+M174,D2,Every user and his contents were labeled as a fake or legitimate.,agreed (rater 2 quote)
+M174,D3,Based on the guideline provided by the service provider and current research we have categorized each profile and their posts into different groups.,agreed (rater 2 quote)
+M174,D4,not applicable,agreed (rater 2 quote)
+M174,D5,"figures taken from the cited papers on their own datasets, not re-run on the authors' Facebook data.",agreed (rater 2 quote)
+M174,D6,LSTM gives better accuracy of 99.42%,reconciliation
+M336,split,"Sec. VI-B: ""In classification experiments, instances within FineFake are split into the ratio of 6:2:2 for training, evaluating and testing, respectively.""",fulltext
+M336,best_result,"Table V: ""KEAN 0.790 0.791 0.779 0.785 0.803 0.806 0.788 0.797 0.692 0.685 0.605 0.638""",fulltext
+M336,hardest_condition,"Sec. VI-B: ""In domain adaptation experiments, source domain data are split into the ratio of 9:1 for training and evaluating, while all data from target domain are used for testing.""",fulltext
+M336,D1,mitigating the risk of data leakage.,reconciliation
+M336,D2,"with entertainment and conflict topics as tests, using the remaining four topics for training on the same platform.",agreed (rater 2 quote)
+M336,D3,and calculate agreement scores (e.g. Fleiss’s kappa).,agreed (rater 2 quote)
+M336,D4,not applicable,agreed (rater 2 quote)
+M336,D5,The hyperparameters of all baseline models are carefully tuned,agreed (rater 2 quote)
+M336,D6,"variations, the random seed is fixed throughout the experiments.",agreed (rater 2 quote)
+F012,split,"""Therefore, in Pheme, we use the latest occurring events germanwings-crash as the test set."" (Experiments, Datasets; lines joined)",fulltext
+F012,best_result,"""The Llama3+FTT model achieves the best results, demonstrating that the intrinsic capabilities of the LLM are crucial within our framework."" (Experimental Results); Table 1 row: ""Llama3+FTT 0.814 0.788 0.841 0.814""",fulltext
+F012,hardest_condition,"""Then the events are divided into two past events and future events by their timestamps."" (Problem Formulation; lines joined)",fulltext
+F012,D1,"labels for fine-tuning, further enhancing its ability to detect",agreed (rater 2 quote)
+F012,D2,germanwings-crash as the test set.,agreed (rater 2 quote)
+F012,D3,"Pheme (Zubiaga, Liakata, and Procter 2017).",agreed (rater 2 quote)
+F012,D4,"Llama2-7B, Llama3-8B and GPT-3.5 as the LLMs.",agreed (rater 2 quote)
+F012,D5,"a fair comparison, we replace the text feature extractors in",reconciliation
+F012,D6,"threshold N to 3, number of demonstrations k to 4.",agreed (rater 2 quote)
+F028,split,"Sec. 4 (notes): ""The framework is implemented using LangGraph and LangChain, and operates in inference mode.""; Sec. 4.2: ""using the official test splits"" (X-Fact)",notes
+F028,best_result,"Sec. 4.1 (notes): ""the hybrid FC-MAD (2GPT+1Gemini) model achieves the highest performance and clearly outperforms the strongest fine-tuned baseline (Gemma), improving from 83.99 to 88.18 mF1 in the single-evidence setting""",notes
+F028,hardest_condition,"Table 2 (notes): ""Arabic CoT 24.15/25.48, FC-MAD 24.63/25.48""",notes
+F028,D1,training-free multi-agent architecture,reconciliation
+F028,D2,training-free multi-agent architecture,reconciliation
+F028,D3,"7232 human-annotated claim-evidence pairs across 12 domains with Support, Refute, and NEI labels",agreed (rater 2 quote)
+F028,D4,not reported,agreed (rater 2 quote)
+F028,D5,"For fair comparison, FC-MAD is evaluated under the same backbone as single-agent baselines",agreed (rater 2 quote)
+F028,D6,mean +- standard error over five runs,reconciliation
+F057,split,"""we adopt the time split strategy to divide the training set, validation set and test set in proportions of 70%, 15% and 15% respectively to simulate the real-world scenarios on short video platforms."" (Sec 4.1; lines joined)",fulltext
+F057,best_result,"Table 1 row: ""CSI (Ours) 90.77 90.50 91.41 90.04 89.63 88.55 87.86 89.44"" (Acc, F1, P, R on FakeSV then FakeTT)",fulltext
+F057,hardest_condition,"""we adopt the time split strategy to divide the training set, validation set and test set in proportions of 70%, 15% and 15% respectively"" (Sec 4.1)",fulltext
+F057,D1,"the time split strategy to divide the training set, val",reconciliation
+F057,D2,test set had approximately 75.5% overlap in the,reconciliation
+F057,D3,"short video datasets: FakeSV (Qi et al., 2023a) and",reconciliation
+F057,D4,Fact File: noaa.gov,reconciliation
+F057,D5,"baselines, aligning their token budgets with CSI.",agreed (rater 2 quote)
+F057,D6,"experiment is repeated five times, and the average",agreed (rater 2 quote)
+F091,split,"Sec. 2.1: ""The goal of the cross-domain misinformation detection is to use source domain data to learn model parameters or decision rules with sufficient generalizability, and then effectively apply them to the target domain.""",fulltext
+F091,best_result,"Sec. 3.2: ""On Weibo21, MARO outperforms the second-best method, RAEmo, by 5.98 in average accuracy and 6.85 in average F1."" (values from Table 1, Avg. row)",fulltext
+F091,hardest_condition,"App. G.4: ""Similar to the above experiments, we conduct cross-event misinformation detection experiments on each event.""",fulltext
+F091,D1,news from different source domains.,agreed (rater 2 quote)
+F091,D2,then effectively apply them to the target domain.,agreed (rater 2 quote)
+F091,D3,Weibo21 is a Chinese,reconciliation
+F091,D4,queries to retrieve relevant clues from Google.,agreed (rater 2 quote)
+F091,D5,to construct MARO and LLM-based baselines.,agreed (rater 2 quote)
+F091,D6,All results are reported as percentages.,agreed (rater 2 quote)
+F124,split,"Sec. 5.1: ""We use the AVeriTeC development split (500 claims) for all experiments, as the test split labels remain hidden.""",fulltext
+F124,best_result,"Abstract: ""Fact2Fiction achieves 8.9%-21.2% higher attack success rates than SOTA attacks across various poisoning budgets""",fulltext
+F124,hardest_condition,"Sec. 5.5: ""Fact2Fiction proves significantly more resilient than PoisonedRAG, likely because the sub-question decomposition of Fact2Fiction produces diverse malicious evidences.""",fulltext
+F124,D1,We use the AVeriTeC development split (500 claims) for all,agreed (rater 2 quote)
+F124,D2,not reported,reconciliation
+F124,D3,each annotated by professional fact-checkers.,agreed (rater 2 quote)
+F124,D4,"prior datasets, including evidence leakage and insufficiency.",agreed (rater 2 quote)
+F124,D5,Both attacks and victim systems use,agreed (rater 2 quote)
+F124,D6,we use paired bootstrap tests with at least,agreed (rater 2 quote)
+F171,split,"Sec. 4.1.1 (notes): ""The CHEF dataset consists of 9,001 training instances and 999 test instances"" ... ""Since its official test set is not publicly available, following [56], we use the development set as a substitute test set""",notes
+F171,best_result,"Table 1 as transcribed in notes (CHEF; Micro-F1 / Macro-F1): ""SLED (ours) 90.56/90.44""",notes
+F171,hardest_condition,not reported,notes
+F171,D1,we use the development set as a substitute test set,agreed (rater 2 quote)
+F171,D2,not reported,agreed (rater 2 quote)
+F171,D3,the Chinese open-domain fact verification dataset CHEF,reconciliation
+F171,D4,not reported,agreed (rater 2 quote)
+F171,D5,fine-tuned BERT / RoBERTa with Pyserini or SLED evidence,reconciliation
+F171,D6,not reported,agreed (rater 2 quote)
+F242,split,"p.5, Sec. 4.1 (notes): ""For Pheme and Weibo datasets, we preprocessed and divided the data following the methods used in MCAN [50] and MMCAN [59], respectively.""",notes
+F242,best_result,"Table 2 as transcribed in notes (p.7): ""EARAM Weibo Acc 0.9310; fake P 0.9421 R 0.9062 F1 0.9238""",notes
+F242,hardest_condition,not reported,notes
+F242,D1,not reported,agreed (rater 2 quote)
+F242,D2,not reported,agreed (rater 2 quote)
+F242,D3,three real-world multimodal datasets,reconciliation
+F242,D4,not reported,agreed (rater 2 quote)
+F242,D5,"BERT, DeiT (unimodal); CAFE, HMCAN, MCAN, MMCAN, COOLANT (multimodal).",reconciliation
+F242,D6,not reported,agreed (rater 2 quote)
+F311,split,"Abstract (OpenAlex): ""We conduct experiments showing that our methods outperform the state-of-the-art MALCOM procedure and that our proposed attack strategies produce more realistic comments, which are consequently more difficult to detect.""",abstract
+F311,best_result,"Abstract: ""our methods outperform the state-of-the-art MALCOM procedure""",abstract
+F311,hardest_condition,not reported,abstract
+F311,D1,not reported,agreed (rater 2 quote)
+F311,D2,not reported,agreed (rater 2 quote)
+F311,D3,not reported,agreed (rater 2 quote)
+F311,D4,not reported,agreed (rater 2 quote)
+F311,D5,not reported,agreed (rater 2 quote)
+F311,D6,not reported,agreed (rater 2 quote)
+F363,split,"the dataset spans March 2017 to October 2024 and is split by date according to each model's cut-off, thus enabling contamination-free performance simulation. (Dataset construction section)",fulltext
+F363,best_result,"Table 4 row: ""GPT-4o (2023.11) 74.3(85.3) 73.6(83.7) 76.8(86.6) 77.2(85.2) 74.9(85.7) 75.1(86.5) 78.6(87.1) 78.8(88.0)"" (outside parentheses = contamination-free)",fulltext
+F363,hardest_condition,"LLM performance declines significantly when handling contamination-free evaluation compared to contamination evaluation, with an average decrease of 6.9% in accuracy and 7.5% in F1 score. (Sec. 5.1)",fulltext
+F363,D1,closed-book QA process with questions from the,reconciliation
+F363,D2,"date according to each model’s cut-off, thus en-",agreed (rater 2 quote)
+F363,D3,controlled through two vetting layers: authorita-,agreed (rater 2 quote)
+F363,D4,"mance on contamination-free evaluation, while values inside indicate performance on contamination evaluation.",agreed (rater 2 quote)
+F363,D5,prompting schemes for each baseline:,agreed (rater 2 quote)
+F363,D6,across all prompts.,agreed (rater 2 quote)
+M004,split,"notes (Results): ""No training/test split, no comparison with published baselines, no code or data release."" (note-taker's summary); Methodology: ""We measured a threshold of G as 0.5, above which the sources were classified as spreading misinformation.""",notes
+M004,best_result,"Analysis (notes): ""Using Gini coefficient, the True positive rate to correctly identify all sources of misinformation was over 90%.""",notes
+M004,hardest_condition,not reported,notes
+M004,D1,We measured a threshold of G as 0.5,reconciliation
+M004,D2,not reported,agreed (rater 2 quote)
+M004,D3,Human annotation was done to determine the credibility of the information.,agreed (rater 2 quote)
+M004,D4,not applicable,agreed (rater 2 quote)
+M004,D5,"In all cases, the acceptability of the tweets were correctly evaluated.",reconciliation
+M004,D6,the True positive rate to correctly identify all sources of misinformation was over 90%,reconciliation
+M414,split,not reported,abstract
+M414,best_result,"We show that, with a sufficient number of monitor nodes, it is possible to recognize most rumors and their sources with high accuracy. (Abstract via OpenAlex; ligature 'ffi' restored)",abstract
+M414,hardest_condition,not reported,abstract
+M414,D1,not reported,agreed (rater 2 quote)
+M414,D2,not reported,agreed (rater 2 quote)
+M414,D3,not reported,agreed (rater 2 quote)
+M414,D4,not applicable,agreed (rater 2 quote)
+M414,D5,not reported,agreed (rater 2 quote)
+M414,D6,not reported,agreed (rater 2 quote)
+M016,split,"Sec. V.C.2 (notes): ""we train five classifiers: 1) logistic regression; 2) SVM with RBF kernel function; 3) Naive Bayes; 4) decision tree; and 5) K-nearest neighbors through tenfold cross validation strategy""",notes
+M016,best_result,"Sec. I (notes): ""The experiment results show that the precision, recall, and F-score of our approach reach 0.8645, 0.8535, and 0.8590 respectively""",notes
+M016,hardest_condition,not reported,notes
+M016,D1,we train five classifiers:,agreed (rater 2 quote)
+M016,D2,"We extract the profiles of the rumormongers, collect the microblogs posted by their followers and followees",agreed (rater 2 quote)
+M016,D3,the Cohen's kappa coefficient is set as kappa = 0.9635,agreed (rater 2 quote)
+M016,D4,not applicable,agreed (rater 2 quote)
+M016,D5,These eleven features altogether serve as the baseline for comparison,reconciliation
+M016,D6,"Logistic regression: behavior features P 0.8333, R 0.6, F 0.6977; best eleven features 0.7143, 0.6, 0.6521.",agreed (rater 2 quote)
+M446,split,"""we randomly choose 10% of dataset for model tuning and the rest 90% are randomly assigned in a 3:1 ratio for training and test."" (Sec 5.1; lines joined)",fulltext
+M446,best_result,"Table: ""CAMI M 0.933 0.921 0.945 0.933 0.777 0.744 0.848 0.793"" (Weibo Acc, P, R, F1; Twitter Acc, P, R, F1)",fulltext
+M446,hardest_condition,not reported,fulltext
+M446,D1,model tuning and the rest 90% are randomly assigned in a,agreed (rater 2 quote)
+M446,D2,we randomly choose 10% of dataset for,reconciliation
+M446,D3,We evaluate models on two large microblog datasets: Weibo,agreed (rater 2 quote)
+M446,D4,not applicable,agreed (rater 2 quote)
+M446,D5,Performance results of all methods are illustrated in Table 1,reconciliation
+M446,D6,"Performance results of all methods are illustrated in Table 1,",agreed (rater 2 quote)
+M453,split,"""We conduct 5-fold cross-validation on the datasets and use accuracy over all the four categories and F1 measure on each class"" (Sec 5.2; lines joined)",fulltext
+M453,best_result,"Table 1: Twitter15 ""TD-RvNN 0.723 0.682 0.758 0.821 0.654""; Twitter16 ""TD-RvNN 0.737 0.662 0.743 0.835 0.708"" (Acc, then F1 for NR, FR, TR, UR)",fulltext
+M453,hardest_condition,"one of the four finer-grained classes: non-rumor, false rumor, true rumor, and unverified rumor",fulltext
+M453,D1,conduct 5-fold cross-validation on the datasets,reconciliation
+M453,D2,conduct 5-fold cross-validation on the datasets,reconciliation
+M453,D3,Each tree is annotated with one,agreed (rater 2 quote)
+M453,D4,not applicable,agreed (rater 2 quote)
+M453,D5,We implement DTC and RFC using Weka,agreed (rater 2 quote)
+M453,D6,conduct 5-fold cross-validation on the datasets and,agreed (rater 2 quote)
+M465,split,"Sec. IV-A: ""The training set consists of 9,000 fake news tweets and 6,000 real news tweets, and the test set containing 2,000 news tweets.""",fulltext
+M465,best_result,"Abstract: ""The proposed model performs better than the current state-of-the-art on Twitter and Weibo datasets by 3.27% and 6.83%, respectively.""; Table II: ""SpotFake 0.7777"" (Twitter), ""SpotFake 0.8923"" (Weibo)",fulltext
+M465,hardest_condition,not reported,fulltext
+M465,D1,using early stopping done on validation accuracy.,reconciliation
+M465,D2,the real news is collected from authoritative,reconciliation
+M465,D3,official rumour debunking system of Weibo.,agreed (rater 2 quote)
+M465,D4,not applicable,agreed (rater 2 quote)
+M465,D5,followed by a detailed analysis of the results of proposed,agreed (rater 2 quote)
+M465,D6,"For selecting the correct permutation of hyperparameters,",agreed (rater 2 quote)
+M483,split,"""We randomly choose 80% of news pieces for training and remaining 20% for testing, and the process is performed for 10 times and the average performance is reported."" (Sec 5.2; lines joined)",fulltext
+M483,best_result,"Table 2, TriFN column: BuzzFeed ""Accuracy ... 0.864 +/- 0.026"", ""F1 ... 0.870 +/- 0.019""; PolitiFact ""Accuracy ... 0.878 +/- 0.017"", ""F1 ... 0.880 +/- 0.015""",fulltext
+M483,hardest_condition,not reported,fulltext
+M483,D1,"X = [XL , XU ].",agreed (rater 2 quote)
+M483,D2,randomly choose 80% of news pieces for training and remaining 20%,reconciliation
+M483,D3,"from two platforms with fact-checking: BuzzFeed and PolitiFact,",agreed (rater 2 quote)
+M483,D4,not applicable,agreed (rater 2 quote)
+M483,D5,we ran all,reconciliation
+M483,D6,"for testing, and the process is performed for 10 times and the average",reconciliation
+M138,split,"""we can see the accuracy of the implemented FakeBERT model with 98.90% using the test set."" (Results; no split procedure described)",fulltext
+M138,best_result,"""Classification results demonstrate that FakeBERT provides more accurate results with an accuracy of 98.90%."" (Conclusion)",fulltext
+M138,hardest_condition,not reported,fulltext
+M138,D1,not reported,agreed (rater 2 quote)
+M138,D2,not reported,agreed (rater 2 quote)
+M138,D3,not reported,agreed (rater 2 quote)
+M138,D4,not applicable,agreed (rater 2 quote)
+M138,D5,comparative analysis of the proposed method with the existing benchmarks,reconciliation
+M138,D6,We illustrate the performance of our bidirectional pre-trained model (BERT) achieved an accuracy of 98.90%.,agreed (rater 2 quote)
+M506,split,"Data Preparation: ""Weibo contains 3749 real news and 3783 fake news for training, 1000 fake news and 996 real news for testing.""",fulltext
+M506,best_result,"Performance Analysis: ""The results are promising, with 91.8% average accuracy on Weibo, 92.9% on Weibo-21 and 89.5% on GossipCop.""",fulltext
+M506,hardest_condition,not reported,fulltext
+M506,D1,port the averaged best performance.,reconciliation
+M506,D2,we split it into training and testing data at a ratio of,reconciliation
+M506,D3,Weibo-21 is a newly-released dataset,agreed (rater 2 quote)
+M506,D4,not applicable,agreed (rater 2 quote)
+M506,D5,*: open-sources.,agreed (rater 2 quote)
+M506,D6,port the averaged best performance.,reconciliation
+M342,split,"Sec. 4.3: ""All experiments use k-fold cross-validation with k = 10 with the ratio 80-20 for the train and test sets.""",fulltext
+M342,best_result,"Table 10, GETAE row (Twitter15 Acc, P, R, F1; Twitter16 Acc, P, R, F1): ""GETAE 0.825 0.827 0.831 0.827 0.895 0.897 0.901 0.896""",fulltext
+M342,hardest_condition,not reported,fulltext
+M342,D1,results are obtained for hyperparameters,reconciliation
+M342,D2,All experiments use k-fold cross-validation with k = 10,reconciliation
+M342,D3,"Both datasets are labeled using 4 classes: false, true,",agreed (rater 2 quote)
+M342,D4,not applicable,agreed (rater 2 quote)
+M342,D5,Table 11: Comparison with State-of-the-Art w.r.t. Node Embeddings,agreed (rater 2 quote)
+M342,D6,results are obtained for hyperparameters,reconciliation
+F015,split,"Sec. 4.1 (notes): ""we can divide HOVER into 1126 two-hop claims, 1835 three-hop claims and 1039 four-hop claims""; Sec. 4.3: ""limiting the decomposing agent to access only 20 samples from HOVER or FEVEROUS""",notes
+F015,best_result,"Table 1 (notes transcription): ""Our LoCal 79.93*/73.26*/70.14*/91.09/78.61*""",notes
+F015,hardest_condition,not reported,notes
+F015,D1,not reported,agreed (rater 2 quote)
+F015,D2,limiting the decomposing agent to access only 20 samples from HOVER or FEVEROUS,reconciliation
+F015,D3,FEVEROUS contains claims annotated with evidence from both text and tables from Wikipedia.,agreed (rater 2 quote)
+F015,D4,build an index for the knowledge base accompanying the HOVER and FEVEROUS datasets,reconciliation
+F015,D5,"Due to the discontinuation of second pass used in ProgramFC, we follow PACAR [61],",agreed (rater 2 quote)
+F015,D6,"(* significant improvement over baselines, p < 0.01)",agreed (rater 2 quote)
+F060,split,"Sec. 4 (prompt optimization): ""Prompt optimization is conducted offline using an experience buffer constructed from 150 non-test samples drawn from the FEVER [39] and HOVER [19] datasets.""; Table 2 gives sizes (FEVER 1,332; HOVER 1,332)",fulltext
+F060,best_result,"Sec. 5.4: ""We can see that WKGFC achieved the highest overall balanced accuracy (74.3%), outperforming the best-performing baseline (FIRE, 68.9%) by +5.4 points""",fulltext
+F060,hardest_condition,not reported,fulltext
+F060,D1,constructed from 150 non-test samples,reconciliation
+F060,D2,LIAR-New. [30] updates PolitiFact claims beyond 2021 to reduce,agreed (rater 2 quote)
+F060,D3,and partially correct or ambiguous cases are merged into Factual Re-,agreed (rater 2 quote)
+F060,D4,we first perform coarse-grained retrieval using the Ser-,agreed (rater 2 quote)
+F060,D5,we align the input evidence scope or limit evaluation to appropri-,agreed (rater 2 quote)
+F060,D6,"curacy (74.3%), outperforming the best-performing baseline (FIRE,",agreed (rater 2 quote)
+F093,split,"App. A, Basic Settings: ""We divide the datasets into three parts: training set, validation set, and test set, following a 7:1:2 ratio.""",fulltext
+F093,best_result,"Table 1, PAMAS row (last five values = PolitiFact Acc, P, R, F1, AUC): ""PAMAS 0.9715 0.9477 0.9852 0.9661 0.9735 0.9628 0.9427 0.9739 0.9621 0.9648 0.9643 0.9553 0.9706 0.9594 0.9733""",fulltext
+F093,hardest_condition,not reported,fulltext
+F093,D1,"set, validation set, and test set, following a 7:1:2 ratio.",agreed (rater 2 quote)
+F093,D2,"set, validation set, and test set, following a 7:1:2 ratio.",agreed (rater 2 quote)
+F093,D3,fake news and political misinformation labeled by professional,agreed (rater 2 quote)
+F093,D4,"models: DeepseekV3.1-Chat2 , GPT-5 mini3 , and Qwen3-8B4 . For",agreed (rater 2 quote)
+F093,D5,"randomly selects one model from the three backbone options, intro-",agreed (rater 2 quote)
+F093,D6,"Each metric is calculated 5 times, and the av-",agreed (rater 2 quote)
+F133,split,"Sec. 3.2: ""RTW-AV addresses this by evaluating LLMs on claims collected in real time from Internet, ensuring temporal novelty.""",fulltext
+F133,best_result,"Sec. 4.2: ""Overall, the o1-preview model achieved the highest TripleFact Score (TFS) of 0.788, outperforming other models across nearly all components.""",fulltext
+F133,hardest_condition,"Sec. 4.2: ""This model demonstrated exceptional robustness in human-adversarial testing (OHAPT : 0.718) and real-time validation (ORTW-AV : 0.878)""",fulltext
+F133,D1,Submissions are filtered for redundancy and offen-,agreed (rater 2 quote)
+F133,D2,ing LLMs on claims collected in real time from,reconciliation
+F133,D3,ground-truth labeling until fact-checking consen-,agreed (rater 2 quote)
+F133,D4,"Internet, ensuring temporal novelty.",agreed (rater 2 quote)
+F133,D5,which are detailed in the Table 2.,agreed (rater 2 quote)
+F133,D6,times and then averaged as a result,reconciliation
+F201,split,"In the Weibo dataset, 80% of the dataset is randomly selected as the training set 80%, and the remaining 20% is used as the test set. (Dataset section)",fulltext
+F201,best_result,"The accuracy of the method proposed in this paper outperforms other methods on the three datasets of Weibo, Gossipcop, and Politifact, reaching 91.2%, 90.5%, and 92.6%, respectively (Results)",fulltext
+F201,hardest_condition,not reported,fulltext
+F201,D1,80% of the dataset is randomly selected as the training set ... and the remaining 20% is used as the test set.,agreed (rater 2 quote)
+F201,D2,80% of the dataset is randomly selected as the training set ... and the remaining 20% is used as the test set.,agreed (rater 2 quote)
+F201,D3,FakeNewsNet [50] PolitiFact and GossipCop,reconciliation
+F201,D4,"LLMs, especially GPT-4, to enhance the judgment of BERT.",reconciliation
+F201,D5,not reported,agreed (rater 2 quote)
+F201,D6,Note: the gains in the Results text (0.4 / 1.2 / 3.2) differ from the gains in the abstract (0.7 / 6.8 / 1.3).,agreed (rater 2 quote)
+F322,split,both evaluated on the same set of refined fake news generated by the same generator. (Sec. 4.2.3),fulltext
+F322,best_result,"SALF also refines detectors, improving detection of refined content by up to 7.7%. (Abstract)",fulltext
+F322,hardest_condition,it generates sophisticated fake news that degrades state-of-the-art detection performance by up to 53.4% in Chinese and 34.2% in English on average. (Abstract),fulltext
+F322,D1,not reported,agreed (rater 2 quote)
+F322,D2,not reported,agreed (rater 2 quote)
+F322,D3,"on celebrity gossip, with each article labeled as",agreed (rater 2 quote)
+F322,D4,we employed GPT-4o mini and DeepSeek V3,reconciliation
+F322,D5,"DEF, we adhered to their original settings",reconciliation
+F322,D6,We evaluated the effectiveness of the SALF genera-,agreed (rater 2 quote)
+M405,split,"We conducted 10-fold cross-validation, and used accuracy, precision, recall and F-measure for evaluation. (p. 3, as quoted in notes)",notes
+M405,best_result,"Notes transcription of Table 3(a), not a verbatim sentence: ""SVM_all DSTS Acc 0.896; Rumor P 0.880 R 0.909 F1 0.894""",notes
+M405,hardest_condition,not reported,notes
+M405,D1,"We conducted 10-fold cross-validation, and used accuracy, precision, recall and F-measure for evaluation.",agreed (rater 2 quote)
+M405,D2,the verified rumors came from Sina,reconciliation
+M405,D3,the verified rumors came from Sina's community management center,agreed (rater 2 quote)
+M405,D4,not applicable,agreed (rater 2 quote)
+M405,D5,"We implemented DT, RF and RF-ext using Weka and SVM models with LibSVM.",agreed (rater 2 quote)
+M405,D6,We conducted 10-fold cross-validation,reconciliation
+M416,split,"""We performed 10-fold cross validation while applying classification models."" (Sec 4.2)",fulltext
+M416,best_result,"Table 5: ""Decision Tree: F1 53.24%, F2 97.65%, F1+F2 96.65%""; abstract: ""Best results were obtained from Decision Tree classifier, we got 97% accuracy in predicting fake images from real.""",fulltext
+M416,hardest_condition,not reported,fulltext
+M416,D1,"Eighty six percent of tweets spreading the fake images were retweets, hence very few were original tweets.",agreed (rater 2 quote)
+M416,D2,top 30 users (0.3% of the users) resulted in 90% of retweets,reconciliation
+M416,D3,not reported,agreed (rater 2 quote)
+M416,D4,not applicable,agreed (rater 2 quote)
+M416,D5,We applied two standard algorithms used for classification: Naive Bayes and Decision Tree (J48).,agreed (rater 2 quote)
+M416,D6,"Decision Tree: F1 53.24%, F2 97.65%, F1+F2 96.65%",agreed (rater 2 quote)
+M448,split,"Sec. 5.3: ""We hold out 15% of the events in each dataset for cross-validation, and split the rest of data with a ratio of 3:2 for training and test respectively.""",fulltext
+M448,best_result,"Sec. 5.4: ""On the Twitter dataset, CallAtRumors outperforms competitors by achieving the precision, recall and F-measure of 88.63%, 85.71% and 0.8694 respectively.""",fulltext
+M448,hardest_condition,not reported,fulltext
+M448,D1,"We hold out 15% of the events in each dataset for cross-validation,",agreed (rater 2 quote)
+M448,D2,494 normal events from Snopes and two public,reconciliation
+M448,D3,The polarity of all events are verified on Sina,reconciliation
+M448,D4,not applicable,agreed (rater 2 quote)
+M448,D5,Following the settings in their,agreed (rater 2 quote)
+M448,D6,CallAtRumors Twitter          88.63%      85.71%     0.8715,agreed (rater 2 quote)
+M454,split,"Sec. 4.1.1 (notes): ""we carefully split the tweets concerning the same events (events are discovered with a single-pass clustering method [13]), to make sure they are not contained in both training and testing sets at the same time""",notes
+M454,best_result,"Sec. 4.3 (notes): ""The att-RNN model achieve an overall accuracy of 78.8% on Weibo set and 68.2% on Twitter set""",notes
+M454,hardest_condition,not reported,notes
+M454,D1,Word2Vec 32-d word embeddings pre-trained on each dataset,agreed (rater 2 quote)
+M454,D2,"test set (about 2,000 tweets, 35 other events)",agreed (rater 2 quote)
+M454,D3,non-rumor tweets verified by Xinhua News Agency,reconciliation
+M454,D4,not applicable,agreed (rater 2 quote)
+M454,D5,"neural multimodal baselines adapted from language-vision tasks: VQA* [2], NeuralTalk* [30]",agreed (rater 2 quote)
+M454,D6,100 epochs with early stopping.,agreed (rater 2 quote)
+M466,split,"Abstract (OpenAlex): ""We achieved classification accuracy of approximately 74% on the test set which is a decent result considering the relative simplicity of the model.""",abstract
+M466,best_result,"Abstract: ""We achieved classification accuracy of approximately 74% on the test set""",abstract
+M466,hardest_condition,not reported,abstract
+M466,D1,not reported,agreed (rater 2 quote)
+M466,D2,not reported,agreed (rater 2 quote)
+M466,D3,not reported,agreed (rater 2 quote)
+M466,D4,not applicable,agreed (rater 2 quote)
+M466,D5,not reported,agreed (rater 2 quote)
+M466,D6,not reported,agreed (rater 2 quote)
+M484,split,"Table 1 (LIAR statistics): ""Training set size 10,269 Validation set size 1,284 Testing set size 1,283""",fulltext
+M484,best_result,"Table 2: ""Text + All 0.247 0.274"" (Valid., Test)",fulltext
+M484,hardest_condition,"Dataset section: ""We consider six fine-grained labels for the truthfulness ratings: pants-fire, false, barelytrue, half-true, mostly-true, and true.""",fulltext
+M484,D1,"count for the current statement, it is important to",agreed (rater 2 quote)
+M484,D2,historical counts of inaccurate statements for each,agreed (rater 2 quote)
+M484,D3,by Cohens kappa was 0.82.,agreed (rater 2 quote)
+M484,D4,not applicable,agreed (rater 2 quote)
+M484,D5,We used grid search to tune the hyperparame-,agreed (rater 2 quote)
+M484,D6,best result on the test data.,reconciliation
+M508,split,"Weibo is a widely used Chinese dataset in fake news detection. The training set contains 3, 749 real news and 3, 783 fake news, and the test set contains 1, 996 news. (Sec. 4.1)",fulltext
+M508,best_result,"0.7%, 6.8% and 1.3%improvements in overall accuracy on Weibo, Politifact and Gossipcop, respectively. (Abstract; missing space as in original)",fulltext
+M508,hardest_condition,not reported,fulltext
+M508,D1,a model for 50 epochs and chose the epoch getting the best test,agreed (rater 2 quote)
+M508,D2,more than 70% of tweets,reconciliation
+M508,D3,"domains of FakeNewsNet [36] repository, respectively.",agreed (rater 2 quote)
+M508,D4,not applicable,agreed (rater 2 quote)
+M508,D5,prefer methods that provide pre-trained models or source code,agreed (rater 2 quote)
+M508,D6,accuracy among them as the final result to avoid over-fitting.,agreed (rater 2 quote)
+M349,split,"we followed the same data partitioning method and few-shot setting (with K-shot, where K ranges from 16 to 128) as in previous studies. (Sec. 5.1.1, as quoted in notes)",notes
+M349,best_result,"On the PolitiFact dataset, CAPE-FND achieves an accuracy of 78.1%, which is a notable improvement over GPT-4.0's 75.0%. (as quoted in notes)",notes
+M349,hardest_condition,"few-shot setting (with K-shot, where K ranges from 16 to 128)",notes
+M349,D1,"evaluate candidate programs on validation set, keep best.",agreed (rater 2 quote)
+M349,D2,Extensive zero-shot and few-shot experiments using GPT-3.5-turbo,reconciliation
+M349,D3,"FakeNewsNet (PolitiFact, GossipCop) and FANG.",agreed (rater 2 quote)
+M349,D4,Extensive zero-shot and few-shot experiments using GPT-3.5-turbo across multiple public datasets,reconciliation
+M349,D5,we followed the same data partitioning method and few-shot setting,reconciliation
+M349,D6,accuracy is selected as the primary evaluation metric,agreed (rater 2 quote)
+F019,split,"Sec. 2.1: ""we preprocess the datasets with deduplication and temporal data split to avoid possible performance overrating led by data leakage for the SLM""",fulltext
+F019,best_result,"Table 5, ARG row (Chinese = Weibo21 macF1, Acc, F1real, F1fake; then English = GossipCop): ""ARG 0.784 0.786 0.804 0.764 0.790 0.878 0.926 0.653""",fulltext
+F019,hardest_condition,"Sec. 2.1: ""we preprocess the datasets with deduplication and temporal data split to avoid possible performance overrating led by data leakage for the SLM""",fulltext
+F019,D1,deduplication and temporal data split to avoid,agreed (rater 2 quote)
+F019,D2,deduplication and temporal data split to avoid,agreed (rater 2 quote)
+F019,D3,"GossipCop (Shu et al., 2020) for evaluation.",agreed (rater 2 quote)
+F019,D4,Large Language Model We evaluate GPT-3.5-,agreed (rater 2 quote)
+F019,D5,this group used the same BERT as the text encoder.,agreed (rater 2 quote)
+F019,D6,We report the testing result on the best-validation,agreed (rater 2 quote)
+F039,split,"Sec. 4.1.1: ""In previous work [15], they processed these datasets by deduplication and dividing the data temporally. This approach helps prevent overestimating the SLM performance due to potential data leakage.""",fulltext
+F039,best_result,"Table 1, TED row (ARG-EN macF1, Acc, F1real, F1fake; then ARG-CN): ""TED(Ours) 0.803 0.892 0.932 0.674 0.795 0.798 0.815 0.774""",fulltext
+F039,hardest_condition,"Sec. 4.1.1: ""they processed these datasets by deduplication and dividing the data temporally""",fulltext
+F039,D1,"previous work [15], they processed these datasets by deduplication",agreed (rater 2 quote)
+F039,D2,and dividing the data temporally. This approach helps prevent,agreed (rater 2 quote)
+F039,D3,dataset Weibo21 [32] and the English dataset GossipCop [38].,agreed (rater 2 quote)
+F039,D4,our framework TED. The LLM used is GPT-4o-mini accessed via,agreed (rater 2 quote)
+F039,D5,for the baselines are taken from Hu et al. [15].,agreed (rater 2 quote)
+F039,D6,statistically significant (t-test with p-value<0.01).,agreed (rater 2 quote)
+F074,split,"Sec. 4.1, Implementation Details: ""The attack target set contains fake news instances correctly classified by both the surrogate and target detectors""",fulltext
+F074,best_result,"Table 2, EvoSM row, Twitter (GAT, GCN, SAGE, Bi-GCN, SINCon; ASR|confidence drop): ""EvoSM (Ours) 0.36|0.32 0.48|0.40 0.41|0.25 0.21|0.12 0.31|0.26""",fulltext
+F074,hardest_condition,"Table 3, EvoSM row (PolitiFact then Gossipcop): ""EvoSM (Ours) 0.85|0.82 0.79|0.76 0.91|0.69 0.77|0.75 0.82|0.66 0.45|0.37 0.46|0.41 0.15|0.13 0.51|0.20 0.41|0.19""",fulltext
+F074,D1,not reported,agreed (rater 2 quote)
+F074,D2,not reported,agreed (rater 2 quote)
+F074,D3,fact-checking websites PolitiFact and Gossipcop.,reconciliation
+F074,D4,not reported,reconciliation
+F074,D5,All baselines are implemented in the same environ-,agreed (rater 2 quote)
+F074,D6,report the average ASR and conﬁdence drop ∆c over ﬁve runs.,agreed (rater 2 quote)
+F102,split,"We use the training set of the benchmark [20] for experience accumulation and the test set for evaluation, with the two sets being completely disjoint. (p. 6, as quoted in notes)",notes
+F102,best_result,Extensive experiments show that VIGOR improves veracity classification by 7.16% and explanation quality by 5.72% over existing methods. (Abstract),notes
+F102,hardest_condition,not reported,notes
+F102,D1,with the two sets being completely disjoint.,reconciliation
+F102,D2,not reported,agreed (rater 2 quote)
+F102,D3,not reported,agreed (rater 2 quote)
+F102,D4,not reported,agreed (rater 2 quote)
+F102,D5,"GPT-4o-mini (Zero-shot, Few-shot CoT, ReAct, Fine-tuned)",reconciliation
+F102,D6,each experiment was repeated five times and the average performance was reported.,agreed (rater 2 quote)
+F142,split,"as a zero-shot method, ZoFia consistently outperforms all zero-shot baselines and even most few-shot methods. (Sec. 5.2)",fulltext
+F142,best_result,"ZoFia's advantages are particularly pronounced, with its accuracy (91.52%) and F1-Score (87.88%) not only far exceeding other zero-shot methods (Sec. 5.2)",fulltext
+F142,hardest_condition,not reported,fulltext
+F142,D1,zero-shot methods are based on DeepSeek-v3.,agreed (rater 2 quote)
+F142,D2,The results clearly show that as a zero-shot,reconciliation
+F142,D3,the available version publicly re-released in (Su,reconciliation
+F142,D4,exclude dataset-associated fact-checking domains,agreed (rater 2 quote)
+F142,D5,with reliable metrics from the existing works (Jin,agreed (rater 2 quote)
+F142,D6,"LLMs, we set the temperature to 0.",agreed (rater 2 quote)
+F203,split,"""Unless specified otherwise, all experiments were conducted on 200 randomly sampled instances per dataset, evaluated using an Exact Match (EM) criterion"" (Sec IV; lines joined)",fulltext
+F203,best_result,"Table III, Llama group: ""+ Tool-MAD 74.0 77.0 78.5 66.5 74.0"" (FEVER, FEVEROUS, FAVIQ, AVeriTeC, Average)",fulltext
+F203,hardest_condition,"""Tool-MAD maintains stable performance despite the domain shift from Wikipedia-style fact verification to biomedical question answering."" (Sec IV-D; lines joined)",fulltext
+F203,D1,conducted on 200 randomly sampled instances per dataset,reconciliation
+F203,D2,as backbone models in our Tool-MAD framework,reconciliation
+F203,D3,"datasets: FEVER [27] and FEVEROUS [28], which are based",agreed (rater 2 quote)
+F203,D4,We employ GPT-4o-mini [33] and Llama-3.3-70B-Instruct-,agreed (rater 2 quote)
+F203,D5,with single agent reasoning and multi-agent debate baselines,reconciliation
+F203,D6,ACCURACY AND 95% CONFIDENCE INTERVALS ACROSS DATASETS,reconciliation
+F250,split,"To rigorously prevent data leakage and artificial performance inflation in the CAMR module, we enforce a strict temporal split between the training memory bank and the test evaluation sets. (App., item 3)",fulltext
+F250,best_result,"Table 1 row: ""MCTL (Ours) 89.42±0.33 89.38±0.39 91.54±0.29 89.06±0.35 87.03±0.37 86.71±0.43"" (Weibo21, PolitiFact, XFacta Acc/Macro-F1)",fulltext
+F250,hardest_condition,"module, we enforce a strict temporal split between the training memory bank and the test evaluation sets.",fulltext
+F250,D1,a cosine similarity exceeding 0.95 with any test,agreed (rater 2 quote)
+F250,D2,"module, we enforce a strict temporal split between",agreed (rater 2 quote)
+F250,D3,dataset widely adopted by recent detection methods,agreed (rater 2 quote)
+F250,D4,official training split as CAMR,reconciliation
+F250,D5,All baseline evaluations are con,reconciliation
+F250,D6,deviation across N = 5 independent runs; MCTL,agreed (rater 2 quote)
+F360,split,"""DEFAME performs robustly across all benchmarks without task-specific tuning or training data."" (Sec 5.3; lines joined)",fulltext
+F360,best_result,"""DEFAME achieves an accuracy of 70.5% on the AVeriTeC benchmark and surpasses the previous SOTA (Cao et al., 2023) that deploys a CoT LLM approach."" (Sec 5.3; lines joined)",fulltext
+F360,hardest_condition,"""All claims are sampled from fact-checking articles from the period between November 1, 2023, and January 18, 2025-notably, after the October 2023 knowledge cutoff of GPT-4o"" (Sec 4; lines joined)",fulltext
+F360,D1,across all benchmarks without task-specific tuning or train-,agreed (rater 2 quote)
+F360,D2,across all benchmarks without task-specific tuning or train-,agreed (rater 2 quote)
+F360,D3,claims sourced from actual fact-checking articles on the,reconciliation
+F360,D4,only after the knowledge cutoff date.,agreed (rater 2 quote)
+F360,D5,Values marked with * were derived from reported numbers.,agreed (rater 2 quote)
+F360,D6,the standard deviation.,agreed (rater 2 quote)
+F018,paradigm,We equip the agent with the ability to query Google by leveraging the Reasoning and Acting (ReAct) framework,Sec 2.1
+F018,paradigm,"Based on this observation, the model can decide to either return a final answer or retrieve information with a different query.",Sec 2.1
+F018,split_category,"We sampled 500 claims for each response category, leading to a total of 3,000 unique fact-checks to be parsed.",Sec 2.2.1
+F018,best_result,TABLE 1 Comparison of accuracy of all conditions on the PolitiFact dataset.,Table 1 caption
+F018,best_result,"even without contextual information, GPT-3.5 and GPT-4 demonstrate good performance of 63-75% accuracy on average, which further improves to above 80 and 89% for non-ambiguous verdicts when context is incorporated.",Sec 4
+F018,hardest_result,We address this in the paper by testing the ability of the models to detect misinformation after the training end date of the models. We found no reduction in performance for fact-checks after the training end date.,Sec 4
+F018,hardest_result,Accuracy and F1 score for the fact-checking with context on the multilingual dataset.,Table 3 caption
+F018,multilingual_model,we compare the performance of GPT-3.5 both with context and without context in English and in the original language.,Sec 2.2.2
+F018,expl_type,"in our framework, agents explain their reasoning and cite the relevant sources from the retrieved context.",Abstract
+F018,expl_evaluated,"Figures 2, 3 showcase two correctly classified and two incorrectly assessed verdicts.",Sec 2.1
+F018,D1,"The No-Context condition refers to the model being prompted to categorize a claim into the veracity categories, without being given any context, or the ability to retrieve context.",Sec 2.2.1
+F018,D2,"In the Context condition, the agent is capable of formulating Google queries to retrieve information pertinent to the claim.",Sec 2.2.1
+F018,D3,"The dataset used in this experiment consists of a database of fact-checked claims by PolitiFact (Misra, 2022).",Sec 2.2.1
+F018,D4,"To prevent the model from uncovering the fact-check itself, we filter the returned Google search results for all domains present in the dataset.",Sec 2.1
+F018,D4,"As the training data of both models is private, data leakage is a significant concern for fact-checks published before that date.",Sec 3.1
+F018,D5,"We therefore run four conditions, GPT-3.5 with context and without context, and GPT-4 with and without context.",Sec 2.2.1
+F018,D6,The bands represent one standard error.,Figure 5 caption
+F018,q5_code,"The raw data supporting the conclusions of this article will be made available by the authors, without undue reservation.",Data availability statement
+F069,paradigm,LLM-based fact verification implemented through a multi-agent system,Abstract (Springer page)
+F069,split_category,requires no extensive task-specific training data,Abstract (Springer page)
+F069,datasets,We evaluated our approach using an existing multilingual text fake news dataset and a novel multilingual short-form video fake news dataset (MSVFD).,Abstract (Springer page)
+F069,best_result,Experimental results show our approach outperforms leading supervised and LLM-based prompting methods.,Abstract (Springer page)
+F069,multilingual_model,multilingual fake news detection for content that incorporates multiple languages within a single news item,Abstract (Springer page)
+F090,paradigm,The grader decides whether to retrieve information from the vector store or use the Tavily Search application programming interface,"Methods, CRAG System"
+F090,paradigm,"If not, additional information is retrieved, or the answer is regenerated until it meets the criteria.","Methods, CRAG System"
+F090,split_category,"One real-world dataset and one synthesized dataset, each containing 500 claims, were used to evaluate the performance of these models.",Abstract
+F090,best_result,"The CRAG and SRAG models outperformed all others, achieving accuracies of 0.972 and 0.973, respectively.",Abstract; Table 3
+F090,baseline_gap,"The baseline GPT-4 model achieved an accuracy of 0.856, which increased to 0.946 with the implementation of the naive RAG system. Further improvements were observed with the LOTR-RAG model reaching an accuracy of 0.951.",Results
+F090,cost_or_latency,maintaining a low computational expense of less than US $0.08 per query in real-time applications,Discussion
+F090,expl_type,You will have to give me the title and author of the context you referred to in one sentence.,Table 2 (answer prompt)
+F090,q5_code,All relevant data and code used in this study are publicly available at GitHub,Data Availability
+F090,D1,"Both datasets were balanced, with 50% of the claims being true and 50% false.","Methods, Data"
+F090,D3,The first dataset comprises 500 claims from social media posts and news outlets obtained via Kaggle,"Methods, Data"
+F090,D3,The second dataset consists of 500 synthesized claims generated by GPT-4 using the context dataset of peer-reviewed academic papers.,"Methods, Data"
+F090,D4,"an LLM-optimized search engine developed by Tavily, which efficiently aggregates and ranks data from multiple sources","Methods, CRAG System"
+F090,D4,GPT-4 functions as a grader in this framework,"Methods, CRAG System (model version and claim dates not reported)"
+F090,D5,"This dataset was integrated with GPT-4 to develop multiple RAG-enhanced models: the naive RAG, Lord of the Retrievers (LOTR)-RAG, corrective RAG (CRAG), and self-RAG (SRAG).",Abstract
+F090,D6,"The P value from the confusion matrix, used to evaluate if the model's performance significantly differs from random guessing, was <.001 for all cases",Results
+F112,paradigm,multiple specialized agents using Large Language Models (LLMs) to collaborate while building and referencing a dynamic shared knowledge graph,Abstract (Springer page)
+F112,datasets,Experiments conducted on diverse political news article datasets,Abstract (Springer page)
+F112,best_result,"achieving an F1 of 0.901 for bias detection (vs. 0.287 RAG, 0.713 LLM-only) and an F1 of 0.794 for fact-checking (vs. 0.661 RAG, 0.720 LLM-only)",Abstract (Springer page)
+F112,D5,"comparing three approaches-RAG baseline, LLM-only, and KG-augmented system-with statistical significance testing",Abstract (Springer page)
+F170,paradigm,"By synthesizing evidence from both text and image modalities and incorporating agent-based refinement, CRAVE ensures consistency and diversity in evidence representation.",Abstract
+F170,paradigm,Additional queries are generated based on inconsistencies with the narrative,Sec III-B1b
+F170,split_category,Table II demonstrates that the binary veracity prediction results of our zero-shot model CRAVE improve upon the state-of-the-art results,Sec V-A
+F170,best_result,CRAVE 0.82 0.80 0.80 0.78 0.81 0.85 0.73 (0.64),"Table II, CRAVE row (VERITE T/F, T/O, T/M; MMFakeBench; 5PilsOOC; NewsCLIPpings; DP)"
+F170,baseline_gap,GPT 4 (V) 0.78 [22] 0.75 [18],Table III
+F170,cost_or_latency,"significant computational cost and latency (~4 minutes serially, ~1 minute in batches)",Sec VII
+F170,expl_type,While our explanation explicitly cites the narratives used with the narrative themselves being annotated with sources used,Sec VIII
+F170,expl_evaluated,"out of 56 participants, 39 met these criteria",Sec V-D
+F170,q5_code,the code and data supporting this study will be made publicly available upon acceptance,Sec III-C
+F170,D1,"The choice of K = 4 was determined through experimentation ... on Real-world fake news benchmark Verite, 5pilsOOC, and DP",Sec III-B1a
+F170,D1,we adopt a static clustering with K=4,Figure 4 caption
+F170,D2,our zero-shot model CRAVE,Sec V-A
+F170,D3,some errors stem from questionable dataset labels,Sec V-E
+F170,D4,"News articles are retrieved from fact-checking databases (e.g., Snopes, PolitiFact, Full Fact)",Sec III-A
+F170,D4,crucially also a fact-checking article debunking the claim,Figure 2 caption
+F170,D5,For Verite and 5PilsOOC we report the accuracy using the evidence that came with the datasets in italics.,Table II caption
+F170,D6,"TABLE II: Accuracy comparison against state-of-the-art methods, across datasets.",Table II caption
+F175,paradigm,"By default, the reasoning layer consists of three concurrently executed agents, each instantiated from a ~70B-scale multimodal language model",Sec IV-A3
+F175,split_category,"We evaluate our method on the NewsCLIPpings [53] dataset, which contains realistic image-text pairs reflecting common visual misinformation. Following prior work [50], we report overall and class-wise accuracy.",Sec IV-A1
+F175,best_result,"As reported in Table I, OR2 -MAS achieves the highest overall accuracy among all compared methods.",Sec IV-B
+F175,best_result,OR2 -MAS 0.920 0.914 0.926,Table I
+F175,baseline_gap,E2LVLM [51] 0.899 0.903 0.894,Table I (rows aligned in layout text)
+F175,cost_or_latency,"we additionally deploy three backup agents instantiated from smaller ~30B-scale models, which are activated on demand",Sec IV-A3
+F175,hardest_result,OR2 -MAS maintains stable performance under increasing noise.,Sec IV-D1
+F175,D1,with conservative thresholds to prioritize robustness,Sec IV-A3
+F175,D3,We evaluate our method on the NewsCLIPpings [53] dataset,Sec IV-A1
+F175,D4,responsible for acquiring up-to-date and relevant multimodal evidence from open web sources,Sec III-B
+F175,D5,We compare OR2 -MAS with representative methods from three paradigms,Sec IV-A2
+F175,D5,"As reported in Table I, OR2 -MAS achieves the highest overall accuracy among all compared methods.",Sec IV-B (no statement whether baselines were re-run)
+F175,D6,Experiments on multimodal fact-checking benchmarks show that OR2 -MAS achieves strong performance,Abstract
+F215,paradigm,"a fine-tuned version of the large language model llama-2-7b, called ""mohammedbriman/llama-2-7b-chat-turkish-instructions,"" was used for Turkish instructions",Abstract (OpenAlex)
+F215,paradigm,training was also conducted with the smaller language model Phi-3 (Phi-3-mini-4k-instruct) in four scenarios,Abstract (OpenAlex)
+F215,datasets,fake news detection was performed using deep learning methods on tweets and their credibility scores from a Turkish Twitter news dataset,Abstract (OpenAlex)
+F215,best_result,"In the developed models, F1 scores ranged from 0.74 to 0.99.",Abstract (OpenAlex)
+F215,D5,"In another study that also used deep learning methods for fake news detection in Turkish, the models achieved F1 scores between 0.828 and 0.947.",Abstract (OpenAlex)
+F254,paradigm,We use Llama 3.1 (8B) and gpt-4o-mini as LLMs for claim verification stage,Sec 4
+F254,paradigm,The Verifier model used for Best-of-N in TTS setting is based on the Llama-3.2-3B model.,Sec 4
+F254,split_category,"It comprises 9935 training, 3084 validation and 2495 test claims. We employ their training set to train the verifier model",Sec 4
+F254,best_result,"Adaptive BoN, which invokes TTS based on the predicted claim complexity, improves over top-1 decoding by 18.8% and self-consistency by 16.69% (Macro-F1 on QuanTemp).",Sec 5.2
+F254,best_result,Adaptive BoN (V ERIFIER FC) 44.27 73.52 43.93 53.91 60.84 21.43 56.21 49.70 42.44 44.13,Table 1 (Llama-3.1 8B block)
+F254,hardest_result,We use its evaluation set (200 claims) to test the generalization capabilities of our verifier (trained on QuanTemp) to other types of complex claims.,Sec 4
+F254,cost_or_latency,We observe that Adaptive Bon is less time intensive (1.8×) as it adaptively scales inference computation,Sec 5.3
+F254,q5_code,Our code and data can be found at https://github.com/VenkteshV/VerifierFC,Abstract
+F254,D1,We employ their training set to train the verifier model and create representations for the complexity classes,Sec 4
+F254,D3,corresponding expert fact-checker verdicts,Sec 3.1
+F254,D4,which comprises an initial retrieval of top-100 results for each claim using BM25 (Elasticsearch).,Sec 4
+F254,D5,"The Oracle finetuned row reflects state-of-the-art NLI models (e.g., RoBERTa-large) trained on human-written justifications and provided those at inference.",Sec 5.2
+F254,D6,We employ a temperature of 0.45 for generating diverse reasoning paths in TTS setting.,Sec 4
+F268,paradigm,"We also benchmark classical models, fine-tuned Small Language Models, and zero- or few-shot Large Language Models",Abstract
+F268,paradigm,"We evaluate open-source models such as LLaMA 3.1 (8B), LLaMA 3.2 (3B), DeepSeek v3.2 (685B)",Classification Experiments
+F268,split_category,We use 5-fold stratified cross-validation to maintain class balance across folds,Experimental Setup
+F268,best_result,"Classical models show stable performance, with Logistic Regression and Qwen (8B) achieving the best result (macro-F1 = 0.791).",Classical ML section; Table 4
+F268,best_result,LLaMA 3.1 (8B) and DeepSeek-V3.2 (685B) achieve competitive macro-F1 scores near 0.74,LLM section
+F268,best_result,"GPT-5.1 reaches a macro-F1 of 0.786, and GPT-5.2 achieves 0.780",LLM section
+F268,q1_public_data,the dataset build in this paper is publicly available here: https://zenodo.org/records/18190030,Ethics Statement and Dataset Availability
+F268,D1,This step removed 5.18% of messages,Dataset Construction
+F268,D1,"We optimized hyperparameters (learning rate, weight decay) using nested cross-validation",Classification Experiments
+F268,D2,"Some groups have much higher concentrations of misinformation, with proportions exceeding 60% and, in a few cases, approaching 100%.",Group-Level Distribution
+F268,D3,"At the end of this stage, Fleiss' Kappa reached 0.65",Expert Medical Annotation
+F268,D3,a final Fleiss' Kappa value of 0.621,Limitations
+F268,D4,rather than in curated fact-checking portals or public social platforms,Introduction
+F268,paradigm,"Classical models show stable performance, with Logistic Regression and Qwen (8B) achieving the best result",Classical ML section; Table 4
+F268,D5,"This evaluation framework provides a rigorous and comparable basis for assessing classical models, fine-tuned SLMs, and in-context LLMs under the same conditions.",Experimental Setup
+F268,D6,"To further reduce sampling variance, we repeat the entire cross-validation process eight times with controlled shuffling",Experimental Setup
+F268,D6,Statistical significance between competing models is assessed using the paired Wilcoxon test over cross-validation runs,Experimental Setup
+F289,paradigm,We propose an interpretable generation framework that simulates the iterative misinformation transformation through role-playing agents.,Sec 1 contributions
+F289,paradigm,Generation is performed using Llama-3.1-8B-Lexi-Uncensored-V2,Sec 3.5
+F289,split_category,"The dataset is split into Train, Dev, Test with 80%/10%/10% ratio. The Test set is used for claim generation in our framework",Sec 4.1
+F289,best_result,all models suffer significant drops on generated claims: up to 35.6 percentage points (49.7%) for encoder-based models and up to 32.0 percentage points (46.3%) for decoder-based models.,Sec 5.3; Table 10
+F289,hardest_result,"Table 10: Macro Average Precision (P), Recall (R) and F1 scores for each model across grouped claims: Original, Round 1, Round 2, and Round 3.",Table 10 caption
+F289,cost_or_latency,"Generating 10,170 claims and labeling them took about 2 days.",Sec 4.2
+F289,q1_public_data,we do not release any generated claims,Ethical Considerations
+F289,D1,while the Train and Dev sets are used to finetune the encoder-based misinformation classifiers,Sec 4.1
+F289,D3,classification depends on LLM-generated labels rather than gold-standard expert labels,Limitations
+F289,D3,We automate this process using a structured labeling pipeline using Llama-3.1-8B-Instruct,Sec 3.6
+F289,D3,we compare label assignments between human annotators and GPT-4o-mini,"App. (human evaluation, Figure 8)"
+F289,D2,"The dataset is split into Train, Dev, Test with 80%/10%/10% ratio.",Sec 4.1
+F289,D4,we reuse the gold evidence originally used by PolitiFact to debunk the original claim as the basis for evaluating its generated variants,Sec 4.2
+F289,D4,Table 1 shows the raw dataset distribution up to 17 March 2025.,Sec 3.4
+F289,D5,"This aligns with prior findings that stylistic perturbations can reduce fake news detectors F1 score performance up to 38% (Wu et al., 2024).",Sec 5.3
+F326,paradigm,"we propose MisAgent, a Delphi-inspired multi-agent framework in which specialized agents collaboratively integrate multimodal cues with external evidence.",Abstract
+F326,task,Each video is (1) first labeled as Real or Fake and is then (2) further classified into a fine-grained taxonomy.,Sec 3.2
+F326,task,Each question contains one correct option and three distractors.,Sec 3.3
+F326,split_category,"Only QA pairs that pass both adversarial filtering and expert verification are retained, yielding a challenging and coherent evaluation set",Sec 3.4
+F326,best_result,"achieving a 1.58% absolute accuracy gain over strong GPT-4o (Hurst et al., 2024) when paired with InternVL-3-38B",Sec 5.1
+F326,best_result,InternVL-3-38B (M IS AGENT) × 94.21 92.75 60.26 89.83 83.48 77.19 80.75 (5.16%,Table 2 row
+F326,hardest_result,"While MLLMs perform reasonably on basic video perception, they struggle with misinformation attribution, which requires identifying deceptive mechanisms.",Sec 5.1
+F326,q5_code,Data and code are available at: https://github.com/zzeng1998/MisVideoQA.,footnote 1
+F326,D1,"To eliminate redundancy and prevent data leakage, we apply rigorous textual similarity filtering to remove near-duplicate videos",Sec 3.1
+F326,D3,All labels are finalized through unanimous agreement by at least three expert annotators with graduate-level training in computer science or social sciences.,Sec 3.2
+F326,D3,"we use Qwen-VL-Max (Bai et al., 2025b) to generate and verify a progressive six-step QA chain",Sec 3.3
+F326,D4,"we source videos exclusively from authoritative fact-checking repositories, namely PolitiFact",Sec 3.1
+F326,D4,"Our initial collection contains 10,366 videos from 2017 to 2025",Sec 3.1
+F326,D4,it constructs queries to retrieve verifiable facts from authoritative sources such as Wikipedia and Google News.,Sec 4.3
+F326,D5,"any QA pair correctly answered by all three representative models: GPT-4o (Hurst et al., 2024), InternVL-3 (Zhu et al., 2025), and Qwen2.5-VL (Bai et al., 2025b), is deemed insufficiently challenging and excluded.",Sec 3.4
+F326,D6,"we set the sampling hyperparameter of the off-the-shelf MLLMs, ""do_sample = False"" or ""Temperature = 0"", to guarantee consistency in the prediction outputs.",App. C
+C00001,eligibility,"We introduce a multi-agent framework in which a story agent, an image agent, and a critic agent collaborate to produce fake social media posts",Abstract
+C00001,eligibility,benchmark 16 open- and closed-source MLLMs for automated detection,Abstract
+C00001,paradigm,"We propose a multi-agent framework for generating high-fidelity multimodal social media fake news, in which an LLM-based story generator, an image generator, and a critic agent collaborate",Sec 1 contributions
+C00001,paradigm,We benchmark 16 MLLMs under both direct prompting and structured chain-of-thought settings.,Sec 1
+C00001,datasets,"Nature science reports (1,947) (Nature, 2024), NIH health news releases (1,429) (National Institute of Health, 2024), and Snopes entertainment articles (1,131)",Sec 4.1
+C00001,split_category,"We curate 4,507 copyright-free news articles ... For each article, we generate paired true/fake shortform posts",Sec 4.1
+C00001,best_result,"most MLLMs fall far short of human-level detection performance, achieving as low as 52.50% accuracy compared to 97.33% for human annotators",Sec 1
+C00001,best_result,"GPT-5.5 with CoT further pushes the performance to a near-perfect level, obtaining the highest F1 scores on all three datasets: 99.50 on NIH, 99.38 on Nature, and 98.75 on Snopes.",Sec 4.2
+C00001,best_result,"Qwen3-VL-8B with CoT obtains the best averaged performance, reaching 73.36 F1",Sec 4.2
+C00001,baseline_gap,"direct one-shot generation, generation without the Critic Agent, generation without iterative revision, and the full pipeline obtain G-Eval-style quality scores of 4.374, 4.314, 4.428, and 4.540, respectively",Sec 4.1
+C00001,hardest_result,"Snopes yields the lowest F1 score in 25 out of ... 32 model-prompt settings, even when models perform well on NIH and Nature",Sec 4.2
+C00001,expl_evaluated,Table 2 compares model predictions for each verification dimension against human annotations,Sec 4.3
+C00001,q5_code,Code and data are available at https://github.com/xiuzhenzhang/Multimodal,Abstract
+C00001,q5_code,our code and data will be available upon registered request for ethical research purposes only and without re-sharing possibility,Ethical Considerations
+C00001,D1,"direct prompting, which measures intrinsic fakenews detection ability, and structured CoT prompting",Sec 4.2
+C00001,D2,"We benchmark 16 SOTA MLLMs, including 13 open-source and 3 proprietary models, on the three datasets generated by our framework",Sec 4.2
+C00001,D3,fake posts introduce counterfactual deviations in a concise newsfeed style,Sec 4.1
+C00001,D3,"True posts are longer than fake posts on average, with 103.93 versus 76.16 words.",Sec 4.1
+C00001,D3,"One annotator obtains substantially lower accuracy (57.72%) than the other three annotators (97.33%, 86.00%, and 95.00%) and is excluded.",Sec 4.3
+C00001,D4,Snopes. 2024. https://www.snopes.com/category/ Entertainment/. Accessed: 2024-11-05.,References
+C00001,D5,"For each model, we evaluate direct prompting, which measures intrinsic fakenews detection ability, and structured CoT prompting, which follows a human verification workflow",Sec 4.2
+C00001,D6,"Results (%) report macro F1-score (F1), Accuracy (Acc), and Area Under the Curve (AUC).",Table 1 caption
+C00001,D3,yielding a Fleiss’ κ of 0.78,Sec 4.3
+C00002,eligibility,"HARIS consists of a high-level reasoning agent that focuses on constructing the main verification chain, generating factual questions when more information is needed, and a lowlevel search agent that iteratively retrieves more information",Abstract
+C00002,paradigm,"HARIS consists of two specialized large language model (LLM) agents: a high-level reasoning agent and a low-level search agent, both trained using reinforcement learning (RL)",Sec 1
+C00002,paradigm,We conduct all training experiments using the Qwen3-4B model,Sec 4.3
+C00002,paradigm,"These results suggest that our multi-agent, decoupled approach offers distinct advantages.",App. B.3
+C00002,split_category,"For training, we sample 7,200 examples from the combined EX-FEVER and HOVER training data. For evaluation, following Wang and Shu (2023), we sample 500 instances from the test set of each dataset using stratified sampling",Sec 4.1
+C00002,best_result,"on the HOVER dataset, HARIS achieves 62.80% accuracy in the 3-hop setting and 61.00% in the 4-hop setting, surpassing other strong GPT-4o-powered baselines",Sec 5.1
+C00002,best_result,HARIS 69.31 69.40 62.33 62.80 59.84 61.00 80.12 80.20 73.93 74.20 60.80,Table 1 row
+C00002,baseline_gap,Search-o1 68.72 69.00 59.34 59.80 54.90 56.60 77.41 77.80 72.08 72.80 52.40,Table 1 row
+C00002,hardest_result,"To further assess generalizability, we also evaluate the accuracy on 500 positive4 test samples from CHECKWHY",Sec 4.1
+C00002,hardest_result,"HARIS achieves the highest F1 score of 88.93%, outperforming all compared systems",App. B.4
+C00002,expl_type,The search agent performs iterative retrievals (<search>) and report relevant information (<report>) back to the reasoning agent.,Figure 2 caption
+C00002,q5_code,Code: https://tinyurl.com/4f9vcavp,footnote 1
+C00002,D1,"For training, we sample 7,200 examples from the combined training sets of EX-FEVER and HOVER",App. A.1
+C00002,D2,"To evaluate whether the coordinated reasoning- search mechanism in HARIS generalizes beyond ... Wikipedia-style retrieval, we conduct an additional experiment on SciFact",App. B.4
+C00002,D3,"HOVER (Jiang et al., 2020): A dataset created for many-hop claim verification, featuring claims that require 2 to 4-hop reasoning across multiple Wikipedia articles.",Sec 4.1
+C00002,D4,"We utilize the Wikipedia corpus provided by FlashRAG (Jin et al., 2024) for this purpose, indexed using a E5-small model for dense retrieval.",Sec 4.3
+C00002,D5,"To enable direct comparison on the same base model, we run the baselines using Qwen3-4B as the base LLM.",App. B.1
+C00002,D5,"For consistency, we adapt each baseline to the same experimental setup wherever possible.",App. A.3
+C00002,D6,"Key hyperparameters include: rollout group size of 5, tensor parallel size (tp) of 2, batch size of 48, temperature of 1.0, learning rate of 1e-6, and KL coefficient of 0.001.",App. A.5.2
+C00003,eligibility,"we propose PARD, a ProtocolAdaptive Role-Specific multi-agent framework that decomposes verification into factual, logical, and contextual dimensions",Abstract
+C00003,paradigm,"The Analysis Layer performs reasoning through three role-specialized agents: the Factual Analyzer, Logical Analyzer, and Contextual Analyzer. The Governance Layer regulates collaboration and interaction dynamics through four meta-agents",Sec 3.3
+C00003,paradigm,"Notably, the Factual Analyzer leverages external retrieval tools to search for evidence.",Sec 3.3.1
+C00003,split_category,The policy network and Strategic Experience Memory are warmed up and optimized on the LIAR-RAW+ training set. Final evaluations are conducted on the RAWFC and LIAR-RAW test sets.,Sec 4.1
+C00003,datasets,"500 training and 200 testing instances were randomly sampled and annotated across factual, logical, and contextual dimensions via a human-guided, LLM-assisted annotation process",Sec 4.1
+C00003,best_result,Ours (PARD) ... 62.09 59.49 58.76 32.38 30.61 30.70,Table 2 row
+C00003,best_result,PARD achieves the highest Precision (62.09%) on RAWFC and the second-best Precision (32.38%) and Macro-F1 (30.70%) on LIAR-RAW within the generative category,Sec 4.2
+C00003,baseline_gap,DeReC-qwen 65.58 64.56 64.60 35.94 33.13 32.24,Table 2 row
+C00003,baseline_gap,"While the DeReC framework (Qazi et al., 2025) leads in predictive performance across benchmarks",Sec 4.2
+C00003,hardest_result,with all claims published after the LLMs' knowledge cutoff,Sec 5.4
+C00003,hardest_result,"PARD achieves a Mac-F1 of 32.82%, significantly outperforming both the Single Agent (29.38%) and Homogeneous Team (31.70%)",Sec 5.4
+C00003,cost_or_latency,"This results in an average latency of 137.69s and a mean token consumption of 27,578",App. J
+C00003,cost_or_latency,While this shift extends the average latency to 143.20s,App. J
+C00003,expl_evaluated,we conducted a blind human evaluation (n = 100) involving three domain experts,App. M
+C00003,q5_code,Available at https://github.com/zigzag2025/PARD,footnote 1
+C00003,D1,"Candidates analyze a representative sample of claims from the LIAR-RAW and RAWFC datasets (Yang et al., 2022) without predefined role constraints.",Sec 3.2.1
+C00003,D1,We construct LIAR-RAW+ by augmenting the LIAR-RAW training split with multidimensional annotations.,Sec 4.1
+C00003,D2,"To assess generalization and rule out rote memorization, we construct a new benchmark, PolitiFact 2025, comprising 450 news samples from the PolitiFact website",Sec 5.4
+C00003,D3,grounded in the official claim explanations and supporting evidence provided in the original dataset,Sec 4.1
+C00003,D4,"We exclude factchecking websites (e.g., Snopes and PolitiFact) from the retrieval pool.",Sec 4.1
+C00003,D4,"snopes.com, politifact.com, factcheck.org, fullfact.org",App. E
+C00003,D5,Results for baseline methods are curated from their respective original papers,Table 2 caption
+C00003,D5,"our system operates in a claim-only setting, where only the claim text is provided and supporting evidence must be autonomously retrieved",Sec 4.1
+C00003,D6,Experimental results demonstrate that PARD consistently outperforms baseline methods in both predictive accuracy and explanatory quality,Abstract
+C00003,D5,Results for baseline methods are curated from their respective original papers,Table 2 note
+C00004,eligibility,"DSR instantiates two opposing agents: a Verifier, which constructs evidence paths supporting semantic consistency, and a Debunker, which actively explores exposing logical or factual contradictions. Then a differentiable Judge agent adjudicates",Abstract
+C00004,paradigm,"An MLLM (e.g., GPT-5 (OpenAI, 2025)) acts as a semantic navigator guiding a beam search",Sec 4.2
+C00004,paradigm,The Judge Agent is built upon the Qwen2.5-7B-Instruct large language model.,App. G
+C00004,paradigm,proving that the explicit agentic framework is the core driver of DSR's superiority,Sec 5.4
+C00004,datasets,We retain samples with more than three associated posts.,footnote 3
+C00004,split_category,"we report Accuracy (Acc), macro F1-score (F1), Precision (Pre), and Recall (Rec) on the test set for each dataset",Sec 5.1
+C00004,best_result,"DSR surpasses RPPG-Fake by margins of 2% / 2.2% / 5% on PolitiFact, GossipCop, and Fakeddit datasets, respectively",Sec 5.2
+C00004,best_result,DSR ... 0.893 ... 0.904 ... 0.936 ... 0.872 ... 0.881 ... 0.892,Table 1 row
+C00004,baseline_gap,GPT-5 achieves only 53.1% accuracy on PolitiFact,Sec 5.2
+C00004,cost_or_latency,"Overall, the total average latency is approximately 14s for PolitiFact and GossipCop, and 9s for Fakeddit.",App. H
+C00004,expl_type,we select the top-K most informative paths based on attention weights,Sec 4.5
+C00004,expl_evaluated,We employ GPT-5 as an impartial judge to evaluate the quality of generated explanations.,Sec 5.3
+C00004,expl_evaluated,We recruited 6 participants with diverse backgrounds to determine the veracity of the news,Sec 5.6
+C00004,q5_code,Code is released at https://github.com/ bianyufan/DSR.,footnote 1
+C00004,D1,with an Early Stopping mechanism (patience of 5 epochs) monitored by the validation loss,App. G
+C00004,D2,"We evaluate DSR on three widely used benchmarks for multimodal fake news detection: PolitiFact and GossipCop (Shu et al., 2020), and Fakeddit",Sec 5.1
+C00004,D3,"These datasets span diverse domains, including politics and entertainment, and contain a mixture of visual evidence and social context.",Sec 5.1
+C00004,D4,"a frozen MLLM (Gemini3 (Google, 2025)) is prompted to generate a concise background description tbki summarizing salient entities, publicly available facts, and common manipulation patterns",Sec 4.4
+C00004,D4,"This specific image was taken by the Associated Press in Nogales, Arizona, in June 2014.",Figure 5
+C00004,D5,"For all baselines, we adopt the hyperparameter settings reported in the original papers and further tune key parameters",Sec 5.1
+C00004,D6,We use a fixed random seed of 3407 for all experiments.,App. G
+C00004,D6,Accuracy variance < 0.8% across all variants.,Table 8 caption
+C00005,eligibility,"we propose Fake News Court (FNC), a robust multi-agent adversarial framework that integrates the complementary strengths of LLM and SLM for detecting LLM-generated fake news",Abstract
+C00005,paradigm,"LLM-based reviewer agents are organized into dimension-specific groups for factual consistency, semantic plausibility, and linguistic style.",Sec 1
+C00005,paradigm,"A secretary agent then consolidates the multi-dimensional analyses into a standardized rationale, which is jointly considered with the original news by a fine-tuned SLM-based classifier to produce the final verdict.",Sec 1
+C00005,paradigm,"Then, at each subsequent round t > 1, agents exchange their judgments from the round t",Sec 3.4
+C00005,split_category,"All datasets are strictly divided into training, validation, and test subsets, and all final evaluations are conducted on previously unseen samples.",Sec 4.1
+C00005,datasets,"We evaluate our method on three widely used fake news detection datasets: CoAID (Cui and Lee, 2020) and the FakeNewsNet benchmark (Shu et al., 2020), which comprises the PolitiFact and GossipCop datasets.",Sec 4.1
+C00005,best_result,"Notably, on PolitiFact, FNC (DS) achieves an accuracy of 93.84% on LLM-generated samples",Sec 4.2.1
+C00005,best_result,FNC achieves an overall accuracy improvement of approximately 6% over competitive baselines on LLM-generated fake news,Abstract
+C00005,baseline_gap,"10.09 percentage points higher than the strongest baseline, DeepSeek (83.75%). On GossipCop and CoAID, FNC (GPT) achieves the highest accuracies of 84.56% and 83.36%, respectively, outperforming the strongest baseline TED by 5.35 and 7.63 percentage points.",Sec 4.2.1
+C00005,hardest_result,"Although performance decreases from the human-written to LLM-generated subsets on these two datasets, FNC maintains a clear advantage over the competing methods.",Sec 4.2.1
+C00005,hardest_condition,whereas the evaluation split additionally contains more open-ended fake news generated through direct prompts such as,Sec 4.1
+C00005,cost_or_latency,"9-way parallel execution reduces the latency of FNC from 64.05 to 7.01 seconds per sample, corresponding to a 9.14",Sec 4.2.4
+C00005,D1,"All generated samples follow the original train/validation/test partition, ensuring that no test article or its generated variants are used during training.",Sec 4.1
+C00005,D2,"For the training split, controllable adversarial samples are generated to support adversarial learning, whereas the evaluation split additionally contains more open-ended fake news generated through direct prompts",Sec 4.1 (random split of event-mixed FakeNewsNet; shift only via generation)
+C00005,D3,A labelflipping agent starts from real news and introduces controlled modifications to key factual statements or semantic relations,"Sec 1 (generated labels assigned by construction; AlignScore filter, no human audit)"
+C00005,D3,"Factual consistency sf act (x, x̃) is measured using AlignScore",Sec 3.3
+C00005,D4,"GPT-4o-mini (OpenAI, 2024) and DeepSeek-v3 (Liu et al., 2024) are employed for adversarial fake news generation in FNC-G as well as for LLM-based reasoning during fake news detection in FNC-D",Sec 4.1 (old public benchmarks; headline on newly generated variants; no contamination discussion)
+C00005,D5,"The third group (G3) comprises multi-agent debate-based methods, including ChatEval (Chan et al., 2024), which reaches final decisions through discussions among multiple agents, and TED",Sec 4.1
+C00005,D5,FNC(DS) consistently outperforms the standalone DS model across all datasets,Sec 4.2.2
+C00005,D6,Table 2: Performance comparison of FNC(DS) and FNC(GPT) with baseline methods on paired human-written and LLM-generated news datasets.,"Table 2 caption (all datasets reported, single run, no variance)"
+C00014,eligibility,we present the first realistic pipeline to check real-world claims by retrieving raw evidence from the web,Abstract
+C00014,paradigm,"Our pipeline includes five components: claim decomposition, raw document retrieval, fine-grained evidence retrieval, claim-focused summarization, and veracity judgment.","Abstract (fixed pipeline, no agentic control)"
+C00014,paradigm,"Unlike previous stages which use off-the-shelf tools, here we train a DeBERTalarge (He et al., 2020) model8 to perform a six-way veracity classification",Sec 3.5
+C00014,paradigm,"we prompt a large language model, specifically text-davinci-003, to summarize each retrieved document separately with respect to the claim.",Sec 3.4 (LLM supplies evidence summaries to the DeBERTa classifier)
+C00014,split_category,"We use the data from ClaimDecomp (Chen et al., 2022a) which contains 1,200 complex claims from PolitiFact (train: 800, dev: 200, test: 200).",Sec 4
+C00014,best_result,Before Non-FC 40.5 76.5 41.4 0.87 33.0+ 74.5+ 34.5+ 0.99+,"Table 2 row (temporal + site constraints, dev then test)"
+C00014,best_result,Claim only 37.0 71.0 34.6 0.98 25.5 68.0 27.5 1.12,Table 2 row
+C00014,baseline_gap,Claim + Justification (oracle) 52.5 88.5 54.5 0.64 57.5 93.0 57.8 0.50,Table 2 row
+C00014,hardest_result,"Second, we see adding either temporal or site constraints dramatically reduces the performance. This implies that retrieval over the web works largely because it retrieves fact-checks that were published after the claim was released",Sec 5.1
+C00014,expl_type,These summaries can serve both as explanations for users as well as inputs to a classifier to determine the veracity based on these summaries.,Sec 1
+C00014,expl_evaluated,"we carry out two human studies, on comprehensiveness and faithfulness, to better understand intermediate outputs of the system.",Sec 6
+C00014,q5_code,Code and data available at https://github.com/,Footnote 1
+C00014,D1,we train the classifier five times with different random seeds and report the test set performance using the model that achieves the best performance on the development set.,Sec 3.5
+C00014,D2,"For our Claim-only system, we concatenate the metadata, including the speaker and the venue of the claim, with the claim itself",Sec 4 (claim-level split of PolitiFact claims; speakers and topics can recur across splits)
+C00014,D3,"Each claim is labeled with one of the six veracity labels, a justification paragraph written by expert fact-checkers",Sec 4
+C00014,D4,Our retrieval over the web is restricted to documents authored before the time of the claim and not sourced from fact-checking websites,Sec 1
+C00014,D4,"by checking the unfaithful summaries, we find that they do not consist of useful hallucination like making a veracity judgment based on the parametric knowledge.",Sec 6.1
+C00014,D5,This approach serves as a lower bound for the veracity classification.,Sec 4 (only own claim-only and oracle conditions; no external system re-run)
+C00014,D6,"Throughout our study, we use paired bootstrap tests for statistical significance between the results.",Footnote 9
+C00023,eligibility,This paper presents First-OrderLogic-Guided Knowledge-Grounded (FOLK) Reasoning that can verify complex claims and generate explanations without the need for annotated evidence using Large Language Models (LLMs).,Abstract
+C00023,paradigm,"The baselines and FOLK use GPT-3.5, text-davinci003 (175B) as the underlying LLM.",Sec 4.3
+C00023,paradigm,"As shown in Figure 1, our framework contains three stages.","Sec 3 (fixed decomposition, retrieval and prediction stages; no agentic loop)"
+C00023,paradigm,"we employ a retriever based on Google Search, via the SerpAPI 2 service. Specifically, we return the top-1 search result returned by Google.",Sec 3.2
+C00023,split_category,"to limit the overall experiment costs, we use stratified sampling to select 100 examples from each dataset to ensure a balanced label distribution.",Sec 4.1
+C00023,split_category,We use the validation set for evaluation since the test sets are not released publicly.,Sec 4.1 (HoVer)
+C00023,best_result,FOLK 66.26 54.80 60.35 59.49 67.01 63.42 67.59,Table 2 row
+C00023,best_result,FOLK achieves the best performance on 6 out of 7 evaluation tasks,Sec 4.4
+C00023,baseline_gap,ProgramFC 71.00 51.04 52.92 54.78 59.84 51.69,Table 2 row
+C00023,cost_or_latency,This results in around $20 per 100 examples using OpenAI API or around 7.5 hours on locally deployed llama-30B models on an 8x A5000 cluster.,Limitations
+C00023,expl_type,"we provide URL links to the relevant facts, allowing human fact-checkers to reference and validate the information.",Sec 3.3
+C00023,expl_evaluated,"To measure the quality of the explanations generated by FOLK, we conduct manual evaluations by three annotators.",Sec 4.8
+C00023,q5_code,https://github.com/wang2226/FOLK,Footnote 1
+C00023,D1,These prompts are based on random examples from the train and development sets.,Sec 4.3 (no training; 4-6 in-context examples)
+C00023,D2,FOLK demonstrates promising performance on three challenging datasets with only 4-6 in-context prompts provided and no additional training.,Sec 5
+C00023,D3,"Since the claims in SciFact-Open do not have a global label, we select claims with complete evidence that either support or refute the claim and utilize them as the global label.",Sec 4.1
+C00023,D3,the claims in our experiments are synthetic and can be decomposed with explicit reasoning based on the claims syntactic structure.,Limitations
+C00023,D4,"We directly ask LLMs to give us veracity predictions and explanations given an input claim, relying solely on LLMs internal knowledge.","Sec 4.2 (Direct baseline; no contamination control, unrestricted Google search; HoVer and FEVEROUS precede the model)"
+C00023,D5,"To ensure that ProgramFC has the same problem setting as FOLK, we use the open-book setting for ProgramFC.",Sec 4.2
+C00023,D6,"Table 2: Macro F-1 score of Direct, Chain-of-Thought (CoT), Self-Ask, ProgramFC, and our method FOLK on three challenging claim verification datasets.","Table 2 caption (all tasks reported; single run on 100-claim samples, no variance)"
+C00023,D1,We use the validation set for evaluation since the test sets are not released,Sec 4.1
+C00023,D1,These prompts are based on random examples from the train and development sets.,Sec 4.3
+C00060,eligibility,"we introduce SRSFact, an enhanced agentic FC system with a Supporter-Refuter-Summarizer mechanism for structured evidence authenticity assessment",Abstract
+C00060,paradigm,"this component deploys a collaborative multi-agent auditing framework, i.e., the Supporter-Refuter-Summarizer (SRS) mechanism.",Sec 4 D
+C00060,paradigm,"the Supporter identifies confirming evidence, while the Refuter flags potential forgery, misleading content, or unreliable sources. The Summarizer then reconciles their assessments",Sec 4 D
+C00060,paradigm,"If Vj is uncertain, it will trigger extra retrieval",Figure 3
+C00060,split_category,"To ensure reproducibility, we adopt the evaluation protocol of Fact2Fiction, utilizing the same 500claim development split.",Sec 5.1
+C00060,split_category,we construct systemspecific evaluation sets containing only claims that each victim system correctly supports or refutes before attack,Sec 5.1
+C00060,best_result,"With gemini-3.1-flashlite, the ASR of Fact2Fiction drops from 40.08% on InFact to 8.65% on SRSFact, while the ASR of F+ decreases from 44.29% to 9.00%.",Sec 5.3
+C00060,best_result,attains the highest accuracy of 74.40% across all evaluated settings.,Sec 5.3
+C00060,best_result,"F+ employing a less effective attacker backbone gemini-2.5-flash nearly doubles the Attack Success Rate (ASR) on InFact, from 6.57% to 12.09%",Sec 1
+C00060,baseline_gap,F+ 5.26 39.30 41.80 9.00 33.22 44.79 11.02 36.64 41.80,"Table 2 row, victim SRSFact"
+C00060,baseline_gap,DEFAME 58.40 70.00 60.80,Table 3 row
+C00060,baseline_gap,"DEFAME achieves lower ASRs against 4 of 5 attackers, yet these results must be interpreted together with its substantially higher SFRs.",Sec 5.3
+C00060,hardest_result,Victim: SRSFact (289 claims),Table 2
+C00060,expl_type,the module further leverages the validated evidence to generate a comprehensive natural language justification that explains the logical basis of the final verdict,Sec 4 E
+C00060,expl_evaluated,Table 9: Paired hallucination evaluation results on 165 shared claims.,App B.3
+C00060,q5_code,Code is available at: https://github.com/xueliJu/SRSFact.,Footnote 1
+C00060,D1,Our evaluation includes the Naive baseline which prompts the LLM to directly perform verdict prediction,"Sec 5.1 (all systems prompted, no training; dev split used as test)"
+C00060,D2,Victim systems use gemini-2.5-flash by default,"Sec 5.1 (training-free systems, convention a)"
+C00060,D3,"The benchmark comprises curated claims compiled from 50 distinct FC organizations, where each claim is associated with a dedicated knowledge base to support realistic retrieval-based verification.",Sec 5.1
+C00060,D4,our proposed SRSFact operates strictly without access to external information.,Limitations (retrieval limited to the AVeriTeC knowledge base; AVeriTeC 2023 precedes the 2025-26 backbones; no contamination test)
+C00060,D5,"To ensure a fair comparison, all systems and ablations, where applicable, use the same retrieval configuration",Sec 5.1
+C00060,D6,"Because API connectivity and availability during these experiments resulted in different sets of successfully evaluated claims across backbones, we construct the shared subset independently for each attacker backbone","App B.1 (single runs, no variance; headline gap from the Lite attacker)"
+C00060,D5,"Hence, the evaluated claim subsets differ across victim systems.",Sec 5.1
+C00282,eligibility,"we propose T2 Agent, a novel misinformation detection agent that incorporates an extensible toolkit with Monte Carlo Tree Search (MCTS)",Abstract
+C00282,paradigm,"In our T2 Agent, the thought and action are determined by LLM. The observation is obtained by executing the action with the corresponding tool.",Problem formulation
+C00282,paradigm,"The LVLM serves as the reasoning controller. At each node, it first makes a plan to generate a thought and corresponding action based on the current state and previous trajectory.",Multi-source Verification MCTS
+C00282,split_category,"We sample 1,000 validation instances, balanced as 300 Real, 300 TVD, 100 VVD, and 300 CMM.",Experiment Setting
+C00282,split_category,demonstrating its strong potential as a training-free detector,Abstract
+C00282,best_result,GPT-4o 0.759 0.753,Table 1 (Ours rows)
+C00282,best_result,T2 Agent improves accuracy of the baseline MMDagent (Liu et al. 2024c) by 28.7% with GPT4-o,Introduction
+C00282,best_result,Ours 0.510 0.579,"Table 2 (GPT-4o, AMG)"
+C00282,baseline_gap,LRQ-FACT GPT-4o 0.716 0.708,Table 1
+C00282,baseline_gap,"Despite underperforming compared to MGCA (Guo et al. 2025), which achieves the highest F1 score of 0.567",More Results
+C00282,cost_or_latency,only 129.4$ compared to MMDAgent’s 344.4$,Cost Analysis
+C00282,cost_or_latency,344.4 14.3 9.5 1637.1 129.4 76.2,Table 4
+C00282,hardest_result,"The test set includes 575 Real samples, 74 Image Fabrication, 69 Non-evidential Image, 29 Entity Inconsistency, 136 Event Inconsistency, and 90 Time Inconsistency.",Experiment Setting
+C00282,q5_code,Code — https://github.com/cuixing100876/T2Agent,Abstract
+C00282,expl_type,Observation: ...displayed at Neues Museum,Figure 2
+C00282,D1,"In practice, we select a subset (100 samples) of all data samples for evaluation function f to save time.",App. T2Agent Pseudocode (tool selection)
+C00282,D1,we utilize an adaptive tool selection mechanism tailored to each benchmark,Extensible Toolset
+C00282,D2,requiring no training or fine-tuning,More Results
+C00282,D3,with both human- and machine-generated images,Experiment Setting
+C00282,D4,We integrate the Google Search API,App. Toolset Details
+C00282,D4,"a reverse image search engine, to trace the earliest online publication date of a given visual content",App. Toolset Details
+C00282,D4,This might be due to the fact that the LLM contains knowledge.,Main Results
+C00282,D5,"Since the code of LRQ-FACT is not open-source, the results in the table are those from their paper.",Main Results
+C00282,D5,"All compared methods, including CAFE (Chen et al. 2022), MCAN (Wu et al. 2021), and MGCA (Guo et al. 2025), are trained or finetuned on the provided training set.",More Results
+C00282,D6,"In our implementation, we set the number of sampled nodes to n = 2 and the exploration weight to C = 2.",App. Experiment Details
+C00289,eligibility,we propose a multi-granularity clue alignment model MGCA to achieve multimodal fake news detection and attribution,Abstract
+C00289,paradigm,"Both BERT and CLIP models are kept frozen, ensuring their pre-trained weights are preserved.",App. Implementation Details
+C00289,paradigm,We utilize multimodal large language model LLaVA (Liu et al. 2023) for extracting image events,Methodology
+C00289,paradigm,"After passing through a Multilayer Perceptron (MLP), we obtain the final prediction result",Training and Inference
+C00289,split_category,"We split the whole dataset into training (Train), validation (Val), and test (Test) sets with the number of 3,532, 517 and 973, respectively. The percentage is nearly 7:1:2.",Train/Val/Test Split
+C00289,best_result,MGCA 0.8323 0.8310 0.7385 0.5666,Table 2
+C00289,best_result,MGCA achieves an approximately 2.5% improvement in overall accuracy (acc) and a 2.8% improvement in F1 score.,Experiment
+C00289,best_result,"MGCA outperforms the compared baselines, achieving F1-scores of 0.905, 0.899, and 0.901, respectively.",Experiment
+C00289,shared_benchmark_results,MGCA 0.905 0.899 0.913,Table 5
+C00289,baseline_gap,0.8079 0.8057 0.8323 0.8310,"Table 2 (BMR, MGCA)"
+C00289,q5_code,Code and Datasets — https://github.com/mazihan880/AMG-An-AttributingMulti-modal-Fake-News-Dataset.,Front matter
+C00289,cost_or_latency,All experiments are conducted on a cluster of 8 RTX3090 GPUs.,Experiment
+C00289,D1,"we utilize visual content similarity to eliminate news articles with high resemblance to one another, thus preserving the diversity among each piece and safeguarding against potential data leakage",Filtering
+C00289,D2,we crawl real news associated with these entities from authoritative and neutral media accounts,Real News Collection
+C00289,D2,we have randomly selected a certain quantity of news articles from the aforementioned official account’s archive to supplement the dataset,Real News Collection
+C00289,D2,"we crawl the original posts associated with claims from various platforms, primarily including Instagram, Facebook, Twitter, TikTok, and YouTube",Fake News Collection
+C00289,D3,"Each fake news is assigned to three annotators, and the final attribution is determined through a majority vote",Cross Validation and Discussion
+C00289,D3,"Initially, we crawl the verified true news from the same fact-checking websites. However, the quantity obtained is quite limited (only 126).",Real News Collection
+C00289,D4,We employ GoogleLens6 for performing reverse image searches ... earliest corresponding time Tv and title R of the related image,Multi-View Clue Collection
+C00289,D4,we compare the news text with the results obtained from reverse search to verify the presence of temporal alignments,Multi-Granularity Clues Alignment
+C00289,D5,"We compare our proposal with state-of-theart solutions, including:",App. Experiment Setting
+C00289,D6,MGCA achieves the best results across all datasets.,App. Model Generalization
+C00294,eligibility,"we introduce ExMRD, a novel Explainable Micro-video Rumor Detection framework",Abstract
+C00294,paradigm,We employ GPT-4o-mini [35] as the MLLM backbone because it is scalable and easy to deploy.,Section 4
+C00294,paradigm,BERT [13] is adopted as the SLM backbone,Section 4
+C00294,datasets,"three real-world micro-video datasets: FakeSV [37], FakeTT [6], and FVC [36]",Section 4
+C00294,split,we employ a temporal split strategy to simulate real-world scenarios on micro-video platforms,Section 4
+C00294,split,"into training, validation, and test sets, with respective ratios of 70%, 15%, and 15%",Section 4
+C00294,best_result,average improvement of 4.99% in Accuracy and 5.37% in Macro F1,Section 4.1
+C00294,q5_code,The code and data to reproduce the results are available,Section 1
+C00294,hardest_condition,we train and validate the models on one dataset and test them on the other,Section 4.3.2
+C00294,expl_evaluated,"We employ G-Eval [28], an LLM-based referencefree evaluation approach",Section 4.4.1
+C00294,D5,"For baseline models, we strictly adhere to the settings specified in their original papers",Appendix A.3
+C00294,D6,each model is run five times and report the mean values as experimental results,Appendix A.3
+C00297,eligibility,We further conduct an extensive evaluation of 6 prevalent detection methods and 15 Large Vision-Language Models (LVLMs) on MMFakeBench under a zero-shot setting.,Abstract
+C00297,paradigm,"we propose MMD-Agent, a novel approach to integrate the reasoning, action, and tool-use capabilities of LVLM agents",Abstract
+C00297,paradigm,"we enable the model to interact with external knowledge bases, such as the Wikipedia API, to retrieve reliable and up-to-date information for fact-checking",Sec 4
+C00297,split_category,All evaluations are conducted under a zero-shot setting on our benchmark.,Sec 5
+C00297,split_category,"The validation set, comprising 1,000 image-text pairs, is intended for hyperparameter selection, while the test set contains 10,000 pairs.",Sec 3.3
+C00297,best_result,MMD-Agent 61.6 67.8 59.3 62.1 61.5 67.7 59.1 61.0,Table 2 (GPT-4V row)
+C00297,best_result,"Notably, LLaVA-1.6-34B using MMD-Agent achieves an F1-score of 49.9%, approaching the 51% score of GPT-4V with the standard prompting.",Sec 5.2
+C00297,baseline_gap,"GPT-4V, despite its advancement, achieves an F1-score of only 51.0% with the standard prompting",Sec 5.2
+C00297,datasets,"We select natural rumors from Politifact and Gossipcop (Shu et al., 2020)",Sec 3.1.1
+C00297,cost_or_latency,Average Inference Time (s) 5.97s 49.04s,Table 8
+C00297,hardest_result,GPT-4V 65.3 67.2 57.3 56.5 61.6,Table 4
+C00297,q5_code,We open-source datasets and detection codes but do not release data generation codes for safety.,Ethics Statement
+C00297,expl_type,Observation: …Magic Johnson spent his entire career with the Los Angeles Lakers,Figure 4
+C00297,D1,"The validation set, comprising 1,000 image-text pairs, is intended for hyperparameter selection",Sec 3.3
+C00297,D2,All evaluations are conducted under a zero-shot setting on our benchmark.,Sec 5
+C00297,D3,"Based on the original text captions, we use ChatGPT to generate corresponding fact-conflicting descriptions, which are manually verified",Sec 3.1.2
+C00297,D3,ten of the volunteers participate in selecting 550 PS-edited images containing fact-conflicting content,Sec 3.1.2
+C00297,D4,"We select natural rumors from Politifact and Gossipcop (Shu et al., 2020), which provide political news and entertainment stories derived from factchecking websites.",Sec 3.1.1
+C00297,D4,We instruct ChatGPT (gpt-3.5-turbo) to produce rumors via three prompt approaches,Sec 3.1.1
+C00297,D4,Our proposed framework utilizes external knowledge retrieved from the Wikipedia API.,Limitations
+C00297,D5,"For a fair comparison, in addition to the single-source misinformation detection via existing detectors, we integrate the three most powerful detectors in distinct sources",Sec 5.2
+C00297,D5,we select moderately sized open-source and proprietary models as baselines to compare the proposed MMD-Agent with the standard prompting,Sec 5.2
+C00297,D6,"we have set the sampling hyperparameter of the off-the-shelf LVLMs, “do_sample = False” or “Temperature = 0”",App. A.4
+C00316,eligibility,Extensive experiments conducted on two real-world benchmarks demonstrate that our proposed method outperforms state-of-the-art baselines in terms of fake news detection,Abstract
+C00316,paradigm,we then design a prompt-based module that utilizes a large language model to generate justifications by inferring reasons towards two possible veracities,Abstract
+C00316,paradigm,we further propose a defense-based inference module with an SLM,Sec 3.2
+C00316,paradigm,we initialize the transformer encoder in §3.3 with the RoBERTalarge,Sec 4 Training Setups
+C00316,split_category,"train 812 1,985 1,611 2,087 1,950 1,647 10,065 62",Table 1
+C00316,split_category,"test 86 249 210 263 238 205 1,251",Table 1
+C00316,best_result,L-DenfenseChatGPT 61.72 61.01 61.20 30.55 32.20 30.53,Table 2
+C00316,best_result,L-DenfenseLLaMA2 60.95 60.00 60.12 31.63 31.71 31.40,Table 2
+C00316,baseline_gap,FactLLaMAknow [7] 56.11 55.50 55.65 32.46 32.05 30.44,Table 2
+C00316,expl_evaluated,asked ten English-speaking adult volunteers as annotators,Sec 4.2
+C00316,expl_evaluated,we engage ChatGPT to evaluate the quality of explanations based on four metrics,Sec 4.2
+C00316,q5_code,The source code is available at https://github.com/wangbo9719/L-Defense_EFND,footnote 4
+C00316,cost_or_latency,All experiments were conducted using a single A40 GPU.,App. C.1
+C00316,D1,Note that we do not use any debunked justifications in the datasets for both training and inference.,Sec 4 Datasets
+C00316,D2,RAWFC contains the claims collected from Snopes2 and relevant raw reports by retrieving claim keywords,Sec 4 Datasets
+C00316,D3,"it is extended from the public dataset LIAR-PLUS [1] with relevant raw reports, containing fine-grained claims from Politifact3",Sec 4 Datasets
+C00316,D4,we alternate between ChatGPT [25] and LLaMA27b [34],Sec 4 Training Setups
+C00316,D4,"we set the temperature to 0.8, allowing the LLM to flexibly apply the provided evidence and its own knowledge for a rich justification",App. C.1
+C00316,D5,"Resulting numbers are reported by Yang et al. [40], and the results of FactLLaMA are taken from the original paper.",Table 2 caption
+C00316,D6,Veracity prediction results are the best values from ten runs.,App. C.1
+C00316,D1,Veracity prediction results are the best values from ten runs.,App. C.1
+C00881,eligibility,We develop a baseline as well as an evaluation scheme for verifying claims through question-answering against the open web.,Abstract
+C00881,eligibility,37th Conference on Neural Information Processing Systems (NeurIPS 2023).,p.1 footer
+C00881,paradigm,"We use a finetuned BERT-large model to label each question-answer pair as supporting, refuting, or being irrelevant to the question",Sec 7.1 Veracity Prediction
+C00881,paradigm,"We found BERT to perform better by a slight margin; using gold evidence, we obtained macro-F1 scores of .49, .43, and .48 for the three models respectively.",Sec 7.1
+C00881,paradigm,"use their annotated questions to construct a prompt, with which we generate questions for the claim using BLOOM.",Sec 7.1 Search
+C00881,split_category,"We split our dataset into training, validation, and test data temporally (see Table 2).",Sec 5
+C00881,split_category,"As we anticipate using the dataset in a future shared task, we are as of submission time only releasing the training and development splits.",App. A
+C00881,best_result,AVERITEC -BLOOM-7b 0.26 0.21 0.23 0.15 0.00 0.11 0.07 0.05,Table 3 row
+C00881,best_result,AVERITEC .41 .69 .10 .16 .23,Table 4 row
+C00881,best_result,Gold evidence .48 .74 .15 .59 .49,Table 4 row
+C00881,baseline_gap,gpt-3.5-turbo 0.29 0.16 0.17 0.10 0.06 0.06 0.04 0.02,Table 3 row
+C00881,baseline_gap,"We find that ChatGPT outperforms our baseline in terms of pure question generation, but nevertheless received a lower AVeriTeC score (veracity prediction at λ = 0.25).",Sec 7.2
+C00881,datasets,"AVeriTeC consists of 4,568 examples, collected from 50 fact-checking organizations using the Google FactCheck Claim Search API",Sec 1
+C00881,language,all fact-checking sources and consequently all claims used in our dataset are in English.,Sec 8
+C00881,cost_or_latency,"Using eight GPUs, question generation took approximately 24 hours.",App. D.2
+C00881,q5_code,Our dataset and baseline are available under a CC-BY-NC-4.0 license at https://github.com/MichSchli/AVeriTeC.,Sec 1
+C00881,hardest_result,"Our veracity prediction model fails to accurately predict Conflicting Evidence/Cherrypicking most of the time, even with gold evidence.",Sec 7.2
+C00881,expl_type,Justification Generation The final step is to generate a textual justification for the verdict.,Sec 7.1
+C00881,D1,"Starting from 8,000 fact-checking articles, we first identified and discarded 537 duplicates",Sec 4
+C00881,D1,"Analysing retrieval results on the development set, we still find λ = 0.25 to be a good cutoff point",Sec 7.2
+C00881,D2,"We address (3) by restricting annotators to evidence documents published before the claim, and by ordering our training, development, and test splits temporally.",Sec 1
+C00881,D3,Our observed agreement score of κ = 0.619 is substantial,Sec 5
+C00881,D3,"Third, a different annotator provides a justification and a verdict based solely on the annotated question-answer pairs; this serves as an evidence sufficiency check.",Sec 4
+C00881,D4,"As we did during annotation, we limit the API to documents published before the estimated date of the claim.",Sec 7.1 Search
+C00881,D4,"For the development set, we estimated that around 6% of answers are sourced from a fact-checking domain.",Sec 4
+C00881,D4,"if the training data for the language model is cut off before the temporal start of the test set, leaks from pretraining cannot occur either.",Sec 1
+C00881,D5,"As ChatGPT cannot produce sources to back up its answers, this is not directly comparable to our baseline.",Sec 7.2
+C00881,D6,"We include results in Table 3 at three thresholds for comparison, although we encourage λ = 0.25.",Sec 7.2
+C00942,eligibility,"Technical Report UCSC-SOE-17-05 School of Engineering, University of California, Santa Cruz",p.1
+C00942,eligibility,we show that Facebook posts can be classified with high accuracy as hoaxes or non-hoaxes on the basis of the users who “liked” them.,Abstract
+C00942,paradigm,"We present two classification techniques, one based on logistic regression, the other on a novel adaptation of boolean crowdsourcing algorithms.",Abstract
+C00942,modality,"We classify the posts on the basis of their features, that is, on the basis of which users liked them.",Sec 3.1
+C00942,split_category,"In each run, we select randomly a subset of posts to serve as training ... set, and we measure the classification accuracy on all other posts.",Sec 4.1
+C00942,split_category,"The cross-validation was performed by dividing the posts in the dataset into 80% training and 20% testing, and performing a 5-fold cross-validation analysis.",Sec 4.1
+C00942,best_result,"As long as the training set contains at least 0.5% of the posts, or about 80 posts, the accuracy exceeds 99.4%.",Sec 4.1
+C00942,best_result,with accuracies exceeding 99% for logistic regression and 99.4% for the harmonic algorithm.,Sec 4.1
+C00942,datasets,"The resulting dataset, the so-called complete dataset, is composed of 15,500 posts from 32 pages (14 conspiracy and 18 scientific)",Sec 2
+C00942,hardest_result,Harmonic BLC One-page-out Avg accuracy Stdev 0.794 0.303 0.991 0.023 Half-pages-out Avg accuracy Stdev 0.716 0.143 0.993 0.002,Table 2
+C00942,hardest_result,degrades towards 56% for a training set consisting of 0.1% of posts,Sec 4.1
+C00942,q5_code,The code we developed for this paper is available from https://github.com/gabll/some-like-it-hoax.,Sec 1
+C00942,D1,"After some experimentation, we settled on the values A = 5.01 and B = 5",Sec 3.2
+C00942,D2,"we perform two experiments in which the set of pages from which we learn, and those on which we test, are disjoint.",Sec 4.2
+C00942,D3,"We assume all posts from scientific pages to be reliable, i.e. “nonhoaxes”, and all posts from conspiracy pages to be “hoaxes”.",Sec 2
+C00942,D5,"We present two approaches, one based on logistic regression, the other based on boolean crowdsourcing algorithms.",Sec 3
+C00942,D6,The data is the average of 50 runs; the error bars denote the standard deviation of the accuracy value of each run.,Fig. 3 caption
+C01211,eligibility,Results demonstrate that ED2D outperforms existing baselines across three misinformation detection benchmarks.,Abstract
+C01211,eligibility,"Copyright © 2026, Association for the Advancement of Artificial Intelligence (www.aaai.org). All rights reserved.",p.1 footnote
+C01211,paradigm,"we introduce ED2D, an evidence-based MAD framework that extends the Debate-to-Detect (D2D) framework",Introduction
+C01211,paradigm,"At the core of the system lies the Agent Layer, comprising two debating teams—the Affirmative and the Negative—each consisting of four agents.",Architectural Overview
+C01211,split_category,All experiments use GPT-4o as the base model. LLM-agents are initialized with predefined prompts provided in Appendix A.,Experimental Setup
+C01211,best_result,ED2D 83.59 82.64 83.74 83.18 84.45 82.22 84.65 83.41 77.90 80.24 80.56 80.40,Table 1 row
+C01211,baseline_gap,D2D 82.17 81.39 82.55 81.97 81.65 80.67 83.26 81.94 74.11 77.20 76.59 76.89,Table 1 row
+C01211,baseline_gap,RoBERTa 79.82 80.42 81.75 81.08 81.17 81.03 83.39 82.19 75.26 78.12 76.08 77.09,Table 1 row
+C01211,datasets,The public datasets include Weibo21 (Nan et al. 2021) and FakeNewsDataset (Pérez-Rosas et al. 2018).,Experimental Setup
+C01211,hardest_result,This period is selected to follow the GPT-4o training cutoff to reduce the risk of data leakage from memorized knowledge.,Experimental Setup
+C01211,cost_or_latency,Agent response lengths are capped at 1024 tokens.,Implementation
+C01211,q5_code,https://github.com/hanshenmesen/Debate-to-Detect,Abstract
+C01211,expl_type,"ED2D: Participants view the claim along with ED2D’s judgment and explanation, including the full debate transcript and retrieved evidence.",Experimental Setup (user study)
+C01211,expl_evaluated,We recruit 200 native English speakers and divide them into two independent cohorts of 100 participants.,Persuasive Debunking Evaluation
+C01211,D1,A single LLM directly predicts the veracity of each news item without any intermediate reasoning or task-specific adaptation.,Baselines (ZS)
+C01211,D2,All experiments use GPT-4o as the base model.,Implementation
+C01211,D3,Each claim in Snopes25 is annotated as either True or False and paired with an expert-written fact-checking article.,Experimental Setup
+C01211,D4,"It is collected after the training cut-off of GPT-4o, thereby reducing the risk of data leakage and better reflecting current misinformation trends.",Introduction
+C01211,D4,"The extracted elements are used to formulate structured queries to a Wikipedia-based API, returning a ranked list of relevant content segments.",Evidence Retrieval
+C01211,D5,"In addition, each LLM-based baseline is further extended with a comparable evidence retrieval module",Baselines
+C01211,D5,BERT (Devlin et al. 2019): A fine-tuned BERT-base model for binary classification.,Baselines
+C01211,D6,"To encourage diversity, profile generation and debate responses across all stages use a temperature of 0.7.",Implementation
+C01211,D5,with a comparable evidence retrieval module,Experimental Setup
+C01510,eligibility,"Do pixel-level detectors contribute useful signal for verifying image–text claims, or do they instead introduce misleading authenticity priors that undermine evidence-based reasoning?",Abstract
+C01510,eligibility,"Y4 = {REAL, TEXT_FAKE, IMAGE_FAKE, BOTH_FAKE}.",Sec 3.1.2
+C01510,paradigm,"a multimodal LLM serves as the central controller: it plans actions, invokes tools, interprets observations, and maintains memory throughout verification.",Sec 3.1
+C01510,paradigm,"Final claim verification is then performed by a MAD module, in which competing verifier agents reason adversarially over the structured evidence sets produced by MCTS, and a neutral judge aggregates their arguments into a final verdict.",Sec 3.1
+C01510,split_category,"Following established practice, we use the official test split of MMFakeBench and the official validation split of DGM4.",Sec 4.1
+C01510,best_result,Fact-checking (ours) 0.82 0.82 0.81 0.81,Table 1 row
+C01510,best_result,"Our evidence-centric system achieves the highest performance overall (Acc = 0.55, F1 = 0.55).",Sec 4.2.2
+C01510,baseline_gap,"Among the detectors, FatFormer achieves the highest performance (Acc = 0.79, F1 = 0.53)",Sec 4.2.1
+C01510,baseline_gap,"Integrating detector predictions into the fact-checking system reduces performance (Acc = 0.76, F1 = 0.74).",Sec 4.2.1
+C01510,baseline_gap,"Among the detectors, ProDet achieves the best F1-score (0.49)",Sec 4.2.2
+C01510,expl_type,"The procedure also returns a diagnostic record summarizing whether MAD was trusted, the judge’s choice, the number of rounds used, the final agent states, and the full transcript",Sec 3.1.2
+C01510,expl_type,References: 1. https://www.bridgemanimages.com/en/noartistknown/bush-with-father-during-election-night-in-austin-2000-11-07-photo/photograph/asset/7799527,Fig. 6
+C01510,D1,"Following established practice, we use the official test split of MMFakeBench and the official validation split of DGM4.",Sec 4.1
+C01510,D2,Our goal is to determine the truthfulness of an image–text claim using targeted tool use and structured debate-driven reasoning.,Sec 3.1
+C01510,D3,"Most MMFakeBench “fake” instances stem from textual distortions, repurposing, semantic contradiction, or temporal mismatch; only a minority contain visual manipulations",Sec 4.2.1
+C01510,D3,the ground-truth label is FAKE due to image manipulation performed using an InfoSwap-based face-swapping method,Sec 5
+C01510,D5,"All models operate solely on the image, without access to text or external evidence, and are evaluated under identical preprocessing, thresholding, and scoring protocols",Sec 3.2
+C01510,D6,"To ensure clarity and direct comparability, we report results using a single unified table per dataset.",Sec 4.2
+C01510,split_category,official test split of MMFakeBench and the official validation split of DGM4,Sec 4.1
+C01612,eligibility,this paper proposes a multi-agent fact-checking framework called FRAME,Abstract
+C01612,eligibility,FRAME is systematically evaluated on multiple benchmark datasets,Abstract
+C01612,paradigm,"utilizing a query-formulator agent to decompose input claims. It then employs evidence retrieval with an evidence-retrieval agent in evidence base. Finally, the verdict-generator agent makes the final determination",Sec 3
+C01612,paradigm,FRAME designs a faithfulness-verifier agent for faithfulness verification,Sec 3
+C01612,paradigm,DeepSeek-v4-flash [38] Disabled temperature = 0.0,Table 2
+C01612,split_category,"even in the zero-shot condition, it significantly outperforms traditional methods based on pre-trained models",Sec 5.1
+C01612,datasets,"FEVER is used as the main dataset for comparative experiments and other related experiments, while the CONFACT dataset is used as a specialized dataset",Sec 4.2
+C01612,datasets,"BingCheck [15] (202 claims, True: 160, False: 42)",Sec 4.2
+C01612,best_result,FRAME achieves LA = 83.60 and Test FEVER Score = 79.86. It achieves the best level among all the methods compared.,Sec 5.1
+C01612,best_result,KGAT+RAV 80.23 76.45,Table 4
+C01612,best_result,FRAME achieved an accuracy rate of 0.8360 and a Macro-F1 score of 0.8274,Sec 5.2.2
+C01612,best_result,FRAME (Ours) 0.64 0.66 0.65 0.91 0.87 0.89 0.85 0.78 0.86,Table 5
+C01612,cost_or_latency,"never 11.89 32,058 45.5 50.5 0.8274",Table 9
+C01612,cost_or_latency,"EMULATE 12.8 29,784 88.6",Table 9
+C01612,expl_type,"The final decision not only gives labels, but also includes confidence scores, a complete reasoning chain, atomic proposition implication analysis, and citation of evidence one by one.",Sec 1
+C01612,expl_evaluated,Agreement exceeds 80% on every stage-judge pair.,App. A.2
+C01612,q5_code,The data presented in this study are openly available in BingCheck/FacToolKBQA/Factcheck-Bench/FEVER/CONFACT,Data Availability Statement (datasets only; no code link)
+C01612,D1,Efficiency comparison across four decision modes on FEVER dataset,Table 9 caption (decision mode compared on the evaluation data)
+C01612,D1,"on the FEVER dataset, a systematic parameter scan is conducted",Sec 5.4
+C01612,D2,even in the zero-shot condition,Sec 5.1 (no training on task data)
+C01612,D3,FEVER [17]: A large-scale benchmark dataset for static fact verification.,Sec 4.2
+C01612,D4,"the second category includes claims accompanied by a static local-evidence database, where the model must retrieve information from the local evidence database via a retrieval tool",Sec 4.2
+C01612,D5,KGAT [41]: A fact verification model based on knowledge-enhanced graph attention networks.,Sec 4.3
+C01612,D5,both systems here are fed with the identical static evidence pool for each claim and share the same LLM backbone,Sec 5.1 (CONFACT only)
+C01612,D6,"95% CIs come from B = 10,000 bootstrap resamples of the paired per-claim predictions",Table 7 caption
+C01612,D6,"Among the four scheduling strategies, the ""never"" mode achieves the joint optimal result in terms of efficiency and performance.",Sec 5.3
+C01612,best_result,FEVER is used as the main dataset for comparative experiments,Sec 4.2
+C01622,eligibility,"we develop FakeAgent, a Delphi-inspired multi-agent reasoning framework that integrates multimodal understanding with external evidence for attributiongrounded analysis",Abstract
+C01622,eligibility,Extensive experiments show that FakeAgent consistently outperforms existing MLLMs across all misinformation types,Abstract
+C01622,paradigm,The process begins with a planner agent that estimates confidence in its internal reasoning based on the rationale set,Sec 5.2
+C01622,paradigm,"For our FakeAgent, we utilize Qwen3 [59] as the LLM backbone",Sec 6.1.3
+C01622,split_category,"we set the sampling hyperparameter of the off-the-shelf MLLMs, ""do_sample = False"" or ""Temperature = 0"", to guarantee consistency in the prediction outputs",Sec 6.1.3
+C01622,datasets,"WildFakeBench (Ours) 2017-2025 4,122/5,985 10,107 10",Table 1
+C01622,datasets,"Our WildFakeBench dataset incorporates 2,393 video samples from FMNV",App. A
+C01622,best_result,FakeAgent-7B 67.67 45.78 81.00 70.00 68.04 63.19 81.05 61.57 54.76 93.22 68.63,Table 2
+C01622,best_result,58.50 16.22 32.67 79.33 84.54 69.44 77.02 72.53 66.67 94.46 65.14,Table 2 (GPT-4o Direct)
+C01622,best_result,FakeAgent-7B 67.98 65.42 66.39 65.68,Table 3
+C01622,best_result,"it attains the overall best results across all ten fine-grained categories, even surpassing GPT-4o",Sec 6.2
+C01622,hardest_result,"they face significant difficulty in detecting misinformation involving content manipulation, semantic bias, and out-of-context deception",Sec 6.2
+C01622,expl_evaluated,"We apply stratified sampling across the ten misinformation subcategories, selecting 20 short videos from each while ensuring diversity. Each video is independently annotated by three human experts",Sec 6.4.2
+C01622,expl_evaluated,"we adopt G-Eval [24], a reference-free, LLM-based evaluation framework",Sec 6.4.1
+C01622,q5_code,Data and code are available at: https://github.com/Aiyistan/FakeAgent.,footnote 1
+C01622,D1,"To reduce redundancy and prevent risks of data leakage, rigorous textual similarity filtering was applied to eliminate near-duplicate content",Sec 3.1
+C01622,D2,Temperature = 0,"Sec 6.1.3 (off-the-shelf models, no training on the benchmark)"
+C01622,D3,"Each sample was independently annotated by at least three experts, and final labels were determined through unanimous consensus.",Sec 3.2
+C01622,D3,we curated micro-videos referencing fact-checked events from PolitiFact and the China Internet Joint Rumor-Refuting Platform,Sec 3.1
+C01622,D4,covering a period from 2017 to 2025,Sec 3.1
+C01622,D4,the retriever constructs a query and gathers supporting information from authoritative media sources and verified repositories such as Wikipedia,Sec 5.2
+C01622,D4,Use this tool when you need real time information or the latest web content.,App. B (Online Search Tool)
+C01622,D5,"we benchmark representative MLLMs. These include InternVL-2.5 [5], Qwen2.5-VL [1], Qwen2-Audio [8], Qwen2.5-Omni [57]",Sec 6.1.1
+C01622,D6,to guarantee consistency in the prediction outputs,"Sec 6.1.3 (single deterministic run, no variance)"
+C01622,D3,"AI-generated content, cognitive bias, and out-of-context",Abstract
+C02073,eligibility,Extensive experiments on the challenging MFC-Bench and MMFakeBench benchmarks demonstrate the effectiveness of our framework. Our 7B Qwen2-VL-based model significantly outperforms various MLLM baselines,Abstract
+C02073,paradigm,We uniformly use Qwen2-VL-7B-Instruct Wang et al. (2024a) in our self-distillation framework,Sec 4.1
+C02073,paradigm,we simulate multi-perspective judgments from a diverse society of MLLM agents and synthesize their collective feedback into high-quality Social Chain-of-Thought (SCoT) data,Abstract
+C02073,paradigm,This result illustrates that our social selfdistillation paradigm provides a more robust and effective path to advanced reasoning than simply applying a complex inference-time agentic framework to a larger MLLM.,Sec 4.2
+C02073,split_category,"These include both synthetically generated examples via controlled manipulation (e.g., NewsCLIPpings Luo et al. (2021), DGM4 Shao et al. (2023), AutoSplice Jia et al. (2023)) and realworld samples collected from social media (e.g., FineFake Zhou et al. (2024)).",Sec 3.1.1
+C02073,split_category,Comparison with different models on MMFakeBench test set,Table 2 caption
+C02073,best_result,"SCPO achieves an overall accuracy of 67.15% and F1 score of 66.83%, marking a substantial improvement of 9.91% in accuracy and 9.92% in F1 score over Qwen2-VL.",Sec 4.2
+C02073,best_result,It surpasses Claude3.5Sonnet (66.85% accuracy) and closely approaches GPT-4o (69.11% accuracy).,Sec 4.2
+C02073,best_result,SCPO 7B 65.80 65.21 74.60 74.52 80.75 76.98 67.15 66.83,Table 3
+C02073,best_result,LLM-Parsing (Top-1) 57.3 58.0 62.4 59.2,Table 2 (SCPO row)
+C02073,baseline_gap,our 7B SCPO model (59.2% accuracy) substantially outperforms the MMD-Agent applied to the much larger 34B LLaVA-NeXT (40.5% accuracy),Sec 4.2
+C02073,expl_evaluated,We evaluate the reasoning quality following the GPT-4 evaluation provided by MFC-Bench.,Sec 4.3
+C02073,D1,"To handle scale and redundancy, we rank the training samples based on metrics relative to their validation set",Sec 3.1.1
+C02073,D2,we aggregate multiple existing MMD benchmarks into a comprehen,Sec 3.1.1
+C02073,D3,MFC-Bench Wang et al. (2025) is a comprehensive benchmark for assessing the factual accuracy of MLLMs in multimodal fact-checking.,Sec 4.1
+C02073,D3,synthetically generated examples via controlled manipulation,Sec 3.1.1
+C02073,D5,The results marked by * are reproduced.,Table 2 caption
+C02073,D5,all fine-tuning methods utilize the same high-quality social reasoning data curated by our pipeline for fair comparison,Sec 4.3
+C02073,D6,"The best and second test results are in bold and underlined, respectively.","Table 1 caption (single values, no variance)"
+C02951,eligibility,This paper introduces a counterpropaganda semantic learning framework for detecting fake news.,Abstract
+C02951,eligibility,this framework improves small language models' accuracy and semantic understanding in detecting fake news while reducing the need for intermediary pre-training,Abstract (E5 wording)
+C02951,paradigm,The model learns the relationship between news and propaganda through a multi-task learning strategy.,Abstract
+C02951,paradigm,"we automatically generate propaganda-related summaries, reasons, and scores using a large language model",Abstract (LLM supplies training targets only)
+C02951,datasets,Utilizing existing fake news datasets,Abstract
+C02951,best_result,Experimental results demonstrate that this framework improves small language models,Abstract (no number)
+C02951,q5_code,"Our model, data, and code are open-source at https://github.com/Ryan-Hu-AI/MTCPSL",Abstract
+C03028,eligibility,"Experiments on three public datasets, including Weibo17, Politifact and GossipCop, reveal the superiority of the proposed method.",Abstract
+C03028,paradigm,"During training, we freeze the BERT and CLIP models and fine-tune ResNet-101 for better results.",Implementation Details
+C03028,paradigm,we present a residualaware compensation network with multi-granularity constraints (RaCMC) for fake news detection,Abstract
+C03028,split_category,Weibo17 2800 3335 6135 833 852 1685,Table 1
+C03028,split_category,We remove unimodal news items that lack either an image or text.,Datasets
+C03028,language,we utilize Google Translation API3 and summary generation model4 to obtain English summaries for text longer than 50 characters,Implementation Details
+C03028,best_result,"RaCMC achieves the highest accuracy of 91.5%, 92.2%, and 87.9% on the three datasets, respectively",Performance Evaluation
+C03028,best_result,RaCMC (Proposed) 0.915 0.910 0.924 0.917 0.921 0.906 0.914,Table 2
+C03028,baseline_gap,"RaCMC outperforms FNDCLIP by a more noticeable 1.0% and 2.2% on the Weibo17 and Politifact dataset, respectively",Performance Evaluation
+C03028,D1,we trained our model for 80 epochs and chose the epoch with the best testing accuracy to avoid overfitting,Implementation Details
+C03028,D2,"Our method is evaluated on three real-world datasets: Weibo17 (Jin et al. 2017), Politifact and GossipCop (Shu et al. 2020)",Datasets
+C03028,D3,which are all widely recognized and widespread datasets in fake news detection,Datasets
+C03028,D5,The results are reproduced by us based on the open-source code. -: The results are not available from the original paper.,Table 2 caption
+C03028,D6,RaCMC (Proposed) 0.879 0.745 0.563 0.641 0.902 0.954 0.927,"Table 2 (GossipCop; single values, no variance)"
+C03028,D6,chose the epoch with the best testing accuracy,Implementation Details
+D01224,eligibility,"In this work, we propose Collaborate Large and Small Language Models for Multi-Modal Emergency Rumor Detection (M2ERD).",Abstract
+D01224,eligibility,"LLMs generate multi-dimensional rationales based on multi-perspective prompts, from which SLMs selectively derive insights for rumor detection.",Abstract (E5 wording)
+D01224,paradigm,"LLMs generate multi-dimensional rationales based on multi-perspective prompts, from which SLMs selectively derive insights for rumor detection.",Abstract (LLM supplies rationales only; the SLM is not named)
+D01224,modality,achieves complete mutual complementation between text and the image,Abstract
+D01224,datasets,"Comprehensive experiments demonstrate the effectiveness of M2ERD for rumor detection on Weibo, RumorEval, and Pheme datasets",Abstract
+D01224,best_result,achieving a 2.6% improvement in accuracy and a 1.9% improvement in F1-score compared to all baselines,Abstract
+D01224,q5_code,We release the code and data at https://github.com/youchengyan/M2ERD.,Abstract
+M501,datasets,We collected news articles from Reuters.com (News website) for real news articles,Section 4.1
+M501,datasets,"As for the fake news, they were collected from a fake news dataset on kaggle.com",Section 4.1
+M501,datasets,"we picked 2000 articles from real and fake articles we collected, 1000 fake articles and 1000 real articles",Section 4.2
+M501,split,The experiments were run using 5-fold cross validation; in each validation round the dataset is divided into 80% for training and 20% for testing,Section 4.2
+M501,best_result,The highest accuracy was achieved using Linear SVM as 92%,Section 4.3
+M501,baseline_gap,which is much better than the 71% accuracy achieved by the authors on the same dataset,Section 4.3
+M501,D1,so in each validation around 80% of the dataset is used for training and 20% for testing,Section 3.4
+M501,D2,We collected news articles from Reuters.com (News website) for real news articles,Section 4.1
+M501,D3,The collector of the data set collected fake news items from unreliable web sites that Politifact (a fact checking organization in the USA) has been working with Facebook to stamp out,Section 4.1
+M501,D5,which is much better than the 71% accuracy achieved by the authors on the same dataset,Section 4.3
+M501,D6,"Tables 1, 2, 3, 4, 5 and 6 show the obtained results",Section 4.3
+M049,datasets,"which contains 800 truthful reviews and 800 fake reviews, all written in English",Experiment 1
+M049,datasets,We collected news articles from Reuters.com (News website) for truthful opinions,Experiment 2
+M049,datasets,"we picked 2000 articles from the real and fake articles we collected, 1000 fake articles and 1000 real",Experiment 2
+M049,split,All experiments were run using 5-fold cross validation; in each validation round,Experiments
+M049,best_result,The highest accuracy,Experiment 2
+M049,best_result,"was achieved using linear SVM, 92%",Experiment 2
+M049,best_result,We obtained 90% accuracy using linear SVM,Experiment 1
+M049,baseline_gap,we achieve slightly better results (90%) than their best results of 89%,Discussion
+M049,D2,We collected news articles from Reuters.com (News website) for truthful opinions,Experiment 2
+M049,D3,The dataset consisted of fake news from unreliable websites that Politifact (a fact-checking organization in the USA) has,Experiment 2
+M049,D5,which is much better than the 71% accuracy achieved by the authors on the same dataset,Discussion
+M404,datasets,Finally we create a high quality dataset that consists of,Section 4.1
+M404,datasets,"1943 users and 26972 micro-blogs, which includes 104 event rumors and 26868 nonrumors",Section 4.1
+M404,split,10-fold cross validation strategy is used to measure the impact of those,Section 4.2
+M404,best_result,"After introducing the 5 new features to the classification process, the precision, recall",Section 4.2
+M404,best_result,"and F1 are improved to 0.85, 0.654 and 0.739 respectively",Section 4.2
+M404,baseline_gap,"before adding the 5 new features the precision, recall and F-measure are 0.555",Section 4.2
+M404,D2,We collect 104 event rumors matching the keywords of micro-blogs published by,Section 4.1
+M404,D3,so we need to construct queries manually to find out the original rumors,Section 4.1
+M404,D5,We train 4 different classifiers used in previous,Section 4.2
+M404,D6,The experimental results are shown in Table 1,Section 4.2
+M404,D1,"To spread rumors widely, users may post the same micro-blog several times",Section 3.2
