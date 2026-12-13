@@ -47,7 +47,7 @@ scripts/           script that recomputes the main counts
 
 | File | Description |
 |---|---|
-| `extraction_table.csv` | One row per study assessed for eligibility (132 rows; `eligible = YES` for the 119 included studies) |
+| `extraction_table.csv` | One row per record that reached data extraction (132 rows; `eligible = YES` for the 119 included studies) |
 | `supporting_quotes.csv` | Verbatim quotes from the studies that support the coded values (`id`, `field`, `quote`, `location`) |
 
 Main columns of `extraction_table.csv`:
@@ -59,6 +59,7 @@ Main columns of `extraction_table.csv`:
 - `best_result`, `hardest_condition`, `shared_benchmark_results`: results as reported by the study
 - `q1_public_data` to `q5_code`: the five reporting items (1 = met)
 - `D1` to `D6`, `appraisal_overall`: validity appraisal
+- `source`, `source_detail`: the source text used for the study (full text, abstract or publisher record)
 
 ### 5. Appraisal
 
