@@ -42,7 +42,7 @@
   "sought": 103,
   "not_retrieved": 4,
   "assessed": 99,
-  "assessed_fulltext": 39,
+  "assessed_fulltext": 40,
   "excluded_eligibility": 55,
   "excluded_eligibility_reasons": {
    "venue below rank rule": 46,
@@ -54,8 +54,8 @@
   "included_other": 4,
   "included": 48,
   "fulltext_source": {
-   "fulltext": 43,
-   "abstract": 5
+   "fulltext": 44,
+   "abstract": 4
   }
  },
  "coverage": {
@@ -88,16 +88,16 @@
   "by_paradigm": {
    "traditional ML": 18,
    "deep learning": 25,
-   "other": 6,
-   "transformer": 11,
+   "other": 5,
+   "transformer": 12,
    "LLM": 7,
    "multi-agent": 38,
    "LLM agent": 9,
    "SLM": 5
   },
   "by_source": {
-   "fulltext": 110,
-   "abstract": 8,
+   "fulltext": 112,
+   "abstract": 6,
    "record": 1
   }
  }
