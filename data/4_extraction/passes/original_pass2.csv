@@ -1,0 +1,86 @@
+id,split_category,time_aware,best_value,best_metric,best_dataset,hardest_condition,expl_type,expl_evaluated
+F010,random,no,0.84,accuracy,PolitiFact-FNN,low-resource,none,not evaluated
+F012,temporal,yes,7.4%,accuracy improvement,PHEME,temporal,none,not evaluated
+F015,training-free benchmark evaluation,no,79.93,macro-F1,HoVer,fine-grained,generated-rationale,not identified
+F019,temporal,yes,0.784,macro-F1,Weibo21,temporal,generated-rationale,case study only
+F021,generated or audit data,no,12.02%,IMR,FACT-AUDIT (overall),none reported,generated-rationale,human study; automatic metric
+F027,predefined benchmark split,no,83.4%,accuracy,AVeriTeC-dev,none reported,evidence-trail,human study
+F028,training-free benchmark evaluation,no,88.18,macro-F1,ViFactCheck,low-resource,generated-rationale,not evaluated
+F039,temporal,yes,0.803,macro-F1,GossipCop-FNN,temporal,generated-rationale,case study only
+F043,random,no,26.2%,dual-error recovery rate,Snopes; PolitiFact-other,cross-dataset,none,not evaluated
+F057,temporal,yes,90.77,accuracy,FakeSV,temporal,evidence-trail,human study; automatic metric
+F060,random,no,over 5%,balanced accuracy improvement,seven-dataset evaluation,none reported,evidence-trail,not evaluated
+F074,generated or audit data,no,0.48,attack success rate,Twitter,adversarial,none,not evaluated
+F076,training-free benchmark evaluation,no,82.17,accuracy,Weibo21,post-cutoff,generated-rationale,case study only
+F077,training-free benchmark evaluation,no,0.79,accuracy,SciFact,fine-grained,none,not evaluated
+F091,event-disjoint,no,75.51,F1,Weibo21,cross-domain,generated-rationale,case study only
+F093,random,no,0.9715,accuracy,Amazon,none reported,generated-rationale,case study only
+F102,predefined benchmark split,no,86.84,accuracy,TRUE,none reported,evidence-trail,automatic metric
+F105,training-free benchmark evaluation,no,81.30,accuracy,MMFakeBench,fine-grained,not identified,not identified
+F124,predefined benchmark split,no,8.9%–21.2%,attack success rate improvement,AVeriTeC-dev,adversarial,none,not evaluated
+F133,live,yes,4%,absolute error bound of TripleFact Score under contamination,TripleFact controlled-contamination evaluation,adversarial,none,not evaluated
+F142,training-free benchmark evaluation,no,61.22,macro-F1,GossipCop-FNN,none reported,evidence-trail,case study only
+F157,not identified,no,not reported,not reported,not reported,none reported,none,not evaluated
+F159,random,no,0.826,accuracy,PolitiFact-FNN,cross-domain,generated-rationale,automatic metric
+F171,predefined benchmark split,no,90.56,micro-F1,CHEF,none reported,generated-rationale,not evaluated
+F201,random,no,0.7%,accuracy improvement,Weibo-Jin2017,none reported,generated-rationale,not evaluated
+F203,training-free benchmark evaluation,no,74.0,Exact Match,FEVER,cross-domain,evidence-trail,automatic metric
+F216,generated or audit data,no,6.25,MAE,20 tobacco claims,fine-grained,evidence-trail,human study
+F242,random,no,0.9310,accuracy,Weibo-unspecified,none reported,generated-rationale,not identified
+F250,temporal,yes,89.38±0.39,macro-F1,Weibo21,temporal,evidence-trail,case study only
+F270,training-free benchmark evaluation,no,41.80,FEVEROUS score,FEVEROUS,fine-grained,evidence-trail,automatic metric
+F277,training-free benchmark evaluation,no,69.70,macro-F1,HoVer,fine-grained,evidence-trail,case study only
+F311,not identified,no,not reported,not reported,not reported,adversarial,none,not evaluated
+F322,generated or audit data,no,7.7%,F1fake improvement,GossipCop-FNN,adversarial,generated-rationale,not evaluated
+F360,training-free benchmark evaluation,no,70.5%,accuracy,AVeriTeC-dev,post-cutoff,evidence-trail,human study; automatic metric
+F361,predefined benchmark split,no,over 40%,accuracy improvement,NewsCLIPpings,cross-dataset,generated-rationale,human study; automatic metric
+F362,generated or audit data,no,not reported,not reported,PolitiFact-FNN,adversarial,generated-rationale,case study only
+F363,post-cutoff,yes,78.6,accuracy,CANDYSET,post-cutoff,generated-rationale,human study
+M001,random,no,more than 0.95,MAP,Twitter rumor dataset,cross-domain,features,not evaluated
+M004,not identified,no,over 90%,true positive rate,Egypt; Syria,none reported,features,not evaluated
+M016,random,no,0.8590,F-score,Weibo-own,none reported,features,automatic metric
+M049,not identified,no,not reported,not reported,not reported,none reported,features,not evaluated
+M083,random,no,0.86,AUC,BuzzFace,none reported,features,automatic metric
+M105,random,no,99%,accuracy,ISOT,none reported,features,not evaluated
+M109,predefined benchmark split,no,98.36%,accuracy,Kaggle fake news dataset,none reported,none,not evaluated
+M131,random,no,0.60 +/- 0.007,accuracy,FA-KES,cross-dataset,none,not evaluated
+M138,random,no,98.90%,accuracy,Kaggle fake news dataset,none reported,none,not evaluated
+M157,random,no,"0,655",accuracy,BuzzFeed Political News,none reported,features,not evaluated
+M174,random,no,99.42%,accuracy,Facebook-own,none reported,features,not evaluated
+M228,not identified,no,0.99,accuracy,WELFake,none reported,features,case study only
+M307,random,no,98.6%,accuracy,WELFake,none reported,none,not evaluated
+M336,random,no,0.803,accuracy,FineFake,cross-domain,none,not evaluated
+M342,random,no,82.7%,accuracy,Twitter15,fine-grained,none,not evaluated
+M349,training-free benchmark evaluation,no,81.2,accuracy,PolitiFact-FNN,low-resource,generated-rationale,case study only
+M356,random,no,92.12%,accuracy,"GPT-assisted, human-verified news dataset",adversarial,none,not evaluated
+M401,random,no,0.881,accuracy,Twitter,none reported,none,not evaluated
+M404,not identified,no,not reported,not reported,not reported,none reported,not identified,not identified
+M405,random,no,0.896,accuracy,Twitter,none reported,features,not evaluated
+M409,random,no,87%,F-score,360 satirical and legitimate news articles,none reported,features,not evaluated
+M412,not identified,no,60%,precision,March 2011 Japanese earthquake tweets,none reported,features,case study only
+M413,random,no,78.6617%,accuracy,Weibo-own,none reported,features,not evaluated
+M414,not identified,no,not reported,not reported,not identified,none reported,not identified,not identified
+M416,random,no,97%,accuracy,Hurricane Sandy Twitter,none reported,features,not evaluated
+M417,random,no,91.3%,accuracy,Weibo-own,none reported,features,not evaluated
+M419,random,no,not reported,not reported,Weibo-own,none reported,features,not evaluated
+M440,random,no,0.750,accuracy,Twitter15,fine-grained,none,not evaluated
+M446,random,no,0.933,accuracy,Weibo-Ma2016,none reported,none,not evaluated
+M448,event-disjoint,no,0.8715,F1,Twitter,none reported,attention,case study only
+M450,random,no,0.928,F1,PolitiFact-FNN,none reported,not identified,not identified
+M452,random,no,85%,accuracy,Twitter15; Twitter16,fine-grained,none,not evaluated
+M453,random,no,0.723,accuracy,Twitter15,fine-grained,none,not evaluated
+M454,event-disjoint,no,78.8%,accuracy,Weibo-Jin2017,none reported,attention,case study only
+M457,random,no,0.961,accuracy,Weibo-Ma2016,none reported,none,not evaluated
+M458,random,no,0.892,accuracy,Twitter,none reported,features,automatic metric
+M461,event-disjoint,no,0.745,accuracy,MediaEval,none reported,none,not evaluated
+M465,predefined benchmark split,no,3.27%,accuracy improvement,MediaEval,none reported,none,not evaluated
+M466,random,no,approximately 74%,accuracy,Facebook news posts,none reported,not identified,not identified
+M476,predefined benchmark split,no,2.2-18.9%,accuracy improvement,MediaEval,none reported,none,not evaluated
+M483,random,no,0.864 ± 0.026,accuracy,BuzzFeed,none reported,none,not evaluated
+M484,random,no,0.274,accuracy,LIAR,fine-grained,none,not evaluated
+M487,temporal,yes,0.896,F1,PolitiFact-FNN,temporal,features,case study only
+M490,event-disjoint,no,0.715,accuracy,MediaEval,none reported,none,not evaluated
+M501,not identified,no,not reported,not reported,not reported,none reported,not identified,not identified
+M504,random,no,16%,relative accuracy improvement,Twitter15; Twitter16,none reported,attention,case study only
+M506,random,no,91.8%,accuracy,Weibo-Jin2017,none reported,features,case study only
+M508,random,no,90.7%,accuracy,Weibo-Jin2017,none reported,none,not evaluated

@@ -1,0 +1,35 @@
+id,added_by,D1,D2,D3,D4,D5,D6,overall
+F018,second screening,Low,Low,Low,Some concerns,Low,Low,Some concerns
+F069,second screening,Unclear,Unclear,Unclear,Unclear,Unclear,Unclear,Unclear
+F090,second screening,Low,Low,Unclear,Unclear,Low,Some concerns,Some concerns
+F112,second screening,Unclear,Unclear,Unclear,Unclear,Unclear,Unclear,Unclear
+F170,second screening,High,Low,Some concerns,Unclear,Some concerns,High,High
+F175,second screening,Unclear,Low,Some concerns,High,Unclear,Some concerns,High
+F215,second screening,Unclear,Unclear,Unclear,Unclear,Some concerns,Unclear,Unclear
+F254,second screening,Some concerns,Some concerns,Some concerns,Unclear,Low,Some concerns,Some concerns
+F268,second screening,Low,Some concerns,Low,Unclear,Low,Low,Some concerns
+F289,second screening,Some concerns,Unclear,Some concerns,Some concerns,Low,Some concerns,Some concerns
+F326,second screening,Low,Low,Low,High,Low,Some concerns,High
+C00001,coverage check,Low,Low,Low,Unclear,Some concerns,Some concerns,Some concerns
+C00002,coverage check,Unclear,Unclear,Some concerns,Some concerns,Some concerns,Some concerns,Some concerns
+C00003,coverage check,Some concerns,Unclear,Low,Some concerns,High,Some concerns,Some concerns
+C00004,coverage check,Some concerns,Unclear,Some concerns,Some concerns,Unclear,Some concerns,Some concerns
+C00005,coverage check,Low,Unclear,Some concerns,High,Some concerns,Some concerns,High
+C00014,coverage check,Some concerns,Unclear,Low,Some concerns,Low,Low,Some concerns
+C00023,coverage check,Some concerns,Low,Some concerns,High,Low,Some concerns,High
+C00060,coverage check,Low,Low,Low,Some concerns,Some concerns,Some concerns,Some concerns
+C00282,coverage check,Unclear,Low,Some concerns,Unclear,Some concerns,Some concerns,Some concerns
+C00289,coverage check,Some concerns,Unclear,Low,Unclear,Low,Some concerns,Some concerns
+C00294,coverage check,Some concerns,Low,Unclear,High,Low,Low,High
+C00297,coverage check,Low,Low,Some concerns,Some concerns,Low,Some concerns,Some concerns
+C00316,coverage check,High,Unclear,Low,Some concerns,Some concerns,High,High
+C00881,coverage check,Low,Low,Low,Some concerns,Low,Some concerns,Some concerns
+C00942,coverage check,Some concerns,Some concerns,High,Not applicable,Low,Low,Some concerns
+C01211,coverage check,Low,Low,Some concerns,Some concerns,Low,Some concerns,Some concerns
+C01510,coverage check,Low,Low,Some concerns,Unclear,Some concerns,Some concerns,Some concerns
+C01612,coverage check,Low,Low,Unclear,High,Some concerns,Low,High
+C01622,coverage check,Low,Low,Some concerns,High,Some concerns,Some concerns,High
+C02073,coverage check,Unclear,Unclear,Some concerns,Unclear,Some concerns,Some concerns,Unclear
+C02951,coverage check,Unclear,Unclear,Unclear,Unclear,Unclear,Unclear,Unclear
+C03028,coverage check,High,Unclear,Some concerns,Not applicable,Some concerns,High,High
+D01224,coverage check,Unclear,Unclear,Unclear,Unclear,Unclear,Unclear,Unclear

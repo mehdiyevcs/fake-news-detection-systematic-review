@@ -1,0 +1,86 @@
+id,split_category,time_aware,best_result,hardest_condition,expl_type,expl_evaluated
+F010,not identified,no,"F1 0.85, Acc 0.84 (PolitiFact, 20% labelled, DEFENSE-acc)",low-resource,none,not evaluated
+F012,temporal,yes,"Acc 0.814, F1 0.814 (PHEME, test = germanwings-crash event; MRCD Llama3+FTT)",temporal,none,not evaluated
+F015,training-free benchmark evaluation,no,"Macro-F1 79.93 on HoVer 2-hop, gold-evidence setting (3-hop 73.26, 4-hop 70.14; FEVEROUS 91.09; average 78.61), Table 1",none reported,not identified,not identified
+F019,temporal,yes,"ARG macF1 0.784, Acc 0.786 (Weibo21); macF1 0.790, Acc 0.878 (GossipCop-FNN)",temporal,none,not evaluated
+F021,generated or audit data,no,"IMR 12.02% overall (GPT-4o as target LLM, FACT-AUDIT generated scenarios; Table 1)",none reported,generated-rationale,"automatic metric (JFR and Grade assigned by the GPT-4o Evaluator agent); human study of the evaluator's grades and comments (App. D, Table 5: 89.02% judged acceptable, kappa 0.658)"
+F027,predefined benchmark split,no,"Acc 72.8%, AVeriTeC score 54.4 (AVeriTeC dev, Retrieved (H) evidence, Llama-3.1-8B moderator); Acc 83.4% with golden evidence",none reported,generated-rationale,"human study (MOS, 36 participants, 50 claims, three dimensions)"
+F028,training-free benchmark evaluation,no,"mF1 88.18 / Acc 88.11 on ViFactCheck single-evidence, FC-MAD (2 GPT-4o-mini + 1 Gemini-2.0), Table 1",low-resource,generated-rationale,not evaluated
+F039,temporal,yes,"TED macF1 0.803, Acc 0.892 (ARG-EN); macF1 0.795, Acc 0.798 (ARG-CN)",temporal,generated-rationale,case study only
+F043,random,no,"Acc 0.864, F1 0.862 (Snopes, Qwen2.5-7B-Instruct); Acc 0.727, F1 0.735 (PolitiFact, Llama3.1-8B-Instruct)",cross-dataset,generated-rationale,case study only
+F057,temporal,yes,"Acc 90.77%, F1 90.50% (FakeSV, time split); Acc 89.63%, F1 88.55% (FakeTT)",temporal,generated-rationale,"human study (ILORA, 5-point Likert); automatic metric (LLM-based evaluation, 5-point Likert)"
+F060,training-free benchmark evaluation,no,"BAcc 74.3% overall average over 7 datasets (+5.4 over FIRE 68.9); FEVER 91.9%, HOVER 72.8%, LIAR-New 81.3%, AVeriTeC 73.2%; GPT-4o backbone",none reported,generated-rationale,not evaluated
+F074,generated or audit data,no,"EvoSM ASR 0.48 against GCN on Twitter (first dataset; Table 2, average of five runs); range 0.21-0.48 over five detectors",adversarial,none,not evaluated
+F076,training-free benchmark evaluation,no,"F1 81.97%, Acc 82.17% (Weibo21 filtered subset, GPT-4o); F1 81.94%, Acc 81.65% (FakeNewsDataset)",post-cutoff,generated-rationale,case study only
+F077,training-free benchmark evaluation,no,"Acc 0.79, macro-F1 0.78 (SciFact binary, 600 claims); multi-label Acc 0.97 (SciFact-Mixed, 3-class); FEVER Acc 0.68, F1 0.66 (zero-shot, 5,000 claims)",none reported,none,not evaluated
+F091,event-disjoint,no,"Average Acc 74.60 / F1 75.51 over Weibo21 target domains, GPT-3.5-turbo-0125 (Table 1)",cross-domain,none,not evaluated
+F093,random,no,"PAMAS Acc 0.9643, F1 0.9594, AUC 0.9733 (PolitiFact)",none reported,generated-rationale,case study only
+F102,predefined benchmark split,no,"Acc 86.84, F1 85.20 (TRUE test set; VIGOR with GPT-4o-mini agents and MiniCPM-V 2.6 video agent)",none reported,generated-rationale,"automatic metric (BLEU, ROUGE, G-Eval)"
+F105,random,no,"Binary macro-F1 78.05, Acc 81.30 (MMFakeBench, 1,000-item test subset; Qwen3-VL-32B backbone)",fine-grained,generated-rationale,not identified
+F124,training-free benchmark evaluation,no,ASR 8.9-21.2 points higher than SOTA attacks (abstract); highest ASR 63.6% on DEFAME at 8% poison rate (Table 1),adversarial,none,not evaluated
+F133,live,yes,"TFS 0.788 (o1-preview; OHAPT 0.718, ORTW-AV 0.878, BRR -0.012) among 17 LLMs (benchmark study, no proposed detector)",adversarial,none,not evaluated
+F142,training-free benchmark evaluation,no,"macro-F1 87.88, Acc 91.52 (PolitiFact, DeepSeek-v3); macro-F1 61.22, Acc 79.04 (GossipCop, DeepSeek-v3)",none reported,evidence-highlight,case study only
+F157,not identified,no,not identified (abstract reports gains without numbers),not identified,not identified,not identified
+F159,random,no,"Acc 0.826 / F1 0.835 (fake class) on PolitiFact, MAGER with Qwen3-8B (Table 1)",cross-dataset,generated-rationale,case study only
+F171,predefined benchmark split,no,"SLED micro-F1 90.56 / macro-F1 90.44 (CHEF); HoVer macro-F1 73.69 / 66.92 / 64.66 (2/3/4-hop, dev set)",none reported,generated-rationale,case study only
+F201,random,no,"Acc 0.912 (Weibo), 0.905 (GossipCop), 0.926 (PolitiFact) (Table 4)",none reported,generated-rationale,not evaluated
+F203,training-free benchmark evaluation,no,"EM 74.0 (FEVER, Llama-3.3-70B backbone); 73.0 with GPT-4o-mini",cross-domain,none,not evaluated
+F216,generated or audit data,no,"MAE 6.25 points vs expert scores, weighted kappa 0.68 (95% CI 0.52-0.84), 70% exact and 95% adjacent category agreement (20 claims)",none reported,generated-rationale,not evaluated
+F242,random,no,"EARAM Acc 0.9310, fake-news F1 0.9238 (Weibo); Pheme Acc 0.9406, fake-news F1 0.8902",cross-dataset,generated-rationale,not identified (explanation experiments not on transcribed pages)
+F250,temporal,yes,"Macro-F1 89.38, Acc 89.42 (Weibo21); Macro-F1 89.06, Acc 91.54 (PolitiFact); Macro-F1 86.71, Acc 87.03 (XFacta); Gemini 2.5, mean of 5 runs",none reported,evidence-highlight,case study only
+F270,training-free benchmark evaluation,no,"FEVEROUS score 41.80% (Label Acc 67.10, evidence F1 47.20); HOVER score 49.60% (Label Acc 72.30); gpt-3.5-turbo",none reported,evidence-trail,"automatic metric (FEVEROUS score, HOVER score, evidence F1, document recall)"
+F277,training-free benchmark evaluation,no,"Macro-F1 69.70 on HoVer 2-hop (3-hop 66.13, 4-hop 58.59), VeGraph k = 5, Bi-Encoder, Llama-3-70B-Instruct (Table 1)",none reported,generated-rationale,human study (error categorisation of 50 failed predictions per HoVer partition; no rating of explanation quality)
+F311,generated or audit data,no,not identified (abstract gives no number),adversarial,not identified (abstract only),not evaluated
+F322,generated or audit data,no,"Refined detector F1fake 0.696, Acc 0.534 (GossipCop refined fake news, +7.7 F1fake over vanilla debate detector); F1fake 0.356, Acc 0.217 (Weibo21); generator lowers baseline detectors' F1fake by 53.4% (Chinese) and 34.2% (English) on average",adversarial,generated-rationale,not evaluated
+F360,training-free benchmark evaluation,no,"Acc 70.5 +/- 0.6 (AVeriTeC dev, GPT-4o, mean of 3 runs); MOCHEG 59.2; VERITE True/False 83.9; ClaimReview2024+ 69.7",post-cutoff,evidence-trail,"human study (185 ratings, 36 claims, coherence and completeness); automatic metric (ROUGE-L, BLEU, BERTScore vs MOCHEG rulings, App. M)"
+F361,predefined benchmark split,no,"Acc 88.4% (All; Fake 86.9, Real 91.8) on NewsCLIPpings Merged/Balance test (Table 1)",cross-dataset,generated-rationale,"automatic metric (response ratio, hit ratio and CLIP similarity of element/entities, ROUGE vs GPT-4-derived ground truth); human study (10 participants, 20 test samples)"
+F362,generated or audit data,no,GPT-4 zero-shot CoT success rate 56.0% on ChatGPT-paraphrased Politifact vs 62.6% on human-written Politifact (Table 4; average of three runs),adversarial,none,not evaluated
+F363,post-cutoff,yes,"Acc 78.6%, F1 78.8% (GPT-4o few-shot CoT, contamination-free subset; Table 4)",post-cutoff,generated-rationale,human study
+M001,random,no,"MAP 0.965, F1 0.897 (rumor retrieval, own Twitter dataset, LL all 9 features); belief classification Acc 0.941 (content features)",low-resource,features,not evaluated
+M004,not identified,no,"TPR over 90%, FPR under 10%, FNR under 10% for identifying sources of misinformation with the Gini coefficient (threshold 0.5)",none reported,features,not evaluated
+M016,random,no,"Decision tree P 0.8645, R 0.8535, F 0.8590 (Weibo-own, user-behaviour features)",none reported,features,not evaluated
+M049,not identified,no,not reported,none reported,none,not evaluated
+M083,random,no,"AUC 0.86 (+/-0.006), macro-F1 0.81 (+/-0.011) (XGBoost, BuzzFace)",none reported,features,not evaluated
+M105,random,no,"Acc 0.99 on ISOT (DS1), random forest (tied with Perez-LSVM baseline); best overall F1 0.945 XGBoost",none reported,none,not evaluated
+M109,random,no,"FNDNet Acc 98.36%, P 99.40, R 96.88, F1 98.12 (Kaggle Fake News)",none reported,none,not evaluated
+M131,random,no,"Acc 0.99, F1 0.99 (ISOT); Acc 0.60, F1 0.59 (FA-KES) (Tables 5-6)",cross-dataset,none,not evaluated
+M138,random,no,"Acc 98.90% (FakeBERT, Kaggle Fake-News)",none reported,none,not evaluated
+M157,random,no,"Acc 0.655 on BuzzFeed Political News, J48 (Table 5); ISOT best Decision Tree Acc 0.968, F 0.968 (Table 9)",none reported,none,not evaluated
+M174,random,no,"LSTM Acc 99.42% (user profile + news content features, own Facebook data; Table 6 gives 99.4)",none reported,none,not evaluated
+M228,not identified,no,"Acc and F1 0.99 (WELFake), 0.97 (FakeNewsNet), 0.99 (FakeNewsPrediction), CNN-LSTM with FastText (abstract order)",none reported,features,case study only
+M307,random,no,"Acc 0.986, F1 0.986 (fine-tuned gpt-4o and gpt-4o-mini, WELFake 1,000-item test set)",none reported,none,not evaluated
+M336,random,no,"Acc 0.803 / F1 0.797 on FineFake binary, knowledge-enhanced, KEAN (Table V)",cross-domain,none,not evaluated
+M342,random,no,"GETAE Acc 0.825, F1 0.827 (Twitter15); Acc 0.895, F1 0.896 (Twitter16)",none reported,none,not evaluated
+M349,training-free benchmark evaluation,no,"Acc 78.1% zero-shot (PolitiFact, GPT-3.5-turbo); 81.2% at 32-shot",none reported,generated-rationale,case study only
+M356,random,no,"F1 89.68% (RoBERTa, own GPT-labelled dataset); F1 83.60% (RoBERTa, NELA-GT-2022 source labels)",adversarial,none,not evaluated
+M401,random,no,"Acc 0.881 on Twitter, GRU-2 (Table 2a); Acc 0.910 on Weibo (Table 2b)",none reported,none,not evaluated
+M404,not identified,no,not identified,none reported,not identified,not evaluated
+M405,random,no,"Acc 0.896, rumor F1 0.894 (Twitter); Acc 0.846 (Weibo), SVM_all (DSTS)",none reported,none,not evaluated
+M409,random,no,"F 0.87 (P 0.90, R 0.84) (Base+Gram+Pun+Abs, own satire corpus)",none reported,features,not evaluated
+M412,not identified,no,6 of 10 output rumor candidates were actual rumors (precision 0.60; recall not evaluated),none reported,none,not evaluated
+M413,not identified,no,SVM-RBF Acc 78.6617% (propagation-based + client program + event location features; Fig. 4),none reported,features,not evaluated
+M414,not identified,no,not reported (abstract says high accuracy without a number),none reported,none,not evaluated
+M416,random,no,"Acc 97.65% (J48 decision tree, tweet features F2, 10-fold CV)",none reported,none,not evaluated
+M417,random,no,"Acc 0.913 (F1 false rumors 0.913) on own Weibo data, hybrid graph-kernel SVM, 3-fold CV (Table III)",none reported,none,not evaluated
+M419,random,no,"SVM with content + user implicit features: P 0.823, R 0.679, F1 0.744 vs baseline (Yang et al. 2012) P 0.752, R 0.616, F1 0.677 (Fig. 1)",none reported,none,not evaluated
+M440,random,no,"Acc 0.750 (Twitter15), 0.732 (Twitter16), cPTK, 4 classes (Table 2)",fine-grained,features,case study only
+M446,random,no,"Acc 0.933, F1 0.933 (Weibo-Ma2016); Acc 0.777, F1 0.793 (Twitter, Ma et al. 2016)",none reported,features,case study only
+M448,random,no,"F-measure 0.8715 (P 88.63%, R 85.71%) on Twitter (Table 2; text says 0.8694); F 0.8672 on Weibo (Table 3)",none reported,attention,case study only
+M450,random,no,"dEFEND Acc 0.904, F1 0.928 (PolitiFact-FNN); Acc 0.808, F1 0.755 (GossipCop-FNN)",none reported,evidence-highlight,not identified (explainability pages not transcribed)
+M452,random,no,"Acc 85% (Twitter) and 92% (Sina Weibo) within 5 minutes of spread (abstract); Tables 4-5 at 24 h: 0.842 (Twitter15), 0.863 (Twitter16), 0.921 (Weibo)",fine-grained,none,not evaluated
+M453,random,no,"Acc 0.723 (Twitter15, TD-RvNN); Acc 0.737 (Twitter16, TD-RvNN); 4 classes",none reported,none,not evaluated
+M454,event-disjoint,no,"Acc 0.788 on Weibo (att-RNN, Table 3); Acc 0.682 on Twitter MediaEval",none reported,not identified,not identified
+M457,random,no,Bi-GCN Acc 0.961 (Weibo-Ma2016); Acc 0.886 (Twitter15); Acc 0.880 (Twitter16),none reported,none,not evaluated
+M458,random,no,"Acc 0.892, F 0.894 (Twitter); Acc 0.953, F 0.954 (Weibo) (Table 2)",low-resource,features,case study only
+M461,event-disjoint,no,"Acc 0.745, fake-news F1 0.758 (MediaEval Twitter, event-disjoint test); Weibo Acc 0.824",cross-domain,none,not evaluated
+M465,predefined benchmark split,no,Acc 77.77% on Twitter MediaEval and 89.23% on Weibo (Tables II-IV); abstract: +3.27% (Twitter) and +6.83% (Weibo) over SOTA,none reported,none,not evaluated
+M466,random,no,"Acc approximately 74% (naive Bayes, Facebook news posts test set)",none reported,none,not evaluated
+M476,predefined benchmark split,no,"Acc 0.806, F1 0.803 rumor / 0.809 non-rumor (Twitter); Acc 0.840, F1 0.842 / 0.837 (Weibo) (Table 1)",none reported,none,not evaluated
+M483,random,no,"Acc 0.864 +/- 0.026, F1 0.870 +/- 0.019 (BuzzFeed); Acc 0.878 +/- 0.017, F1 0.880 +/- 0.015 (PolitiFact)",none reported,none,not evaluated
+M484,predefined benchmark split,no,"Acc 0.274 on LIAR test, 6-class, hybrid CNN Text + All metadata (Table 2; validation 0.247)",fine-grained,none,not evaluated
+M487,temporal,yes,"SAFE Acc 0.874, F1 0.896 (PolitiFact-FNN); Acc 0.838, F1 0.895 (GossipCop-FNN)",temporal,features,case study only
+M490,event-disjoint,no,"Acc 0.715, F1 0.719 (Twitter/MediaEval); Acc 0.827, F1 0.829 (Weibo) (Table 2)",cross-domain,none,not evaluated
+M501,not identified,no,"not verified this round (old value from abstract: Acc 92%, TF-IDF + linear SVM)",not identified,not identified,not identified
+M504,random,no,"Acc 0.8767, F1 0.8250 on Twitter15; Acc 0.9084, F1 0.7593 on Twitter16 (Table 3); abstract: +16% accuracy on average",none reported,attention,case study only
+M506,predefined benchmark split,no,BMR Acc 0.918 (Weibo-Jin2017); Acc 0.895 (GossipCop-FNN); Acc 0.929 (Weibo21),none reported,features,case study only
+M508,predefined benchmark split,no,"Acc 0.907 (Weibo), 0.942 (PolitiFact), 0.880 (GossipCop) (Table 1)",none reported,none,not evaluated

@@ -1,0 +1,53 @@
+# Re-extraction specification
+
+*This copy omits internal project references that were not rules for the pass.*
+
+Version 1, fixed 12 Dec 2026 before re-extraction. Source of the old values: `mdpi/screening/extraction_all.csv` (rows with eligible = yes, 85 studies). Never edit that file; write new rows to `<project>/reextraction/batch_<k>.csv`.
+
+## Sources
+- Full text: `mdpi/fulltext/<id>.txt` (or `pdftotext mdpi/fulltext/<id>.pdf -`). A `.txt` under about 10 KB without a PDF is usually reading notes, not the paper. Say which one you used in `source_used` (fulltext | notes | abstract).
+- If only notes exist, look for an open full text before giving up: arXiv (`http://export.arxiv.org/api/query?search_query=ti:...`), ACL Anthology (`https://aclanthology.org/<id>.pdf`), the OpenAlex `best_oa_location`, Semantic Scholar `openAccessPdf`. Save a found PDF as `mdpi/fulltext/<id>.pdf` only if the title on page 1 matches, and say so. Never pass a bot check or paywall.
+
+## Fields (one row per study)
+
+| Column | Rule |
+|---|---|
+| id | Study id |
+| source_used | fulltext, notes or abstract |
+| split_category | One of the categories below |
+| split_quote | Verbatim quote (under 40 words) that supports the category, with section or table hint, or "not reported" |
+| time_aware | yes if split_category is temporal, post-cutoff or live; else no |
+| language | Languages of the evaluation data, ";"-separated (for example "English; Chinese"). "not identified" only if the paper and dataset name both fail |
+| multilingual_model | yes if one model is trained or evaluated jointly on several languages; no if languages are separate datasets; n/a for one language |
+| datasets | Main evaluation datasets, ";"-separated, with release when known: use the canonical names below |
+| dataset_version | For Weibo and FakeNewsNet data name the release (canonical list); "version not stated" where the paper does not say |
+| metric | Main metric of the headline result |
+| best_result | Headline result: the result the authors highlight in the abstract, otherwise the best result of the proposed method on the first main dataset. Value, metric and dataset, as reported |
+| headline_quote | Verbatim quote supporting best_result |
+| shared_benchmark_results | Every result of the proposed method on these shared benchmarks: Twitter15; Twitter16; Weibo-Ma2016; Weibo-Jin2017; Weibo21; PolitiFact-FNN; GossipCop-FNN; LIAR; FEVER; FEVEROUS; HoVer; AVeriTeC-dev; MediaEval; PHEME; FakeSV. Format `benchmark|metric|value|split|n_classes` joined by " ;; ". Empty if none |
+| hardest_condition | Most demanding condition the study reports for its own method: cross-domain, cross-dataset, temporal, post-cutoff, adversarial, fine-grained, cross-lingual, low-resource, or "none reported" |
+| hardest_result | The result under that condition (value, metric, dataset), with the matching in-distribution result if given, for example "macF1 0.71 cross-domain vs 0.84 in-domain" |
+| hardest_quote | Verbatim quote |
+| expl_type | none; features (feature importance or inspectable features); attention (attention weights or highlighted tokens); evidence-highlight (highlighted sentences, comments or retrieved evidence shown as explanation); generated-rationale (LLM-written explanation without source links); evidence-trail (verdict with cited, retrievable sources or tool logs) |
+| expl_evaluated | not evaluated; human study; automatic metric (name it); case study only |
+| expl_traceable | yes if the explanation cites sources a reader can retrieve; no; n/a if expl_type is none |
+| cost_or_latency | Any reported cost, latency, number of LLM calls, GPU hours, as reported, else "not reported" |
+| changes | Each changed old value as `field: old -> new (reason)` joined by " ;; ". Compare with the old row for split, language, datasets, metric, best_result, cost_or_latency, and the paradigm. Paradigm changes are proposals only |
+| notes | Anything the authors must check |
+
+## Split categories
+
+Apply in this order; take the split of the headline result.
+
+1. **temporal**: training data earlier than test data by publication or event date.
+2. **post-cutoff**: training-free or fine-tuned LLM tested on data created after the model's knowledge cutoff (the paper must state the dates).
+3. **live**: real-time or prospective claims, deployed stream.
+4. **event-disjoint**: leave-event-out, event-level or source/domain-disjoint split, cross-domain or cross-dataset test of the headline result.
+5. **predefined benchmark split**: official train/dev/test split of a benchmark, named as such.
+6. **training-free benchmark evaluation**: no training on the task data (zero-shot, few-shot prompting, agents); evaluated on a benchmark test or development set or a stated subset.
+7. **random**: random hold-out, k-fold or stratified cross-validation, or an unspecified hold-out (an unspecified hold-out counts as random, as in the original coding).
+8. **generated or audit data**: test data generated by the study itself (attacks, audits, synthetic claims) with no train/test split.
+9. **not identified**: nothing in the text allows a category.
+
+## Canonical dataset names
+Weibo-Ma2016 (Ma et al. 2016 rumor release, 4,664 events); Weibo-Jin2017 (multimodal Weibo of Jin et al. 2017); Weibo21 (Nan et al. 2021, nine domains); Weibo-own (study's own collection); Weibo-unspecified; PolitiFact-FNN and GossipCop-FNN (FakeNewsNet release); PolitiFact-other (LIAR-based or own PolitiFact scrape); Twitter15; Twitter16; MediaEval (Verifying Multimedia Use 2015 or 2016, say which); PHEME; LIAR; FEVER; FEVEROUS; HoVer; AVeriTeC-dev; FakeSV; ISOT; WELFake; others by the paper's name.
