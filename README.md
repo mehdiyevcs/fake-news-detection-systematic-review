@@ -69,7 +69,7 @@ Main columns of `extraction_table.csv`:
 - `best_result`, `hardest_condition`, `shared_benchmark_results`: results as reported by the study
 - `q1_public_data` to `q5_code`: the five reporting items (1 = met)
 - `D1` to `D6`, `appraisal_overall`: validity appraisal
-- `source`, `source_detail`: the source text used for the study (full text, abstract or publisher record). `notes` means that the full text was read on screen and only notes or transcribed passages of the pages used were kept
+- `source`, `source_detail`: the source text used for the study (full text, abstract or bibliographic record). `notes` means that the full text was read on screen and only notes or transcribed passages of the pages used were kept
 
 The folder `passes/` holds the two independent extraction passes before reconciliation, with the columns needed to recompute agreement:
 
